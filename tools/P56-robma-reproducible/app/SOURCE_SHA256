@@ -1,0 +1,7 @@
+5ff050f46fe82ca171e50def2ae330d8d44d16424480a66fe6ea819acdb4a793  app/fixed/robma/index.html
+232a5a903b1fcc451fede886d11688a80c0dce736d60a3613cc8ef5d41c94668  app/fixed/shared/build-info.js
+da179c844fa72614baef2cf51167b1634c0902001467b68410f7edd64438c4b0  app/fixed/shared/robma.js
+7b28c84295e5fe8426d8176bfee9c9e7b008f38d2ea3d28bb02b61b8083d9466  app/original/robma/index.html
+232a5a903b1fcc451fede886d11688a80c0dce736d60a3613cc8ef5d41c94668  app/original/shared/build-info.js
+9cb8d89b07aa01d8fac081221960c916140bc925bd463cf1de6004afa0c79116  app/original/shared/robma.js
+original: allmeta 72fe82d31b63b7ff3b2a1c8f32d864ae59d9e3d1; fixed: allmeta 4dc911779fe77388fb3d88c20269ae3b57da8047 (local branch f1000/p56-robma)

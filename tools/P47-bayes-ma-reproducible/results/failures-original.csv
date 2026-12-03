@@ -1,0 +1,11 @@
+"app","class","failed","max_rel_dev"
+"bma-tau-priors","BMA 95% CrI lower",9,0.545496636549603
+"bma-tau-priors","BMA 95% CrI upper",9,0.430881956490615
+"bma-tau-priors","BMA mean mu",8,0.0546751961725892
+"bma-tau-priors","BMA sd mu",7,0.0686628756188946
+"bma-tau-priors","BMA sd mu (R: infinite)",2,NA
+"bma-tau-priors","mean mu",48,0.0578905645028506
+"bma-tau-priors","sd mu",48,0.777726540811253
+"bma-tau-priors","sd mu (R: infinite)",6,NA
+"bma-tau-priors","tau2 mode",54,0.21
+"bma-tau-priors","weight",54,0.0493084089019135

@@ -1,0 +1,11 @@
+{
+  "title": "Bayesian random-effects meta-analysis for few studies in the browser: validation archive (bayes-ma-reproducible)",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Pre-registered validation of three allmeta web pages (bayesian-ma: conjugate posterior with plug-in tau2; bayesian-mcmc: Gibbs sampler; bma-tau-priors: averaging over six tau priors) against R bayesmeta 3.5, with Monte Carlo bounds for the sampler. Validated source: <ALLMETA_RELEASE> (<ALLMETA_RELEASE_DOI>).",
+  "creators": [ {"name": "Ahmad, Mahmood"} ],
+  "related_identifiers": [
+    {"identifier": "<ALLMETA_RELEASE_DOI>", "relation": "isSupplementTo", "scheme": "doi"}
+  ]
+}

@@ -1,0 +1,7 @@
+PASS E03: 30 precise studies - tau integrals find the peak (H0RE, H1RE, inclusion BFs)
+PASS S03: k = 30 typical SMD standard errors - finishes and matches R
+PASS E08: H0FE likelihood below the double range is reported on the log scale
+PASS quadrature helper: off-centre narrow peak (normal, mean 0.3, SD 0.01, on [-9, 9]) integrates to 1
+PASS R script: call is valid for RoBMA >= 4 (yi, sei, measure) and carries the page priors
+5/5 passed
+test exit 0 

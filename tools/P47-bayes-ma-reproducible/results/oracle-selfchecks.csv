@@ -1,0 +1,787 @@
+"group","id","check","value","ref","rel_dev","tol","pass"
+"A","A_k1_P1_0","S4 cond. mean: bayesmeta vs closed form",0.297029702970297,0.297029702970297,0,1e-12,TRUE
+"A","A_k1_P1_0","S4 cond. sd: bayesmeta vs closed form",0.0995037190209989,0.0995037190209989,1.38777878078145e-17,1e-12,TRUE
+"A","A_k1_P1_PM","S4 cond. mean: bayesmeta vs closed form",0.297029702970297,0.297029702970297,0,1e-12,TRUE
+"A","A_k1_P1_PM","S4 cond. sd: bayesmeta vs closed form",0.0995037190209989,0.0995037190209989,1.38777878078145e-17,1e-12,TRUE
+"A","A_k1_P1_manual","S4 cond. mean: bayesmeta vs closed form",0.285714285714286,0.285714285714286,0,1e-12,TRUE
+"A","A_k1_P1_manual","S4 cond. sd: bayesmeta vs closed form",0.218217890235992,0.218217890235992,5.55111512312578e-17,1e-12,TRUE
+"A","A_k1_P2_0","S4 cond. mean: bayesmeta vs closed form",0.2999997000003,0.2999997000003,0,1e-12,TRUE
+"A","A_k1_P2_0","S4 cond. sd: bayesmeta vs closed form",0.0999999500000375,0.0999999500000375,0,1e-12,TRUE
+"A","A_k1_P2_PM","S4 cond. mean: bayesmeta vs closed form",0.2999997000003,0.2999997000003,0,1e-12,TRUE
+"A","A_k1_P2_PM","S4 cond. sd: bayesmeta vs closed form",0.0999999500000375,0.0999999500000375,0,1e-12,TRUE
+"A","A_k1_P2_manual","S4 cond. mean: bayesmeta vs closed form",0.2999985000075,0.2999985000075,0,1e-12,TRUE
+"A","A_k1_P2_manual","S4 cond. sd: bayesmeta vs closed form",0.223606238735081,0.223606238735081,2.77555756156289e-17,1e-12,TRUE
+"A","A_k1_P3_0","S4 cond. mean: bayesmeta vs closed form",0.3,0.3,5.55111512312578e-17,1e-12,TRUE
+"A","A_k1_P3_0","S4 cond. sd: bayesmeta vs closed form",0.0894427190999916,0.0894427190999916,0,1e-12,TRUE
+"A","A_k1_P3_PM","S4 cond. mean: bayesmeta vs closed form",0.3,0.3,5.55111512312578e-17,1e-12,TRUE
+"A","A_k1_P3_PM","S4 cond. sd: bayesmeta vs closed form",0.0894427190999916,0.0894427190999916,0,1e-12,TRUE
+"A","A_k1_P3_manual","S4 cond. mean: bayesmeta vs closed form",0.3,0.3,5.55111512312578e-17,1e-12,TRUE
+"A","A_k1_P3_manual","S4 cond. sd: bayesmeta vs closed form",0.149071198499986,0.149071198499986,0,1e-12,TRUE
+"A","A_k2_P1_0","S4 cond. mean: bayesmeta vs closed form",0.27602523659306,0.27602523659306,0,1e-12,TRUE
+"A","A_k2_P1_0","S4 cond. sd: bayesmeta vs closed form",0.119145220618431,0.119145220618431,0,1e-12,TRUE
+"A","A_k2_P1_PM","S3 tau2 PM: uniroot vs metafor rma(method='PM')",0.09375,0.09375,0,1e-09,TRUE
+"A","A_k2_P1_PM","S4 cond. mean: bayesmeta vs closed form",0.313031403169149,0.313031403169149,5.55111512312578e-17,1e-12,TRUE
+"A","A_k2_P1_PM","S4 cond. sd: bayesmeta vs closed form",0.241975558517494,0.241975558517494,0,1e-12,TRUE
+"A","A_k2_P1_manual","S4 cond. mean: bayesmeta vs closed form",0.308474576271186,0.308474576271186,5.55111512312578e-17,1e-12,TRUE
+"A","A_k2_P1_manual","S4 cond. sd: bayesmeta vs closed form",0.184114923579665,0.184114923579665,0,1e-12,TRUE
+"A","A_k2_P2_0","S4 cond. mean: bayesmeta vs closed form",0.279999596800581,0.279999596800581,0,1e-12,TRUE
+"A","A_k2_P2_0","S4 cond. sd: bayesmeta vs closed form",0.119999913600093,0.119999913600093,0,1e-12,TRUE
+"A","A_k2_P2_PM","S4 cond. mean: bayesmeta vs closed form",0.332497932070674,0.332497932070674,0,1e-12,TRUE
+"A","A_k2_P2_PM","S4 cond. sd: bayesmeta vs closed form",0.24938597233235,0.24938597233235,0,1e-12,TRUE
+"A","A_k2_P2_manual","S4 cond. mean: bayesmeta vs closed form",0.319297125273245,0.319297125273245,5.55111512312578e-17,1e-12,TRUE
+"A","A_k2_P2_manual","S4 cond. sd: bayesmeta vs closed form",0.187316833690603,0.187316833690603,0,1e-12,TRUE
+"A","A_k2_P3_0","S4 cond. mean: bayesmeta vs closed form",0.285294117647059,0.285294117647059,0,1e-12,TRUE
+"A","A_k2_P3_0","S4 cond. sd: bayesmeta vs closed form",0.102899151085505,0.102899151085505,0,1e-12,TRUE
+"A","A_k2_P3_PM","S4 cond. mean: bayesmeta vs closed form",0.312720934499419,0.312720934499419,0,1e-12,TRUE
+"A","A_k2_P3_PM","S4 cond. sd: bayesmeta vs closed form",0.156023925189326,0.156023925189326,0,1e-12,TRUE
+"A","A_k2_P3_manual","S4 cond. mean: bayesmeta vs closed form",0.310280373831776,0.310280373831776,5.55111512312578e-17,1e-12,TRUE
+"A","A_k2_P3_manual","S4 cond. sd: bayesmeta vs closed form",0.136717185404933,0.136717185404933,2.77555756156289e-17,1e-12,TRUE
+"A","A_k2h_P1_0","S4 cond. mean: bayesmeta vs closed form",0.214905362776025,0.214905362776025,2.77555756156289e-17,1e-12,TRUE
+"A","A_k2h_P1_0","S4 cond. sd: bayesmeta vs closed form",0.119145220618431,0.119145220618431,0,1e-12,TRUE
+"A","A_k2h_P1_PM","S3 tau2 PM: uniroot vs metafor rma(method='PM')",0,0,0,1e-09,TRUE
+"A","A_k2h_P1_PM","S4 cond. mean: bayesmeta vs closed form",0.214905362776025,0.214905362776025,2.77555756156289e-17,1e-12,TRUE
+"A","A_k2h_P1_PM","S4 cond. sd: bayesmeta vs closed form",0.119145220618431,0.119145220618431,0,1e-12,TRUE
+"A","A_k2h_P1_manual","S4 cond. mean: bayesmeta vs closed form",0.214406779661017,0.214406779661017,2.77555756156289e-17,1e-12,TRUE
+"A","A_k2h_P1_manual","S4 cond. sd: bayesmeta vs closed form",0.184114923579665,0.184114923579665,0,1e-12,TRUE
+"A","A_k2h_P2_0","S4 cond. mean: bayesmeta vs closed form",0.217999686080452,0.217999686080452,0,1e-12,TRUE
+"A","A_k2h_P2_0","S4 cond. sd: bayesmeta vs closed form",0.119999913600093,0.119999913600093,0,1e-12,TRUE
+"A","A_k2h_P2_PM","S4 cond. mean: bayesmeta vs closed form",0.217999686080452,0.217999686080452,0,1e-12,TRUE
+"A","A_k2h_P2_PM","S4 cond. sd: bayesmeta vs closed form",0.119999913600093,0.119999913600093,0,1e-12,TRUE
+"A","A_k2h_P2_manual","S4 cond. mean: bayesmeta vs closed form",0.221929045862997,0.221929045862997,2.77555756156289e-17,1e-12,TRUE
+"A","A_k2h_P2_manual","S4 cond. sd: bayesmeta vs closed form",0.187316833690603,0.187316833690603,0,1e-12,TRUE
+"A","A_k2h_P3_0","S4 cond. mean: bayesmeta vs closed form",0.239705882352941,0.239705882352941,0,1e-12,TRUE
+"A","A_k2h_P3_0","S4 cond. sd: bayesmeta vs closed form",0.102899151085505,0.102899151085505,0,1e-12,TRUE
+"A","A_k2h_P3_PM","S4 cond. mean: bayesmeta vs closed form",0.239705882352941,0.239705882352941,0,1e-12,TRUE
+"A","A_k2h_P3_PM","S4 cond. sd: bayesmeta vs closed form",0.102899151085505,0.102899151085505,0,1e-12,TRUE
+"A","A_k2h_P3_manual","S4 cond. mean: bayesmeta vs closed form",0.258411214953271,0.258411214953271,0,1e-12,TRUE
+"A","A_k2h_P3_manual","S4 cond. sd: bayesmeta vs closed form",0.136717185404933,0.136717185404933,2.77555756156289e-17,1e-12,TRUE
+"A","A_k3_P1_0","S4 cond. mean: bayesmeta vs closed form",0.202762786704281,0.202762786704281,2.77555756156289e-17,1e-12,TRUE
+"A","A_k3_P1_0","S4 cond. sd: bayesmeta vs closed form",0.0704804698268142,0.0704804698268142,0,1e-12,TRUE
+"A","A_k3_P1_PM","S3 tau2 PM: uniroot vs metafor rma(method='PM')",0.00971260433029736,0.00971260433029727,8.67361737988404e-17,1e-09,TRUE
+"A","A_k3_P1_PM","S4 cond. mean: bayesmeta vs closed form",0.207394870736641,0.207394870736641,0,1e-12,TRUE
+"A","A_k3_P1_PM","S4 cond. sd: bayesmeta vs closed form",0.092471014918545,0.092471014918545,1.38777878078145e-17,1e-12,TRUE
+"A","A_k3_P1_manual","S4 cond. mean: bayesmeta vs closed form",0.215134607571504,0.215134607571504,5.55111512312578e-17,1e-12,TRUE
+"A","A_k3_P1_manual","S4 cond. sd: bayesmeta vs closed form",0.137109202029619,0.137109202029619,0,1e-12,TRUE
+"A","A_k3_P2_0","S4 cond. mean: bayesmeta vs closed form",0.203774936790324,0.203774936790324,2.77555756156289e-17,1e-12,TRUE
+"A","A_k3_P2_0","S4 cond. sd: bayesmeta vs closed form",0.0706561628412762,0.0706561628412762,0,1e-12,TRUE
+"A","A_k3_P2_PM","S4 cond. mean: bayesmeta vs closed form",0.209183395780553,0.209183395780553,0,1e-12,TRUE
+"A","A_k3_P2_PM","S4 cond. sd: bayesmeta vs closed form",0.092868883222881,0.092868883222881,1.38777878078145e-17,1e-12,TRUE
+"A","A_k3_P2_manual","S4 cond. mean: bayesmeta vs closed form",0.219255973816951,0.219255973816951,0,1e-12,TRUE
+"A","A_k3_P2_manual","S4 cond. sd: bayesmeta vs closed form",0.138416282611359,0.138416282611359,0,1e-12,TRUE
+"A","A_k3_P3_0","S4 cond. mean: bayesmeta vs closed form",0.214452054794521,0.214452054794521,2.77555756156289e-17,1e-12,TRUE
+"A","A_k3_P3_0","S4 cond. sd: bayesmeta vs closed form",0.0666209889177845,0.0666209889177845,0,1e-12,TRUE
+"A","A_k3_P3_PM","S4 cond. mean: bayesmeta vs closed form",0.225291844152667,0.225291844152667,2.77555756156289e-17,1e-12,TRUE
+"A","A_k3_P3_PM","S4 cond. sd: bayesmeta vs closed form",0.0842310511240637,0.0842310511240637,0,1e-12,TRUE
+"A","A_k3_P3_manual","S4 cond. mean: bayesmeta vs closed form",0.24540579511846,0.24540579511846,2.77555756156289e-17,1e-12,TRUE
+"A","A_k3_P3_manual","S4 cond. sd: bayesmeta vs closed form",0.11381691220254,0.11381691220254,0,1e-12,TRUE
+"A","A_k5_P1_0","S4 cond. mean: bayesmeta vs closed form",0.250635800366924,0.250635800366924,0,1e-12,TRUE
+"A","A_k5_P1_0","S4 cond. sd: bayesmeta vs closed form",0.044518866085285,0.044518866085285,6.93889390390723e-18,1e-12,TRUE
+"A","A_k5_P1_PM","S3 tau2 PM: uniroot vs metafor rma(method='PM')",0.0128926002503828,0.0128926002503829,5.20417042793042e-18,1e-09,TRUE
+"A","A_k5_P1_PM","S4 cond. mean: bayesmeta vs closed form",0.279105907293757,0.279105907293757,0,1e-12,TRUE
+"A","A_k5_P1_PM","S4 cond. sd: bayesmeta vs closed form",0.0710303799959249,0.0710303799959249,0,1e-12,TRUE
+"A","A_k5_P1_manual","S4 cond. mean: bayesmeta vs closed form",0.2914577963295,0.2914577963295,5.55111512312578e-17,1e-12,TRUE
+"A","A_k5_P1_manual","S4 cond. sd: bayesmeta vs closed form",0.10350599360339,0.10350599360339,1.38777878078145e-17,1e-12,TRUE
+"A","A_k5_P2_0","S4 cond. mean: bayesmeta vs closed form",0.251133479429669,0.251133479429669,0,1e-12,TRUE
+"A","A_k5_P2_0","S4 cond. sd: bayesmeta vs closed form",0.0445630439716097,0.0445630439716097,0,1e-12,TRUE
+"A","A_k5_P2_PM","S4 cond. mean: bayesmeta vs closed form",0.280521082956696,0.280521082956696,5.55111512312578e-17,1e-12,TRUE
+"A","A_k5_P2_PM","S4 cond. sd: bayesmeta vs closed form",0.0712102281557297,0.0712102281557297,0,1e-12,TRUE
+"A","A_k5_P2_manual","S4 cond. mean: bayesmeta vs closed form",0.294613823153181,0.294613823153181,5.55111512312578e-17,1e-12,TRUE
+"A","A_k5_P2_manual","S4 cond. sd: bayesmeta vs closed form",0.10406488777007,0.10406488777007,0,1e-12,TRUE
+"A","A_k5_P3_0","S4 cond. mean: bayesmeta vs closed form",0.253444836380103,0.253444836380103,0,1e-12,TRUE
+"A","A_k5_P3_0","S4 cond. sd: bayesmeta vs closed form",0.0434964019558141,0.0434964019558141,0,1e-12,TRUE
+"A","A_k5_P3_PM","S4 cond. mean: bayesmeta vs closed form",0.28271277018689,0.28271277018689,0,1e-12,TRUE
+"A","A_k5_P3_PM","S4 cond. sd: bayesmeta vs closed form",0.0670848374580304,0.0670848374580304,0,1e-12,TRUE
+"A","A_k5_P3_manual","S4 cond. mean: bayesmeta vs closed form",0.295761629400319,0.295761629400319,0,1e-12,TRUE
+"A","A_k5_P3_manual","S4 cond. sd: bayesmeta vs closed form",0.0923158936961995,0.0923158936961995,0,1e-12,TRUE
+"A","A_k5z_P1_0","S4 cond. mean: bayesmeta vs closed form",0.199495126568964,0.199495126568964,2.77555756156289e-17,1e-12,TRUE
+"A","A_k5z_P1_0","S4 cond. sd: bayesmeta vs closed form",0.0502430806696649,0.0502430806696649,6.93889390390723e-18,1e-12,TRUE
+"A","A_k5z_P1_PM","S3 tau2 PM: uniroot vs metafor rma(method='PM')",0,0,0,1e-09,TRUE
+"A","A_k5z_P1_PM","S4 cond. mean: bayesmeta vs closed form",0.199495126568964,0.199495126568964,2.77555756156289e-17,1e-12,TRUE
+"A","A_k5z_P1_PM","S4 cond. sd: bayesmeta vs closed form",0.0502430806696649,0.0502430806696649,6.93889390390723e-18,1e-12,TRUE
+"A","A_k5z_P1_manual","S4 cond. mean: bayesmeta vs closed form",0.197763715951101,0.197763715951101,2.77555756156289e-17,1e-12,TRUE
+"A","A_k5z_P1_manual","S4 cond. sd: bayesmeta vs closed form",0.105742234913465,0.105742234913465,1.38777878078145e-17,1e-12,TRUE
+"A","A_k5z_P2_0","S4 cond. mean: bayesmeta vs closed form",0.199999949384899,0.199999949384899,0,1e-12,TRUE
+"A","A_k5z_P2_0","S4 cond. sd: bayesmeta vs closed form",0.0503066106123515,0.0503066106123515,0,1e-12,TRUE
+"A","A_k5z_P2_PM","S4 cond. mean: bayesmeta vs closed form",0.199999949384899,0.199999949384899,0,1e-12,TRUE
+"A","A_k5z_P2_PM","S4 cond. sd: bayesmeta vs closed form",0.0503066106123515,0.0503066106123515,0,1e-12,TRUE
+"A","A_k5z_P2_manual","S4 cond. mean: bayesmeta vs closed form",0.199999773843093,0.199999773843093,2.77555756156289e-17,1e-12,TRUE
+"A","A_k5z_P2_manual","S4 cond. sd: bayesmeta vs closed form",0.106338353249803,0.106338353249803,0,1e-12,TRUE
+"A","A_k5z_P3_0","S4 cond. mean: bayesmeta vs closed form",0.205950413223141,0.20595041322314,2.77555756156289e-17,1e-12,TRUE
+"A","A_k5z_P3_0","S4 cond. sd: bayesmeta vs closed form",0.0487869376909045,0.0487869376909045,0,1e-12,TRUE
+"A","A_k5z_P3_PM","S4 cond. mean: bayesmeta vs closed form",0.205950413223141,0.20595041322314,2.77555756156289e-17,1e-12,TRUE
+"A","A_k5z_P3_PM","S4 cond. sd: bayesmeta vs closed form",0.0487869376909045,0.0487869376909045,0,1e-12,TRUE
+"A","A_k5z_P3_manual","S4 cond. mean: bayesmeta vs closed form",0.222039232516138,0.222039232516138,0,1e-12,TRUE
+"A","A_k5z_P3_manual","S4 cond. sd: bayesmeta vs closed form",0.0938919219446237,0.0938919219446237,0,1e-12,TRUE
+"A","A_k6_P1_0","S4 cond. mean: bayesmeta vs closed form",0.20336473635127,0.20336473635127,5.55111512312578e-17,1e-12,TRUE
+"A","A_k6_P1_0","S4 cond. sd: bayesmeta vs closed form",0.0438699596140582,0.0438699596140582,0,1e-12,TRUE
+"A","A_k6_P1_PM","S3 tau2 PM: uniroot vs metafor rma(method='PM')",0.0178141135177039,0.0178141135177038,3.46944695195361e-18,1e-09,TRUE
+"A","A_k6_P1_PM","S4 cond. mean: bayesmeta vs closed form",0.237494109879457,0.237494109879457,0,1e-12,TRUE
+"A","A_k6_P1_PM","S4 cond. sd: bayesmeta vs closed form",0.0725505791120625,0.0725505791120625,0,1e-12,TRUE
+"A","A_k6_P1_manual","S4 cond. mean: bayesmeta vs closed form",0.250078037450095,0.250078037450095,5.55111512312578e-17,1e-12,TRUE
+"A","A_k6_P1_manual","S4 cond. sd: bayesmeta vs closed form",0.0952492848270596,0.0952492848270596,0,1e-12,TRUE
+"A","A_k6_P2_0","S4 cond. mean: bayesmeta vs closed form",0.20375684212634,0.20375684212634,0,1e-12,TRUE
+"A","A_k6_P2_0","S4 cond. sd: bayesmeta vs closed form",0.0439122318909884,0.0439122318909884,0,1e-12,TRUE
+"A","A_k6_P2_PM","S4 cond. mean: bayesmeta vs closed form",0.238750669016319,0.238750669016319,0,1e-12,TRUE
+"A","A_k6_P2_PM","S4 cond. sd: bayesmeta vs closed form",0.07274225507803,0.07274225507803,0,1e-12,TRUE
+"A","A_k6_P2_manual","S4 cond. mean: bayesmeta vs closed form",0.25236739305558,0.25236739305558,0,1e-12,TRUE
+"A","A_k6_P2_manual","S4 cond. sd: bayesmeta vs closed form",0.0956842744362754,0.0956842744362754,1.38777878078145e-17,1e-12,TRUE
+"A","A_k6_P3_0","S4 cond. mean: bayesmeta vs closed form",0.208183108587651,0.208183108587651,5.55111512312578e-17,1e-12,TRUE
+"A","A_k6_P3_0","S4 cond. sd: bayesmeta vs closed form",0.0428905881867287,0.0428905881867287,6.93889390390723e-18,1e-12,TRUE
+"A","A_k6_P3_PM","S4 cond. mean: bayesmeta vs closed form",0.245906593639583,0.245906593639583,2.77555756156289e-17,1e-12,TRUE
+"A","A_k6_P3_PM","S4 cond. sd: bayesmeta vs closed form",0.0683610640402846,0.0683610640402846,0,1e-12,TRUE
+"A","A_k6_P3_manual","S4 cond. mean: bayesmeta vs closed form",0.261239424451246,0.261239424451246,0,1e-12,TRUE
+"A","A_k6_P3_manual","S4 cond. sd: bayesmeta vs closed form",0.0863146975603579,0.0863146975603579,0,1e-12,TRUE
+"A","A_k10_P1_0","S4 cond. mean: bayesmeta vs closed form",0.176156544511077,0.176156544511077,2.77555756156289e-17,1e-12,TRUE
+"A","A_k10_P1_0","S4 cond. sd: bayesmeta vs closed form",0.0414179915746673,0.0414179915746673,0,1e-12,TRUE
+"A","A_k10_P1_PM","S3 tau2 PM: uniroot vs metafor rma(method='PM')",0.00329428149144385,0.00329428149144385,1.30104260698261e-18,1e-09,TRUE
+"A","A_k10_P1_PM","S4 cond. mean: bayesmeta vs closed form",0.182710145216678,0.182710145216678,0,1e-12,TRUE
+"A","A_k10_P1_PM","S4 cond. sd: bayesmeta vs closed form",0.0461842377089963,0.0461842377089963,0,1e-12,TRUE
+"A","A_k10_P1_manual","S4 cond. mean: bayesmeta vs closed form",0.210894322441653,0.210894322441653,0,1e-12,TRUE
+"A","A_k10_P1_manual","S4 cond. sd: bayesmeta vs closed form",0.078216496284953,0.078216496284953,0,1e-12,TRUE
+"A","A_k10_P2_0","S4 cond. mean: bayesmeta vs closed form",0.176459221216016,0.176459221216017,2.77555756156289e-17,1e-12,TRUE
+"A","A_k10_P2_0","S4 cond. sd: bayesmeta vs closed form",0.0414535590321228,0.0414535590321228,0,1e-12,TRUE
+"A","A_k10_P2_PM","S4 cond. mean: bayesmeta vs closed form",0.183100656898875,0.183100656898875,2.77555756156289e-17,1e-12,TRUE
+"A","A_k10_P2_PM","S4 cond. sd: bayesmeta vs closed form",0.0462335668189962,0.0462335668189962,0,1e-12,TRUE
+"A","A_k10_P2_manual","S4 cond. mean: bayesmeta vs closed form",0.212192347273955,0.212192347273955,0,1e-12,TRUE
+"A","A_k10_P2_manual","S4 cond. sd: bayesmeta vs closed form",0.0784568327985055,0.0784568327985055,0,1e-12,TRUE
+"A","A_k10_P3_0","S4 cond. mean: bayesmeta vs closed form",0.181547945440883,0.181547945440883,2.77555756156289e-17,1e-12,TRUE
+"A","A_k10_P3_0","S4 cond. sd: bayesmeta vs closed form",0.0405908406188962,0.0405908406188962,0,1e-12,TRUE
+"A","A_k10_P3_PM","S4 cond. mean: bayesmeta vs closed form",0.18903073582147,0.18903073582147,2.77555756156289e-17,1e-12,TRUE
+"A","A_k10_P3_PM","S4 cond. sd: bayesmeta vs closed form",0.0450456477627282,0.0450456477627282,6.93889390390723e-18,1e-12,TRUE
+"A","A_k10_P3_manual","S4 cond. mean: bayesmeta vs closed form",0.223902838707743,0.223902838707743,0,1e-12,TRUE
+"A","A_k10_P3_manual","S4 cond. sd: bayesmeta vs closed form",0.0730380673999691,0.0730380673999691,0,1e-12,TRUE
+"A","A_k4s_P1_0","S4 cond. mean: bayesmeta vs closed form",1.12778973363909,1.12778973363909,0,1e-12,TRUE
+"A","A_k4s_P1_0","S4 cond. sd: bayesmeta vs closed form",0.249465825505022,0.249465825505022,0,1e-12,TRUE
+"A","A_k4s_P1_PM","S3 tau2 PM: uniroot vs metafor rma(method='PM')",0.55762758050546,0.557627580505461,2.22044604925031e-16,1e-09,TRUE
+"A","A_k4s_P1_PM","S4 cond. mean: bayesmeta vs closed form",1.15949399578806,1.15949399578806,1.91501297748521e-16,1e-12,TRUE
+"A","A_k4s_P1_PM","S4 cond. sd: bayesmeta vs closed form",0.419739265396377,0.419739265396377,0,1e-12,TRUE
+"A","A_k4s_P1_manual","S4 cond. mean: bayesmeta vs closed form",1.15451809353618,1.15451809353618,0,1e-12,TRUE
+"A","A_k4s_P1_manual","S4 cond. sd: bayesmeta vs closed form",0.268849569893398,0.268849569893398,0,1e-12,TRUE
+"A","A_k4s_P2_0","S4 cond. mean: bayesmeta vs closed form",1.20262547898369,1.20262547898369,0,1e-12,TRUE
+"A","A_k4s_P2_0","S4 cond. sd: bayesmeta vs closed form",0.257609687995442,0.257609687995442,0,1e-12,TRUE
+"A","A_k4s_P2_PM","S4 cond. mean: bayesmeta vs closed form",1.40743205869521,1.40743205869521,1.57765771749495e-16,1e-12,TRUE
+"A","A_k4s_P2_PM","S4 cond. sd: bayesmeta vs closed form",0.462443911236031,0.462443911236031,0,1e-12,TRUE
+"A","A_k4s_P2_manual","S4 cond. mean: bayesmeta vs closed form",1.24445868593081,1.24445868593081,0,1e-12,TRUE
+"A","A_k4s_P2_manual","S4 cond. sd: bayesmeta vs closed form",0.27912530838625,0.27912530838625,0,1e-12,TRUE
+"A","A_k4s_P3_0","S4 cond. mean: bayesmeta vs closed form",0.639453318430696,0.639453318430696,1.11022302462516e-16,1e-12,TRUE
+"A","A_k4s_P3_0","S4 cond. sd: bayesmeta vs closed form",0.157978486120539,0.157978486120539,0,1e-12,TRUE
+"A","A_k4s_P3_PM","S4 cond. mean: bayesmeta vs closed form",0.474500395885992,0.474500395885992,0,1e-12,TRUE
+"A","A_k4s_P3_PM","S4 cond. sd: bayesmeta vs closed form",0.183568208779695,0.183568208779695,0,1e-12,TRUE
+"A","A_k4s_P3_manual","S4 cond. mean: bayesmeta vs closed form",0.620398951033919,0.62039895103392,1.11022302462516e-16,1e-12,TRUE
+"A","A_k4s_P3_manual","S4 cond. sd: bayesmeta vs closed form",0.162574616706184,0.162574616706184,0,1e-12,TRUE
+"A","A_lin9_P1_0","S4 cond. mean: bayesmeta vs closed form",-0.360057946307051,-0.360057946307052,4.9960036108132e-16,1e-12,TRUE
+"A","A_lin9_P1_0","S4 cond. sd: bayesmeta vs closed form",0.115675022177155,0.115675022177155,2.77555756156289e-17,1e-12,TRUE
+"A","A_lin9_P1_PM","S3 tau2 PM: uniroot vs metafor rma(method='PM')",0.138591595483779,0.138591595483779,1.94289029309402e-16,1e-09,TRUE
+"A","A_lin9_P1_PM","S4 cond. mean: bayesmeta vs closed form",-0.411940678117273,-0.411940678117274,8.32667268468867e-16,1e-12,TRUE
+"A","A_lin9_P1_PM","S4 cond. sd: bayesmeta vs closed form",0.18076739819392,0.18076739819392,0,1e-12,TRUE
+"A","A_lin9_P1_manual","S4 cond. mean: bayesmeta vs closed form",-0.378020319489149,-0.37802031948915,6.10622663543836e-16,1e-12,TRUE
+"A","A_lin9_P1_manual","S4 cond. sd: bayesmeta vs closed form",0.139174859539493,0.139174859539493,0,1e-12,TRUE
+"A","A_lin9_P2_0","S4 cond. mean: bayesmeta vs closed form",-0.3649406229087,-0.364940622908701,5.55111512312578e-16,1e-12,TRUE
+"A","A_lin9_P2_0","S4 cond. sd: bayesmeta vs closed form",0.116456704411045,0.116456704411045,2.77555756156289e-17,1e-12,TRUE
+"A","A_lin9_P2_PM","S4 cond. mean: bayesmeta vs closed form",-0.425854883671139,-0.42585488367114,7.7715611723761e-16,1e-12,TRUE
+"A","A_lin9_P2_PM","S4 cond. sd: bayesmeta vs closed form",0.183794953826652,0.183794953826652,2.77555756156289e-17,1e-12,TRUE
+"A","A_lin9_P2_manual","S4 cond. mean: bayesmeta vs closed form",-0.385486304345051,-0.385486304345051,6.10622663543836e-16,1e-12,TRUE
+"A","A_lin9_P2_manual","S4 cond. sd: bayesmeta vs closed form",0.14054250684004,0.14054250684004,0,1e-12,TRUE
+"A","A_lin9_P3_0","S4 cond. mean: bayesmeta vs closed form",-0.196575074508727,-0.196575074508727,3.88578058618805e-16,1e-12,TRUE
+"A","A_lin9_P3_0","S4 cond. sd: bayesmeta vs closed form",0.100638847358672,0.100638847358672,1.38777878078145e-17,1e-12,TRUE
+"A","A_lin9_P3_PM","S4 cond. mean: bayesmeta vs closed form",-0.0935209779524027,-0.0935209779524032,4.44089209850063e-16,1e-12,TRUE
+"A","A_lin9_P3_PM","S4 cond. sd: bayesmeta vs closed form",0.135329640917189,0.135329640917189,0,1e-12,TRUE
+"A","A_lin9_P3_manual","S4 cond. mean: bayesmeta vs closed form",-0.158886308081214,-0.158886308081214,4.16333634234434e-16,1e-12,TRUE
+"A","A_lin9_P3_manual","S4 cond. sd: bayesmeta vs closed form",0.114990256357395,0.114990256357395,0,1e-12,TRUE
+"B","B_k2","S2 halfNormal(0.5): dposterior vs L*prior/Z at tau=0.09663",1.24943881282258,1.24943881282258,5.33146407762253e-16,1e-09,TRUE
+"B","B_k2","S2 halfNormal(0.5): dposterior vs L*prior/Z at tau=0.3407",1.61642097639597,1.61642097639597,2.74736109178823e-16,1e-09,TRUE
+"B","B_k2","S2 halfNormal(0.5): dposterior vs L*prior/Z at tau=0.7443",0.464029167838554,0.464029167838554,1.11022302462516e-16,1e-09,TRUE
+"B","B_k2","S1 halfNormal(0.5): mean mu",0.3282818493506,0.328281849350596,4.10782519111308e-15,1e-08,TRUE
+"B","B_k2","S1 halfNormal(0.5): sd mu",0.353487815910901,0.353487815910888,1.31006316905768e-14,1e-08,TRUE
+"B","B_k2","S2 halfNormal(1.0): dposterior vs L*prior/Z at tau=0.1442",0.930363301530364,0.930363301530364,1.11022302462516e-16,1e-09,TRUE
+"B","B_k2","S2 halfNormal(1.0): dposterior vs L*prior/Z at tau=0.5139",0.930044734120155,0.930044734120155,3.33066907387547e-16,1e-09,TRUE
+"B","B_k2","S2 halfNormal(1.0): dposterior vs L*prior/Z at tau=1.296",0.226808669192191,0.226808669192191,5.55111512312578e-17,1e-09,TRUE
+"B","B_k2","S1 halfNormal(1.0): mean mu",0.335254588996537,0.335254588996534,2.83106871279415e-15,1e-08,TRUE
+"B","B_k2","S1 halfNormal(1.0): sd mu",0.576174932948897,0.576174932948883,1.3988810110277e-14,1e-08,TRUE
+"B","B_k2","S2 halfCauchy(0.5): dposterior vs L*prior/Z at tau=0.09837",1.21800000146977,1.21800000146977,1.82302631081353e-16,1e-09,TRUE
+"B","B_k2","S2 halfCauchy(0.5): dposterior vs L*prior/Z at tau=0.3703",1.27968959658348,1.27968959658348,1.73514425308955e-16,1e-09,TRUE
+"B","B_k2","S2 halfCauchy(0.5): dposterior vs L*prior/Z at tau=1.145",0.155568336948171,0.155568336948171,8.32667268468867e-17,1e-09,TRUE
+"B","B_k2","S1 halfCauchy(0.5): mean mu",0.329829092473799,0.329829092473794,4.21884749357559e-15,1e-08,TRUE
+"B","B_k2","S2 halfCauchy(1.0): dposterior vs L*prior/Z at tau=0.1429",0.931345185449472,0.931345185449472,3.33066907387547e-16,1e-09,TRUE
+"B","B_k2","S2 halfCauchy(1.0): dposterior vs L*prior/Z at tau=0.5284",0.830683440694684,0.830683440694684,1.11022302462516e-16,1e-09,TRUE
+"B","B_k2","S2 halfCauchy(1.0): dposterior vs L*prior/Z at tau=1.761",0.0977954249134982,0.0977954249134982,0,1e-09,TRUE
+"B","B_k2","S1 halfCauchy(1.0): mean mu",0.335513817704805,0.335513817704802,2.83106871279415e-15,1e-08,TRUE
+"B","B_k2","S2 invGamma(0.1, 0.1): dposterior vs L*prior/Z at tau=0.3092",1.1116183062023,1.1116183062023,0,1e-09,TRUE
+"B","B_k2","S2 invGamma(0.1, 0.1): dposterior vs L*prior/Z at tau=0.71",0.678231055155072,0.678231055155072,0,1e-09,TRUE
+"B","B_k2","S2 invGamma(0.1, 0.1): dposterior vs L*prior/Z at tau=2.995",0.0395719986759399,0.0395719986759399,1.38777878078145e-17,1e-09,TRUE
+"B","B_k2","S1 invGamma(0.1, 0.1): tau2 mode, own density",0.0914818841855505,0.0914818841942651,8.71459848728051e-12,1e-07,TRUE
+"B","B_k2","S1 invGamma(0.1, 0.1): mean mu",0.343297707388394,0.343297707388394,5.55111512312578e-17,1e-08,TRUE
+"B","B_k2","S2 uniform(5): dposterior vs L*prior/Z at tau=0.2412",0.576908655212394,0.576908655212394,1.11022302462516e-16,1e-09,TRUE
+"B","B_k2","S2 uniform(5): dposterior vs L*prior/Z at tau=1.152",0.284364873712559,0.284364873712559,1.11022302462516e-16,1e-09,TRUE
+"B","B_k2","S2 uniform(5): dposterior vs L*prior/Z at tau=3.744",0.0921869159851631,0.0921869159851631,0,1e-09,TRUE
+"B","B_k2","S1 uniform(5): mean mu",0.342241512404764,0.342241512404763,1.27675647831893e-15,1e-08,TRUE
+"B","B_k2","S1 uniform(5): sd mu",1.46459965064715,1.46459965064714,1.1977009404124e-14,1e-08,TRUE
+"B","B_k2","S1 halfNormal(0.5): weight",0.248912991738551,0.248912991738557,6.38378239159465e-15,1e-08,TRUE
+"B","B_k2","S1 halfNormal(1.0): weight",0.208870799549753,0.208870799549751,1.88737914186277e-15,1e-08,TRUE
+"B","B_k2","S1 halfCauchy(0.5): weight",0.201567527238223,0.201567527238228,4.82947015711943e-15,1e-08,TRUE
+"B","B_k2","S1 halfCauchy(1.0): weight",0.164024856598222,0.164024856598221,1.36002320516582e-15,1e-08,TRUE
+"B","B_k2","S1 invGamma(0.1, 0.1): weight",0.0690980501507219,0.0690980501507177,4.17721413015215e-15,1e-08,TRUE
+"B","B_k2","S1 uniform(5): weight",0.10752577472453,0.107525774724526,3.77475828372553e-15,1e-08,TRUE
+"B","B_k2","S1 BMA: mixture CDF at reference 2.5% point",0.0250000000000015,0.025,1.51961776495568e-15,1e-08,TRUE
+"B","B_k2","S1 BMA: mixture CDF at reference 97.5% point",0.974999999999998,0.975,1.77635683940025e-15,1e-08,TRUE
+"B","B_k2h","S2 halfNormal(0.5): dposterior vs L*prior/Z at tau=0.03321",2.97315646656807,2.97315646656807,2.98732485049922e-16,1e-09,TRUE
+"B","B_k2h","S2 halfNormal(0.5): dposterior vs L*prior/Z at tau=0.1945",1.91027847310958,1.91027847310958,3.48710318496524e-16,1e-09,TRUE
+"B","B_k2h","S2 halfNormal(0.5): dposterior vs L*prior/Z at tau=0.59",0.441569677134058,0.441569677134058,5.55111512312578e-17,1e-09,TRUE
+"B","B_k2h","S1 halfNormal(0.5): mean mu",0.221552569384333,0.221552569384332,1.08246744900953e-15,1e-08,TRUE
+"B","B_k2h","S1 halfNormal(0.5): sd mu",0.278042570748776,0.278042570748744,3.2085445411667e-14,1e-08,TRUE
+"B","B_k2h","S2 halfNormal(1.0): dposterior vs L*prior/Z at tau=0.04528",2.16262185123683,2.16262185123683,2.05347601383054e-16,1e-09,TRUE
+"B","B_k2h","S2 halfNormal(1.0): dposterior vs L*prior/Z at tau=0.2912",1.12664311551899,1.12664311551899,3.94170260069881e-16,1e-09,TRUE
+"B","B_k2h","S2 halfNormal(1.0): dposterior vs L*prior/Z at tau=1.051",0.217380946093823,0.217380946093823,5.55111512312578e-17,1e-09,TRUE
+"B","B_k2h","S1 halfNormal(1.0): mean mu",0.222307858155439,0.222307858155438,8.04911692853238e-16,1e-08,TRUE
+"B","B_k2h","S1 halfNormal(1.0): sd mu",0.458153785013292,0.458153785013247,4.44644321362375e-14,1e-08,TRUE
+"B","B_k2h","S2 halfCauchy(0.5): dposterior vs L*prior/Z at tau=0.03268",3.0184354235947,3.0184354235947,1.47125628853504e-16,1e-09,TRUE
+"B","B_k2h","S2 halfCauchy(0.5): dposterior vs L*prior/Z at tau=0.1954",1.81245280610895,1.81245280610895,4.90042232661994e-16,1e-09,TRUE
+"B","B_k2h","S2 halfCauchy(0.5): dposterior vs L*prior/Z at tau=0.7537",0.219126387572043,0.219126387572043,1.11022302462516e-16,1e-09,TRUE
+"B","B_k2h","S1 halfCauchy(0.5): mean mu",0.221614059603423,0.221614059603422,1.02695629777827e-15,1e-08,TRUE
+"B","B_k2h","S2 halfCauchy(1.0): dposterior vs L*prior/Z at tau=0.04443",2.2041195891585,2.2041195891585,2.01481449570352e-16,1e-09,TRUE
+"B","B_k2h","S2 halfCauchy(1.0): dposterior vs L*prior/Z at tau=0.2876",1.1161352337517,1.1161352337517,3.97881185380496e-16,1e-09,TRUE
+"B","B_k2h","S2 halfCauchy(1.0): dposterior vs L*prior/Z at tau=1.258",0.125025859932363,0.125025859932363,5.55111512312578e-17,1e-09,TRUE
+"B","B_k2h","S1 halfCauchy(1.0): mean mu",0.22230103115654,0.222301031156539,9.43689570931383e-16,1e-08,TRUE
+"B","B_k2h","S2 invGamma(0.1, 0.1): dposterior vs L*prior/Z at tau=0.2673",1.35737871423338,1.35737871423338,8.17916925455979e-16,1e-09,TRUE
+"B","B_k2h","S2 invGamma(0.1, 0.1): dposterior vs L*prior/Z at tau=0.5986",0.815839572756718,0.815839572756717,7.7715611723761e-16,1e-09,TRUE
+"B","B_k2h","S2 invGamma(0.1, 0.1): dposterior vs L*prior/Z at tau=2.508",0.0473015287360144,0.0473015287360144,4.85722573273506e-17,1e-09,TRUE
+"B","B_k2h","S1 invGamma(0.1, 0.1): tau2 mode, own density",0.0694199257038272,0.069419924616838,1.08698916534422e-09,1e-07,TRUE
+"B","B_k2h","S1 invGamma(0.1, 0.1): mean mu",0.22415016677335,0.22415016677335,2.22044604925031e-16,1e-08,TRUE
+"B","B_k2h","S2 uniform(5): dposterior vs L*prior/Z at tau=0.07439",1.2764697930367,1.2764697930367,1.73952103008086e-16,1e-09,TRUE
+"B","B_k2h","S2 uniform(5): dposterior vs L*prior/Z at tau=0.6594",0.364244536922585,0.364244536922585,2.22044604925031e-16,1e-09,TRUE
+"B","B_k2h","S2 uniform(5): dposterior vs L*prior/Z at tau=3.345",0.0743359439330989,0.0743359439330989,1.38777878078145e-17,1e-09,TRUE
+"B","B_k2h","S1 uniform(5): mean mu",0.223281077673996,0.223281077673995,7.21644966006352e-16,1e-08,TRUE
+"B","B_k2h","S1 uniform(5): sd mu",1.25080936323647,1.25080936323639,6.39074667351239e-14,1e-08,TRUE
+"B","B_k2h","S1 halfNormal(0.5): weight",0.29180964940912,0.291809649409135,1.45994327738208e-14,1e-08,TRUE
+"B","B_k2h","S1 halfNormal(1.0): weight",0.198058133585416,0.198058133585411,4.85722573273506e-15,1e-08,TRUE
+"B","B_k2h","S1 halfCauchy(0.5): weight",0.228985748912551,0.228985748912564,1.25732757538799e-14,1e-08,TRUE
+"B","B_k2h","S1 halfCauchy(1.0): weight",0.15507615205057,0.155076152050567,3.21964677141295e-15,1e-08,TRUE
+"B","B_k2h","S1 invGamma(0.1, 0.1): weight",0.0458160810576158,0.0458160810576051,1.06858966120171e-14,1e-08,TRUE
+"B","B_k2h","S1 uniform(5): weight",0.0802542349847275,0.0802542349847191,8.3544282603043e-15,1e-08,TRUE
+"B","B_k2h","S1 BMA: mixture CDF at reference 2.5% point",0.0250000000000058,0.025,5.84254866708989e-15,1e-08,TRUE
+"B","B_k2h","S1 BMA: mixture CDF at reference 97.5% point",0.974999999999994,0.975,5.99520433297585e-15,1e-08,TRUE
+"B","B_k3","S2 halfNormal(0.5): dposterior vs L*prior/Z at tau=0.03433",2.95635687543994,2.95635687543994,6.00860083624346e-16,1e-09,TRUE
+"B","B_k3","S2 halfNormal(0.5): dposterior vs L*prior/Z at tau=0.1715",2.51847838337453,2.51847838337454,3.52664698479582e-16,1e-09,TRUE
+"B","B_k3","S2 halfNormal(0.5): dposterior vs L*prior/Z at tau=0.4735",0.541793630958036,0.541793630958036,1.11022302462516e-16,1e-09,TRUE
+"B","B_k3","S1 halfNormal(0.5): mean mu",0.216796947370276,0.216796947370272,3.58046925441613e-15,1e-08,TRUE
+"B","B_k3","S1 halfNormal(0.5): sd mu",0.184779834824435,0.184779834824414,2.12330153459561e-14,1e-08,TRUE
+"B","B_k3","S2 halfNormal(1.0): dposterior vs L*prior/Z at tau=0.04085",2.49929805504456,2.49929805504455,3.55371148273987e-16,1e-09,TRUE
+"B","B_k3","S2 halfNormal(1.0): dposterior vs L*prior/Z at tau=0.208",1.92909530528141,1.92909530528141,3.45308919134984e-16,1e-09,TRUE
+"B","B_k3","S2 halfNormal(1.0): dposterior vs L*prior/Z at tau=0.6817",0.300957962124881,0.300957962124881,1.11022302462516e-16,1e-09,TRUE
+"B","B_k3","S1 halfNormal(1.0): mean mu",0.218817613161547,0.218817613161544,3.44169137633799e-15,1e-08,TRUE
+"B","B_k3","S1 halfNormal(1.0): sd mu",0.26012956181738,0.260129561817353,2.71449529520851e-14,1e-08,TRUE
+"B","B_k3","S2 halfCauchy(0.5): dposterior vs L*prior/Z at tau=0.03264",3.10099269314398,3.10099269314398,1.43208725009867e-16,1e-09,TRUE
+"B","B_k3","S2 halfCauchy(0.5): dposterior vs L*prior/Z at tau=0.1647",2.59068279839964,2.59068279839964,6.85671298893702e-16,1e-09,TRUE
+"B","B_k3","S2 halfCauchy(0.5): dposterior vs L*prior/Z at tau=0.4886",0.434239686562669,0.434239686562669,0,1e-09,TRUE
+"B","B_k3","S1 halfCauchy(0.5): mean mu",0.216531133779175,0.216531133779171,3.63598040564739e-15,1e-08,TRUE
+"B","B_k3","S1 halfCauchy(0.5): sd mu",0.2227998886346,0.222799888634571,2.8421709430404e-14,1e-08,TRUE
+"B","B_k3","S2 halfCauchy(1.0): dposterior vs L*prior/Z at tau=0.03943",2.58552253754051,2.58552253754051,1.37407956311223e-15,1e-09,TRUE
+"B","B_k3","S2 halfCauchy(1.0): dposterior vs L*prior/Z at tau=0.2004",2.02134133101198,2.02134133101198,2.19700256971311e-16,1e-09,TRUE
+"B","B_k3","S2 halfCauchy(1.0): dposterior vs L*prior/Z at tau=0.6637",0.286804958516555,0.286804958516555,5.55111512312578e-17,1e-09,TRUE
+"B","B_k3","S1 halfCauchy(1.0): mean mu",0.218491820845302,0.218491820845299,3.52495810318487e-15,1e-08,TRUE
+"B","B_k3","S1 halfCauchy(1.0): sd mu",0.30342156196312,0.303421561963087,3.3584246494911e-14,1e-08,TRUE
+"B","B_k3","S2 invGamma(0.1, 0.1): dposterior vs L*prior/Z at tau=0.2303",1.97969768898402,1.97969768898402,3.36482594530356e-16,1e-09,TRUE
+"B","B_k3","S2 invGamma(0.1, 0.1): dposterior vs L*prior/Z at tau=0.416",1.73120926413085,1.73120926413085,6.41299147149921e-16,1e-09,TRUE
+"B","B_k3","S2 invGamma(0.1, 0.1): dposterior vs L*prior/Z at tau=1.009",0.203259986099014,0.203259986099014,1.38777878078145e-16,1e-09,TRUE
+"B","B_k3","S1 invGamma(0.1, 0.1): tau2 mode, own density",0.0624390320376899,0.0624390311031975,9.34492448700919e-10,1e-07,TRUE
+"B","B_k3","S1 invGamma(0.1, 0.1): mean mu",0.227615029093175,0.227615029093175,8.32667268468867e-17,1e-08,TRUE
+"B","B_k3","S1 invGamma(0.1, 0.1): sd mu",0.686834685371308,0.686834685371311,2.66453525910038e-15,1e-08,TRUE
+"B","B_k3","S2 uniform(5): dposterior vs L*prior/Z at tau=0.04779",2.14858632108327,2.14858632108327,6.20067072231236e-16,1e-09,TRUE
+"B","B_k3","S2 uniform(5): dposterior vs L*prior/Z at tau=0.2544",1.39981028657276,1.39981028657276,1.58624784411805e-16,1e-09,TRUE
+"B","B_k3","S2 uniform(5): dposterior vs L*prior/Z at tau=1.236",0.105538551842056,0.105538551842056,5.55111512312578e-17,1e-09,TRUE
+"B","B_k3","S1 uniform(5): mean mu",0.220723597000692,0.220723597000688,3.33066907387547e-15,1e-08,TRUE
+"B","B_k3","S1 uniform(5): sd mu",0.513845981728786,0.513845981728738,4.84057238736568e-14,1e-08,TRUE
+"B","B_k3","S1 halfNormal(0.5): weight",0.323488653748405,0.323488653748413,7.54951656745106e-15,1e-08,TRUE
+"B","B_k3","S1 halfNormal(1.0): weight",0.193210677279196,0.193210677279192,4.02455846426619e-15,1e-08,TRUE
+"B","B_k3","S1 halfCauchy(0.5): weight",0.245091346207872,0.245091346207882,9.29811783123569e-15,1e-08,TRUE
+"B","B_k3","S1 halfCauchy(1.0): weight",0.148639630970658,0.148639630970656,1.80411241501588e-15,1e-08,TRUE
+"B","B_k3","S1 invGamma(0.1, 0.1): weight",0.032686819602505,0.0326868196024969,8.06993361024411e-15,1e-08,TRUE
+"B","B_k3","S1 uniform(5): weight",0.0568828721913629,0.0568828721913598,3.08780778723872e-15,1e-08,TRUE
+"B","B_k3","S1 BMA: mixture CDF at reference 2.5% point",0.0250000000000066,0.025,6.60235754956773e-15,1e-08,TRUE
+"B","B_k3","S1 BMA: mixture CDF at reference 97.5% point",0.974999999999994,0.975,6.21724893790088e-15,1e-08,TRUE
+"B","B_k5","S2 halfNormal(0.5): dposterior vs L*prior/Z at tau=0.0501",2.84515502744173,2.84515502744173,7.80430601437864e-16,1e-09,TRUE
+"B","B_k5","S2 halfNormal(0.5): dposterior vs L*prior/Z at tau=0.1469",4.1573350210421,4.1573350210421,0,1e-09,TRUE
+"B","B_k5","S2 halfNormal(0.5): dposterior vs L*prior/Z at tau=0.3237",0.90497591734259,0.90497591734259,2.22044604925031e-16,1e-09,TRUE
+"B","B_k5","S1 halfNormal(0.5): mean mu",0.285164909042645,0.28516490904264,4.94049245958195e-15,1e-08,TRUE
+"B","B_k5","S1 halfNormal(0.5): sd mu",0.108382266511106,0.1083822665111,5.63438184997267e-15,1e-08,TRUE
+"B","B_k5","S2 halfNormal(1.0): dposterior vs L*prior/Z at tau=0.05272",2.76013743071536,2.76013743071536,3.21787752238819e-16,1e-09,TRUE
+"B","B_k5","S2 halfNormal(1.0): dposterior vs L*prior/Z at tau=0.1545",3.83594996970591,3.83594996970591,0,1e-09,TRUE
+"B","B_k5","S2 halfNormal(1.0): dposterior vs L*prior/Z at tau=0.3604",0.719838853980789,0.719838853980789,1.11022302462516e-16,1e-09,TRUE
+"B","B_k5","S1 halfNormal(1.0): mean mu",0.286382770024031,0.286382770024026,4.71844785465692e-15,1e-08,TRUE
+"B","B_k5","S1 halfNormal(1.0): sd mu",0.120547944659054,0.120547944659047,6.45317133063372e-15,1e-08,TRUE
+"B","B_k5","S2 halfCauchy(0.5): dposterior vs L*prior/Z at tau=0.04831",2.90352241373842,2.90352241373842,6.11793740938652e-16,1e-09,TRUE
+"B","B_k5","S2 halfCauchy(0.5): dposterior vs L*prior/Z at tau=0.1425",4.31258446551059,4.31258446551058,4.11900764751732e-16,1e-09,TRUE
+"B","B_k5","S2 halfCauchy(0.5): dposterior vs L*prior/Z at tau=0.3129",0.924361710618819,0.924361710618819,4.44089209850063e-16,1e-09,TRUE
+"B","B_k5","S1 halfCauchy(0.5): mean mu",0.284528832119125,0.28452883211912,5.05151476204446e-15,1e-08,TRUE
+"B","B_k5","S1 halfCauchy(0.5): sd mu",0.107532015001956,0.10753201500195,6.06459327201492e-15,1e-08,TRUE
+"B","B_k5","S2 halfCauchy(1.0): dposterior vs L*prior/Z at tau=0.05194",2.78439713061433,2.78439713061432,1.75441256372539e-15,1e-09,TRUE
+"B","B_k5","S2 halfCauchy(1.0): dposterior vs L*prior/Z at tau=0.1523",3.92273639104842,3.92273639104842,3.39627111470041e-16,1e-09,TRUE
+"B","B_k5","S2 halfCauchy(1.0): dposterior vs L*prior/Z at tau=0.3505",0.757051042311196,0.757051042311196,3.33066907387547e-16,1e-09,TRUE
+"B","B_k5","S1 halfCauchy(1.0): mean mu",0.28605042146511,0.286050421465106,4.82947015711943e-15,1e-08,TRUE
+"B","B_k5","S1 halfCauchy(1.0): sd mu",0.118658183342824,0.118658183342818,6.07847105982273e-15,1e-08,TRUE
+"B","B_k5","S2 invGamma(0.1, 0.1): dposterior vs L*prior/Z at tau=0.1947",2.97930228807862,2.97930228807863,1.49058123986626e-15,1e-09,TRUE
+"B","B_k5","S2 invGamma(0.1, 0.1): dposterior vs L*prior/Z at tau=0.3021",3.39683256153133,3.39683256153134,3.92208801999232e-16,1e-09,TRUE
+"B","B_k5","S2 invGamma(0.1, 0.1): dposterior vs L*prior/Z at tau=0.5376",0.627637332252095,0.627637332252096,9.99200722162641e-16,1e-09,TRUE
+"B","B_k5","S1 invGamma(0.1, 0.1): tau2 mode, own density",0.0498537323617851,0.0498537323589018,2.88333246167838e-12,1e-07,TRUE
+"B","B_k5","S1 invGamma(0.1, 0.1): mean mu",0.30228580077292,0.30228580077292,3.88578058618805e-16,1e-08,TRUE
+"B","B_k5","S1 invGamma(0.1, 0.1): sd mu",0.18247343732957,0.18247343732957,2.77555756156289e-16,1e-08,TRUE
+"B","B_k5","S2 uniform(5): dposterior vs L*prior/Z at tau=0.05388",2.72395037595983,2.72395037595983,1.63031314288749e-16,1e-09,TRUE
+"B","B_k5","S2 uniform(5): dposterior vs L*prior/Z at tau=0.1581",3.6874438561327,3.6874438561327,4.81731223228237e-16,1e-09,TRUE
+"B","B_k5","S2 uniform(5): dposterior vs L*prior/Z at tau=0.3827",0.623796367999592,0.623796367999593,1.11022302462516e-16,1e-09,TRUE
+"B","B_k5","S1 uniform(5): mean mu",0.286953300665324,0.28695330066532,4.71844785465692e-15,1e-08,TRUE
+"B","B_k5","S1 uniform(5): sd mu",0.134597995957432,0.134597995957425,6.99440505513849e-15,1e-08,TRUE
+"B","B_k5","S1 halfNormal(0.5): weight",0.34323622494023,0.343236224940232,1.55431223447522e-15,1e-08,TRUE
+"B","B_k5","S1 halfNormal(1.0): weight",0.18499927897788,0.184999278977879,1.13797860024079e-15,1e-08,TRUE
+"B","B_k5","S1 halfCauchy(0.5): weight",0.259641112479356,0.259641112479359,3.1641356201817e-15,1e-08,TRUE
+"B","B_k5","S1 halfCauchy(1.0): weight",0.144379905820743,0.144379905820743,4.16333634234434e-16,1e-08,TRUE
+"B","B_k5","S1 invGamma(0.1, 0.1): weight",0.0198494233157687,0.019849423315766,2.77555756156289e-15,1e-08,TRUE
+"B","B_k5","S1 uniform(5): weight",0.0478940544660221,0.0478940544660216,4.92661467177413e-16,1e-08,TRUE
+"B","B_k5","S1 BMA: mixture CDF at reference 2.5% point",0.0250000000000038,0.025,3.81986109410093e-15,1e-08,TRUE
+"B","B_k5","S1 BMA: mixture CDF at reference 97.5% point",0.974999999999997,0.975,3.33066907387547e-15,1e-08,TRUE
+"B","B_k5z","S2 halfNormal(0.5): dposterior vs L*prior/Z at tau=0.009371",10.579988284311,10.579988284311,8.39489038959713e-16,1e-09,TRUE
+"B","B_k5z","S2 halfNormal(0.5): dposterior vs L*prior/Z at tau=0.05263",7.45072945739006,7.45072945739006,1.19206907830908e-16,1e-09,TRUE
+"B","B_k5z","S2 halfNormal(0.5): dposterior vs L*prior/Z at tau=0.1604",1.39308791683736,1.39308791683736,1.59390231040927e-16,1e-09,TRUE
+"B","B_k5z","S1 halfNormal(0.5): mean mu",0.2,0.2,5.55111512312578e-17,1e-08,TRUE
+"B","B_k5z","S1 halfNormal(0.5): sd mu",0.0705318969448604,0.070531896944843,1.74027459109993e-14,1e-08,TRUE
+"B","B_k5z","S2 halfNormal(1.0): dposterior vs L*prior/Z at tau=0.009541",10.3897934653038,10.3897934653038,1.70971333100346e-16,1e-09,TRUE
+"B","B_k5z","S2 halfNormal(1.0): dposterior vs L*prior/Z at tau=0.05376",7.24820821074541,7.24820821074541,6.12688262999543e-16,1e-09,TRUE
+"B","B_k5z","S2 halfNormal(1.0): dposterior vs L*prior/Z at tau=0.1676",1.27372707186456,1.27372707186456,5.22980024127119e-16,1e-09,TRUE
+"B","B_k5z","S1 halfNormal(1.0): mean mu",0.2,0.2,5.55111512312578e-17,1e-08,TRUE
+"B","B_k5z","S1 halfNormal(1.0): sd mu",0.0735758809848069,0.0735758809847875,1.93872695675168e-14,1e-08,TRUE
+"B","B_k5z","S2 halfCauchy(0.5): dposterior vs L*prior/Z at tau=0.009219",10.7560632115276,10.7560632115276,9.90896095234809e-16,1e-09,TRUE
+"B","B_k5z","S2 halfCauchy(0.5): dposterior vs L*prior/Z at tau=0.05166",7.62397286744167,7.62397286744167,2.32996217364075e-16,1e-09,TRUE
+"B","B_k5z","S2 halfCauchy(0.5): dposterior vs L*prior/Z at tau=0.1555",1.46341969437773,1.46341969437773,4.55189866129515e-16,1e-09,TRUE
+"B","B_k5z","S1 halfCauchy(0.5): mean mu",0.2,0.2,5.55111512312578e-17,1e-08,TRUE
+"B","B_k5z","S1 halfCauchy(0.5): sd mu",0.0697942305808919,0.0697942305808747,1.71529457304587e-14,1e-08,TRUE
+"B","B_k5z","S2 halfCauchy(1.0): dposterior vs L*prior/Z at tau=0.009487",10.4490253147322,10.4490253147322,0,1e-09,TRUE
+"B","B_k5z","S2 halfCauchy(1.0): dposterior vs L*prior/Z at tau=0.0534",7.31048017183819,7.3104801718382,4.8597542094245e-16,1e-09,TRUE
+"B","B_k5z","S2 halfCauchy(1.0): dposterior vs L*prior/Z at tau=0.1654",1.30742471692538,1.30742471692537,5.09500704821932e-16,1e-09,TRUE
+"B","B_k5z","S1 halfCauchy(1.0): mean mu",0.2,0.2,8.32667268468867e-17,1e-08,TRUE
+"B","B_k5z","S1 halfCauchy(1.0): sd mu",0.0729399689903543,0.0729399689903352,1.90680804479371e-14,1e-08,TRUE
+"B","B_k5z","S2 invGamma(0.1, 0.1): dposterior vs L*prior/Z at tau=0.1747",3.47989179634934,3.47989179634934,5.10463239478819e-16,1e-09,TRUE
+"B","B_k5z","S2 invGamma(0.1, 0.1): dposterior vs L*prior/Z at tau=0.2667",3.96080230092099,3.96080230092099,1.00908921602101e-15,1e-09,TRUE
+"B","B_k5z","S2 invGamma(0.1, 0.1): dposterior vs L*prior/Z at tau=0.4694",0.72736043089743,0.72736043089743,3.33066907387547e-16,1e-09,TRUE
+"B","B_k5z","S1 invGamma(0.1, 0.1): tau2 mode, own density",0.0399513887977731,0.0399513886801071,1.17666001941963e-10,1e-07,TRUE
+"B","B_k5z","S1 invGamma(0.1, 0.1): mean mu",0.2,0.2,1.11022302462516e-16,1e-08,TRUE
+"B","B_k5z","S1 invGamma(0.1, 0.1): sd mu",0.163328971606433,0.163328971606434,8.32667268468867e-17,1e-08,TRUE
+"B","B_k5z","S2 uniform(5): dposterior vs L*prior/Z at tau=0.009608",10.3159416657439,10.3159416657439,1.03317189857654e-15,1e-09,TRUE
+"B","B_k5z","S2 uniform(5): dposterior vs L*prior/Z at tau=0.05421",7.16751180669665,7.16751180669666,1.23917259385648e-15,1e-09,TRUE
+"B","B_k5z","S2 uniform(5): dposterior vs L*prior/Z at tau=0.1709",1.22171212519566,1.22171212519566,1.81748711783859e-16,1e-09,TRUE
+"B","B_k5z","S1 uniform(5): mean mu",0.2,0.2,2.77555756156289e-17,1e-08,TRUE
+"B","B_k5z","S1 uniform(5): sd mu",0.0767172595077794,0.076717259507758,2.13856710118421e-14,1e-08,TRUE
+"B","B_k5z","S1 halfNormal(0.5): weight",0.352456504865856,0.352456504865858,1.94289029309402e-15,1e-08,TRUE
+"B","B_k5z","S1 halfNormal(1.0): weight",0.17939513281245,0.179395132812448,2.24820162486594e-15,1e-08,TRUE
+"B","B_k5z","S1 halfCauchy(0.5): weight",0.276682761813286,0.276682761813292,6.10622663543836e-15,1e-08,TRUE
+"B","B_k5z","S1 halfCauchy(1.0): weight",0.142339644939736,0.142339644939735,1.02695629777827e-15,1e-08,TRUE
+"B","B_k5z","S1 invGamma(0.1, 0.1): weight",0.00384266387323096,0.00384266387322713,3.83200415843277e-15,1e-08,TRUE
+"B","B_k5z","S1 uniform(5): weight",0.0452832916954408,0.0452832916954399,8.60422844084496e-16,1e-08,TRUE
+"B","B_k5z","S1 BMA: mixture CDF at reference 2.5% point",0.0250000000000219,0.025,2.18956797137793e-14,1e-08,TRUE
+"B","B_k5z","S1 BMA: mixture CDF at reference 97.5% point",0.974999999999978,0.975,2.22044604925031e-14,1e-08,TRUE
+"B","B_k6","S2 halfNormal(0.5): dposterior vs L*prior/Z at tau=0.04614",2.76451038920199,2.76451038920199,0,1e-09,TRUE
+"B","B_k6","S2 halfNormal(0.5): dposterior vs L*prior/Z at tau=0.145",4.29305252034021,4.29305252034022,1.24132432411482e-15,1e-09,TRUE
+"B","B_k6","S2 halfNormal(0.5): dposterior vs L*prior/Z at tau=0.3041",1.05475860326691,1.05475860326691,4.21033977323894e-16,1e-09,TRUE
+"B","B_k6","S1 halfNormal(0.5): mean mu",0.239879404581723,0.239879404581717,6.21724893790088e-15,1e-08,TRUE
+"B","B_k6","S1 halfNormal(0.5): sd mu",0.0962278197374235,0.096227819737418,5.50948175970234e-15,1e-08,TRUE
+"B","B_k6","S2 halfNormal(1.0): dposterior vs L*prior/Z at tau=0.04845",2.67929994550175,2.67929994550176,9.9448934919505e-16,1e-09,TRUE
+"B","B_k6","S2 halfNormal(1.0): dposterior vs L*prior/Z at tau=0.1511",4.05892276137034,4.05892276137034,4.37642434664248e-16,1e-09,TRUE
+"B","B_k6","S2 halfNormal(1.0): dposterior vs L*prior/Z at tau=0.3276",0.901535866446539,0.901535866446538,1.11022302462516e-16,1e-09,TRUE
+"B","B_k6","S1 halfNormal(1.0): mean mu",0.241145247012147,0.241145247012141,6.02295990859147e-15,1e-08,TRUE
+"B","B_k6","S1 halfNormal(1.0): sd mu",0.102868659948322,0.102868659948317,5.77315972805081e-15,1e-08,TRUE
+"B","B_k6","S2 halfCauchy(0.5): dposterior vs L*prior/Z at tau=0.04434",2.83419895496786,2.83419895496786,1.88027396907327e-15,1e-09,TRUE
+"B","B_k6","S2 halfCauchy(0.5): dposterior vs L*prior/Z at tau=0.1409",4.42448377128296,4.42448377128296,4.01483411676107e-16,1e-09,TRUE
+"B","B_k6","S2 halfCauchy(0.5): dposterior vs L*prior/Z at tau=0.2946",1.08642581623024,1.08642581623024,8.175233011141e-16,1e-09,TRUE
+"B","B_k6","S1 halfCauchy(0.5): mean mu",0.239088708098894,0.239088708098888,6.38378239159465e-15,1e-08,TRUE
+"B","B_k6","S1 halfCauchy(0.5): sd mu",0.0947413393057152,0.0947413393057095,5.70377078901174e-15,1e-08,TRUE
+"B","B_k6","S2 halfCauchy(1.0): dposterior vs L*prior/Z at tau=0.04774",2.7043851092276,2.7043851092276,4.92632364009243e-16,1e-09,TRUE
+"B","B_k6","S2 halfCauchy(1.0): dposterior vs L*prior/Z at tau=0.1493",4.12500551817951,4.12500551817951,2.15315692496844e-16,1e-09,TRUE
+"B","B_k6","S2 halfCauchy(1.0): dposterior vs L*prior/Z at tau=0.321",0.936670072956302,0.936670072956302,1.11022302462516e-16,1e-09,TRUE
+"B","B_k6","S1 halfCauchy(1.0): mean mu",0.240782086941988,0.240782086941981,6.18949336228525e-15,1e-08,TRUE
+"B","B_k6","S1 halfCauchy(1.0): sd mu",0.101374088118346,0.10137408811834,5.53723733531797e-15,1e-08,TRUE
+"B","B_k6","S2 invGamma(0.1, 0.1): dposterior vs L*prior/Z at tau=0.1906",3.21300285883938,3.21300285883938,4.14648753232494e-16,1e-09,TRUE
+"B","B_k6","S2 invGamma(0.1, 0.1): dposterior vs L*prior/Z at tau=0.2866",3.93778880893351,3.93778880893351,9.02210314260784e-16,1e-09,TRUE
+"B","B_k6","S2 invGamma(0.1, 0.1): dposterior vs L*prior/Z at tau=0.478",0.812843432163651,0.812843432163651,0,1e-09,TRUE
+"B","B_k6","S1 invGamma(0.1, 0.1): tau2 mode, own density",0.0489635735739461,0.048963574296414,7.22467835556628e-10,1e-07,TRUE
+"B","B_k6","S1 invGamma(0.1, 0.1): mean mu",0.261716017660847,0.261716017660847,5.55111512312578e-17,1e-08,TRUE
+"B","B_k6","S1 invGamma(0.1, 0.1): sd mu",0.15066057196781,0.15066057196781,2.77555756156289e-17,1e-08,TRUE
+"B","B_k6","S2 uniform(5): dposterior vs L*prior/Z at tau=0.04937",2.64748419222769,2.64748419222769,1.67740079866686e-16,1e-09,TRUE
+"B","B_k6","S2 uniform(5): dposterior vs L*prior/Z at tau=0.1536",3.96309509607708,3.96309509607708,4.48224631591253e-16,1e-09,TRUE
+"B","B_k6","S2 uniform(5): dposterior vs L*prior/Z at tau=0.3389",0.833246540267913,0.833246540267913,3.33066907387547e-16,1e-09,TRUE
+"B","B_k6","S1 uniform(5): mean mu",0.241664201389025,0.241664201389019,5.99520433297585e-15,1e-08,TRUE
+"B","B_k6","S1 uniform(5): sd mu",0.107651484822068,0.107651484822062,6.02295990859147e-15,1e-08,TRUE
+"B","B_k6","S1 halfNormal(0.5): weight",0.345080751087494,0.345080751087496,1.55431223447522e-15,1e-08,TRUE
+"B","B_k6","S1 halfNormal(1.0): weight",0.183980267887518,0.183980267887517,1.11022302462516e-15,1e-08,TRUE
+"B","B_k6","S1 halfCauchy(0.5): weight",0.261458210921402,0.261458210921405,3.66373598126302e-15,1e-08,TRUE
+"B","B_k6","S1 halfCauchy(1.0): weight",0.143953922268632,0.143953922268632,4.71844785465692e-16,1e-08,TRUE
+"B","B_k6","S1 invGamma(0.1, 0.1): weight",0.0182496905672982,0.0182496905672951,3.09127723419067e-15,1e-08,TRUE
+"B","B_k6","S1 uniform(5): weight",0.0472771572676562,0.0472771572676557,4.9960036108132e-16,1e-08,TRUE
+"B","B_k6","S1 BMA: mixture CDF at reference 2.5% point",0.0250000000000041,0.025,4.13211131977675e-15,1e-08,TRUE
+"B","B_k6","S1 BMA: mixture CDF at reference 97.5% point",0.974999999999996,0.975,4.32986979603811e-15,1e-08,TRUE
+"B","B_k10","S2 halfNormal(0.5): dposterior vs L*prior/Z at tau=0.01519",6.59366740637836,6.59366740637837,6.73508659870339e-16,1e-09,TRUE
+"B","B_k10","S2 halfNormal(0.5): dposterior vs L*prior/Z at tau=0.07676",6.08129830182974,6.08129830182972,2.33681263603305e-15,1e-09,TRUE
+"B","B_k10","S2 halfNormal(0.5): dposterior vs L*prior/Z at tau=0.1771",1.87579495061824,1.87579495061824,2.36747204007398e-16,1e-09,TRUE
+"B","B_k10","S1 halfNormal(0.5): mean mu",0.190334726059983,0.190334726059974,8.54871728961371e-15,1e-08,TRUE
+"B","B_k10","S1 halfNormal(0.5): sd mu",0.0572443493971401,0.0572443493971326,7.45237205279636e-15,1e-08,TRUE
+"B","B_k10","S2 halfNormal(1.0): dposterior vs L*prior/Z at tau=0.01547",6.47279040469746,6.47279040469746,5.48868950896697e-16,1e-09,TRUE
+"B","B_k10","S2 halfNormal(1.0): dposterior vs L*prior/Z at tau=0.07808",5.98469530443067,5.98469530443069,1.92930782082648e-15,1e-09,TRUE
+"B","B_k10","S2 halfNormal(1.0): dposterior vs L*prior/Z at tau=0.1808",1.81610243201184,1.81610243201184,9.78114894891937e-16,1e-09,TRUE
+"B","B_k10","S1 halfNormal(1.0): mean mu",0.190640985986149,0.190640985986141,8.57647286522933e-15,1e-08,TRUE
+"B","B_k10","S1 halfNormal(1.0): sd mu",0.0578252300156703,0.0578252300156629,7.38298311375729e-15,1e-08,TRUE
+"B","B_k10","S2 halfCauchy(0.5): dposterior vs L*prior/Z at tau=0.01487",6.72972112564408,6.72972112564408,1.18780639317147e-15,1e-09,TRUE
+"B","B_k10","S2 halfCauchy(0.5): dposterior vs L*prior/Z at tau=0.07536",6.18029006909987,6.18029006909987,1.29340300987933e-15,1e-09,TRUE
+"B","B_k10","S2 halfCauchy(0.5): dposterior vs L*prior/Z at tau=0.1738",1.92089735492379,1.92089735492378,9.24753649562255e-16,1e-09,TRUE
+"B","B_k10","S1 halfCauchy(0.5): mean mu",0.190033406770066,0.190033406770058,8.54871728961371e-15,1e-08,TRUE
+"B","B_k10","S1 halfCauchy(0.5): sd mu",0.0567641143241186,0.0567641143241113,7.27196081129478e-15,1e-08,TRUE
+"B","B_k10","S2 halfCauchy(1.0): dposterior vs L*prior/Z at tau=0.01538",6.51173995308198,6.51173995308199,1.36396481754428e-15,1e-09,TRUE
+"B","B_k10","S2 halfCauchy(1.0): dposterior vs L*prior/Z at tau=0.07765",6.01526770743069,6.0152677074307,1.18123210855996e-15,1e-09,TRUE
+"B","B_k10","S2 halfCauchy(1.0): dposterior vs L*prior/Z at tau=0.1796",1.83390285919663,1.83390285919663,8.47543383598907e-16,1e-09,TRUE
+"B","B_k10","S1 halfCauchy(1.0): mean mu",0.190543539647342,0.190543539647333,8.57647286522933e-15,1e-08,TRUE
+"B","B_k10","S1 halfCauchy(1.0): sd mu",0.0576451837480024,0.0576451837479951,7.34828864423775e-15,1e-08,TRUE
+"B","B_k10","S2 invGamma(0.1, 0.1): dposterior vs L*prior/Z at tau=0.1623",4.529246993359,4.529246993359,3.92196946204265e-16,1e-09,TRUE
+"B","B_k10","S2 invGamma(0.1, 0.1): dposterior vs L*prior/Z at tau=0.2256",6.40045310205667,6.40045310205667,0,1e-09,TRUE
+"B","B_k10","S2 invGamma(0.1, 0.1): dposterior vs L*prior/Z at tau=0.3309",1.63906039067731,1.63906039067731,9.48294671334795e-16,1e-09,TRUE
+"B","B_k10","S1 invGamma(0.1, 0.1): tau2 mode, own density",0.0364214018119787,0.0364214023630369,5.51058206010868e-10,1e-07,TRUE
+"B","B_k10","S1 invGamma(0.1, 0.1): mean mu",0.215458502638597,0.215458502638597,2.77555756156289e-17,1e-08,TRUE
+"B","B_k10","S1 invGamma(0.1, 0.1): sd mu",0.0920671974912284,0.0920671974912284,4.16333634234434e-17,1e-08,TRUE
+"B","B_k10","S2 uniform(5): dposterior vs L*prior/Z at tau=0.01558",6.43173634132705,6.43173634132781,1.18069601821836e-13,1e-09,TRUE
+"B","B_k10","S2 uniform(5): dposterior vs L*prior/Z at tau=0.07855",5.95156615826866,5.95156615826935,1.16253599564722e-13,1e-09,TRUE
+"B","B_k10","S2 uniform(5): dposterior vs L*prior/Z at tau=0.182",1.79506408035914,1.79506408035935,1.15656988447645e-13,1e-09,TRUE
+"B","B_k10","S1 uniform(5): mean mu",0.190748259010615,0.190748259010584,3.08364445089637e-14,1e-08,TRUE
+"B","B_k10","S1 uniform(5): sd mu",0.0580391716532632,0.0580391716532888,2.5583701823706e-14,1e-08,TRUE
+"B","B_k10","S1 halfNormal(0.5): weight",0.352711060614756,0.352711060614757,9.99200722162641e-16,1e-08,TRUE
+"B","B_k10","S1 halfNormal(1.0): weight",0.179725975860903,0.179725975860901,1.49880108324396e-15,1e-08,TRUE
+"B","B_k10","S1 halfCauchy(0.5): weight",0.275590677381804,0.275590677381808,4.32986979603811e-15,1e-08,TRUE
+"B","B_k10","S1 halfCauchy(1.0): weight",0.142522112937831,0.14252211293783,7.21644966006352e-16,1e-08,TRUE
+"B","B_k10","S1 invGamma(0.1, 0.1): weight",0.00410517460049828,0.00410517460049577,2.51534904016637e-15,1e-08,TRUE
+"B","B_k10","S1 uniform(5): weight",0.0453449986042088,0.0453449986042083,5.55111512312578e-16,1e-08,TRUE
+"B","B_k10","S1 BMA: mixture CDF at reference 2.5% point",0.0250000000000074,0.025,7.38645256070924e-15,1e-08,TRUE
+"B","B_k10","S1 BMA: mixture CDF at reference 97.5% point",0.974999999999982,0.975,1.7874590696465e-14,1e-08,TRUE
+"B","B_k4s","S2 halfNormal(0.5): dposterior vs L*prior/Z at tau=0.1726",0.708565071598435,0.708565071598434,4.44089209850063e-16,1e-09,TRUE
+"B","B_k4s","S2 halfNormal(0.5): dposterior vs L*prior/Z at tau=0.5245",1.39633233234367,1.39633233234367,9.54119301466038e-16,1e-09,TRUE
+"B","B_k4s","S2 halfNormal(0.5): dposterior vs L*prior/Z at tau=0.9201",0.520687894517874,0.520687894517874,5.55111512312578e-16,1e-09,TRUE
+"B","B_k4s","S1 halfNormal(0.5): mean mu",1.34659698268635,1.34659698268634,5.27658048321651e-15,1e-08,TRUE
+"B","B_k4s","S1 halfNormal(0.5): sd mu",0.413518058025868,0.413518058025863,5.32907051820075e-15,1e-08,TRUE
+"B","B_k4s","S2 halfNormal(1.0): dposterior vs L*prior/Z at tau=0.3039",0.534849144235277,0.534849144235277,3.33066907387547e-16,1e-09,TRUE
+"B","B_k4s","S2 halfNormal(1.0): dposterior vs L*prior/Z at tau=0.7634",0.970200072359082,0.970200072359083,6.66133814775094e-16,1e-09,TRUE
+"B","B_k4s","S2 halfNormal(1.0): dposterior vs L*prior/Z at tau=1.41",0.287917169210449,0.287917169210449,0,1e-09,TRUE
+"B","B_k4s","S1 halfNormal(1.0): mean mu",1.39205445713928,1.39205445713928,3.34967980563645e-15,1e-08,TRUE
+"B","B_k4s","S1 halfNormal(1.0): sd mu",0.545083482708538,0.545083482708536,2.66453525910038e-15,1e-08,TRUE
+"B","B_k4s","S2 halfCauchy(0.5): dposterior vs L*prior/Z at tau=0.1891",0.641565807448372,0.641565807448371,3.33066907387547e-16,1e-09,TRUE
+"B","B_k4s","S2 halfCauchy(0.5): dposterior vs L*prior/Z at tau=0.617",0.997820926965553,0.997820926965553,1.11022302462516e-16,1e-09,TRUE
+"B","B_k4s","S2 halfCauchy(0.5): dposterior vs L*prior/Z at tau=1.34",0.214514017563346,0.214514017563346,1.38777878078145e-16,1e-09,TRUE
+"B","B_k4s","S1 halfCauchy(0.5): mean mu",1.36748755814256,1.36748755814256,5.68309461106332e-15,1e-08,TRUE
+"B","B_k4s","S1 halfCauchy(0.5): sd mu",0.536793959913685,0.536793959913678,7.43849426498855e-15,1e-08,TRUE
+"B","B_k4s","S2 halfCauchy(1.0): dposterior vs L*prior/Z at tau=0.2931",0.532830743489708,0.532830743489708,1.11022302462516e-16,1e-09,TRUE
+"B","B_k4s","S2 halfCauchy(1.0): dposterior vs L*prior/Z at tau=0.7736",0.875522754896679,0.87552275489668,9.99200722162641e-16,1e-09,TRUE
+"B","B_k4s","S2 halfCauchy(1.0): dposterior vs L*prior/Z at tau=1.62",0.180675591499147,0.180675591499148,1.11022302462516e-16,1e-09,TRUE
+"B","B_k4s","S1 halfCauchy(1.0): mean mu",1.39386215739522,1.39386215739521,3.34533560487757e-15,1e-08,TRUE
+"B","B_k4s","S1 halfCauchy(1.0): sd mu",0.625174284725772,0.625174284725768,4.77395900588817e-15,1e-08,TRUE
+"B","B_k4s","S2 invGamma(0.1, 0.1): dposterior vs L*prior/Z at tau=0.4049",0.78393937281216,0.78393937281216,2.22044604925031e-16,1e-09,TRUE
+"B","B_k4s","S2 invGamma(0.1, 0.1): dposterior vs L*prior/Z at tau=0.8265",0.857060799588574,0.857060799588574,1.11022302462516e-16,1e-09,TRUE
+"B","B_k4s","S2 invGamma(0.1, 0.1): dposterior vs L*prior/Z at tau=1.796",0.145280163458351,0.145280163458351,1.38777878078145e-16,1e-09,TRUE
+"B","B_k4s","S1 invGamma(0.1, 0.1): tau2 mode, own density",0.194036173405405,0.194036161052335,1.23530696227725e-08,1e-07,TRUE
+"B","B_k4s","S1 invGamma(0.1, 0.1): mean mu",1.4088426241564,1.4088426241564,0,1e-08,TRUE
+"B","B_k4s","S1 invGamma(0.1, 0.1): sd mu",0.713630685390179,0.713630685390179,3.33066907387547e-16,1e-08,TRUE
+"B","B_k4s","S2 uniform(5): dposterior vs L*prior/Z at tau=0.4395",0.44123692330446,0.44123692330446,5.55111512312578e-17,1e-09,TRUE
+"B","B_k4s","S2 uniform(5): dposterior vs L*prior/Z at tau=1.112",0.537918607078191,0.537918607078192,5.55111512312578e-16,1e-09,TRUE
+"B","B_k4s","S2 uniform(5): dposterior vs L*prior/Z at tau=2.686",0.0965278768611789,0.0965278768611791,1.94289029309402e-16,1e-09,TRUE
+"B","B_k4s","S1 uniform(5): mean mu",1.42817092740416,1.42817092740416,2.48759697500488e-15,1e-08,TRUE
+"B","B_k4s","S1 uniform(5): sd mu",0.875472160746759,0.875472160746756,2.99760216648792e-15,1e-08,TRUE
+"B","B_k4s","S1 halfNormal(0.5): weight",0.207800844723392,0.207800844723396,4.16333634234434e-15,1e-08,TRUE
+"B","B_k4s","S1 halfNormal(1.0): weight",0.236580249719796,0.236580249719794,1.80411241501588e-15,1e-08,TRUE
+"B","B_k4s","S1 halfCauchy(0.5): weight",0.181224981899799,0.181224981899802,2.80331313717852e-15,1e-08,TRUE
+"B","B_k4s","S1 halfCauchy(1.0): weight",0.175188083667691,0.17518808366769,1.02695629777827e-15,1e-08,TRUE
+"B","B_k4s","S1 invGamma(0.1, 0.1): weight",0.0809747435051318,0.0809747435051295,2.26207941267376e-15,1e-08,TRUE
+"B","B_k4s","S1 uniform(5): weight",0.11823109648419,0.118231096484188,2.04003480774873e-15,1e-08,TRUE
+"B","B_k4s","S1 BMA: mixture CDF at reference 2.5% point",0.0250000000000007,0.025,7.18175519054398e-16,1e-08,TRUE
+"B","B_k4s","S1 BMA: mixture CDF at reference 97.5% point",0.975,0.975,2.22044604925031e-16,1e-08,TRUE
+"B","B_lin9","S2 halfNormal(0.5): dposterior vs L*prior/Z at tau=0.02833",3.51107225837936,3.51107225837937,2.02372005892032e-15,1e-09,TRUE
+"B","B_lin9","S2 halfNormal(0.5): dposterior vs L*prior/Z at tau=0.153",2.74769357930493,2.74769357930493,6.46490151878437e-16,1e-09,TRUE
+"B","B_lin9","S2 halfNormal(0.5): dposterior vs L*prior/Z at tau=0.4001",0.717474670258742,0.717474670258743,4.44089209850063e-16,1e-09,TRUE
+"B","B_lin9","S1 halfNormal(0.5): mean mu",-0.390365098475459,-0.39036509847545,8.60422844084496e-15,1e-08,TRUE
+"B","B_lin9","S1 halfNormal(0.5): sd mu",0.153202970394556,0.153202970394547,9.68669588985449e-15,1e-08,TRUE
+"B","B_lin9","S2 halfNormal(1.0): dposterior vs L*prior/Z at tau=0.03154",3.15226012133652,3.15226012133652,9.86157344030487e-16,1e-09,TRUE
+"B","B_lin9","S2 halfNormal(1.0): dposterior vs L*prior/Z at tau=0.1715",2.41345053132962,2.41345053132962,9.20029650670745e-16,1e-09,TRUE
+"B","B_lin9","S2 halfNormal(1.0): dposterior vs L*prior/Z at tau=0.471",0.550776873033372,0.550776873033372,4.44089209850063e-16,1e-09,TRUE
+"B","B_lin9","S1 halfNormal(1.0): mean mu",-0.397601132639129,-0.397601132639119,9.49240686054509e-15,1e-08,TRUE
+"B","B_lin9","S1 halfNormal(1.0): sd mu",0.166666856654044,0.166666856654032,1.19071419391048e-14,1e-08,TRUE
+"B","B_lin9","S2 halfCauchy(0.5): dposterior vs L*prior/Z at tau=0.02672",3.72125556881879,3.72125556881879,8.35369786208258e-16,1e-09,TRUE
+"B","B_lin9","S2 halfCauchy(0.5): dposterior vs L*prior/Z at tau=0.1449",2.87917952850007,2.87917952850007,4.62724750701546e-16,1e-09,TRUE
+"B","B_lin9","S2 halfCauchy(0.5): dposterior vs L*prior/Z at tau=0.388",0.695740028773931,0.695740028773933,1.33226762955019e-15,1e-09,TRUE
+"B","B_lin9","S1 halfCauchy(0.5): mean mu",-0.389332758128506,-0.389332758128498,8.32667268468867e-15,1e-08,TRUE
+"B","B_lin9","S1 halfCauchy(0.5): sd mu",0.152839223529598,0.152839223529587,1.07136521876328e-14,1e-08,TRUE
+"B","B_lin9","S2 halfCauchy(1.0): dposterior vs L*prior/Z at tau=0.0306",3.24935489088614,3.24935489088614,0,1e-09,TRUE
+"B","B_lin9","S2 halfCauchy(1.0): dposterior vs L*prior/Z at tau=0.1662",2.49683611679958,2.49683611679958,7.11443104915178e-16,1e-09,TRUE
+"B","B_lin9","S2 halfCauchy(1.0): dposterior vs L*prior/Z at tau=0.4536",0.575666711798215,0.575666711798215,4.44089209850063e-16,1e-09,TRUE
+"B","B_lin9","S1 halfCauchy(1.0): mean mu",-0.395941760068308,-0.395941760068298,9.6034291630076e-15,1e-08,TRUE
+"B","B_lin9","S1 halfCauchy(1.0): sd mu",0.164133304277342,0.164133304277331,1.1518563880486e-14,1e-08,TRUE
+"B","B_lin9","S2 invGamma(0.1, 0.1): dposterior vs L*prior/Z at tau=0.2163",2.37393737181577,2.37393737181578,1.12241177494178e-15,1e-09,TRUE
+"B","B_lin9","S2 invGamma(0.1, 0.1): dposterior vs L*prior/Z at tau=0.3521",2.70574903439035,2.70574903439036,8.20640059749891e-16,1e-09,TRUE
+"B","B_lin9","S2 invGamma(0.1, 0.1): dposterior vs L*prior/Z at tau=0.633",0.558962857739858,0.558962857739858,7.7715611723761e-16,1e-09,TRUE
+"B","B_lin9","S1 invGamma(0.1, 0.1): tau2 mode, own density",0.0615405791381657,0.0615405772396309,1.89853476689761e-09,1e-07,TRUE
+"B","B_lin9","S1 invGamma(0.1, 0.1): mean mu",-0.434904225667948,-0.434904225667948,2.77555756156289e-16,1e-08,TRUE
+"B","B_lin9","S1 invGamma(0.1, 0.1): sd mu",0.208160010401588,0.208160010401588,5.55111512312578e-17,1e-08,TRUE
+"B","B_lin9","S2 uniform(5): dposterior vs L*prior/Z at tau=0.0331",3.00256882401005,3.00256882401005,7.39515454731465e-16,1e-09,TRUE
+"B","B_lin9","S2 uniform(5): dposterior vs L*prior/Z at tau=0.1808",2.26529578615932,2.26529578615933,1.372281928013e-15,1e-09,TRUE
+"B","B_lin9","S2 uniform(5): dposterior vs L*prior/Z at tau=0.5148",0.468133516535207,0.468133516535207,3.88578058618805e-16,1e-09,TRUE
+"B","B_lin9","S1 uniform(5): mean mu",-0.402181810845647,-0.402181810845637,1.06581410364015e-14,1e-08,TRUE
+"B","B_lin9","S1 uniform(5): sd mu",0.177204714689696,0.177204714689683,1.29896093881143e-14,1e-08,TRUE
+"B","B_lin9","S1 halfNormal(0.5): weight",0.337543994696172,0.337543994696177,5.49560397189452e-15,1e-08,TRUE
+"B","B_lin9","S1 halfNormal(1.0): weight",0.187891984741632,0.187891984741628,3.60822483003176e-15,1e-08,TRUE
+"B","B_lin9","S1 halfCauchy(0.5): weight",0.253978460849249,0.253978460849258,9.10382880192628e-15,1e-08,TRUE
+"B","B_lin9","S1 halfCauchy(1.0): weight",0.145443055410386,0.145443055410385,1.22124532708767e-15,1e-08,TRUE
+"B","B_lin9","S1 invGamma(0.1, 0.1): weight",0.0257137663269272,0.0257137663269191,8.11850586757146e-15,1e-08,TRUE
+"B","B_lin9","S1 uniform(5): weight",0.0494287379756339,0.0494287379756323,1.64451785522601e-15,1e-08,TRUE
+"B","B_lin9","S1 BMA: mixture CDF at reference 2.5% point",0.0250000000000077,0.025,7.65013052905772e-15,1e-08,TRUE
+"B","B_lin9","S1 BMA: mixture CDF at reference 97.5% point",0.974999999999996,0.975,3.99680288865056e-15,1e-08,TRUE
+"C","C_k3_0.5","S1 P(tau <= 0.03433): own rule vs bayesmeta pposterior",0.0999999999997548,0.099999999999998,2.43235986907564e-13,1e-08,TRUE
+"C","C_k3_0.5","S1 P(tau <= 0.1715): own rule vs bayesmeta pposterior",0.499999999999876,0.500000000000011,1.34947608643188e-13,1e-08,TRUE
+"C","C_k3_0.5","S1 P(tau <= 0.4735): own rule vs bayesmeta pposterior",0.899999999999974,0.899999999999999,2.53130849614536e-14,1e-08,TRUE
+"C","C_k3_0.5","S1 mean mu",0.216796939491574,0.216796939491571,3.66373598126302e-15,1e-08,TRUE
+"C","C_k3_0.5","S1 sd mu",0.184779819760582,0.18477981976056,2.11497486191092e-14,1e-08,TRUE
+"C","C_k3_0.5","S1 mean tau",0.221287821246815,0.221287821246755,6.00353100566053e-14,1e-08,TRUE
+"C","C_k3_0.5","S1 CDF mu at reference 2.5% point",0.0250000000000068,0.025,6.78276879106932e-15,1e-08,TRUE
+"C","C_k3_0.5","S1 CDF mu at reference 97.5% point",0.974999999999994,0.975,5.77315972805081e-15,1e-08,TRUE
+"C","C_k3_0.5","S1 predictive CDF at reference 2.5% point",0.0250000000000068,0.025,6.77236045021345e-15,1e-08,TRUE
+"C","C_k3_0.5","S1 predictive CDF at reference 97.5% point",0.974999999999994,0.975,6.10622663543836e-15,1e-08,TRUE
+"C","C_k3_0.5","S1 P(tau <= reference tau_lo )",0.0249999999997364,0.025,2.63601640515532e-13,1e-08,TRUE
+"C","C_k3_0.5","S1 P(tau <= reference tau_hi )",0.974999999999991,0.975,9.10382880192628e-15,1e-08,TRUE
+"C","C_k3_1","S1 P(tau <= 0.04085): own rule vs bayesmeta pposterior",0.0999999999997798,0.0999999999999834,2.03642658291869e-13,1e-08,TRUE
+"C","C_k3_1","S1 P(tau <= 0.208): own rule vs bayesmeta pposterior",0.499999999998162,0.499999999998276,1.13298259662997e-13,1e-08,TRUE
+"C","C_k3_1","S1 P(tau <= 0.6817): own rule vs bayesmeta pposterior",0.89999999999998,0.900000000000002,2.19824158875781e-14,1e-08,TRUE
+"C","C_k3_1","S1 mean mu",0.218817597267578,0.218817597267574,3.66373598126302e-15,1e-08,TRUE
+"C","C_k3_1","S1 sd mu",0.260129487435319,0.260129487435292,2.72004641033163e-14,1e-08,TRUE
+"C","C_k3_1","S1 mean tau",0.302230580987409,0.30223058098734,6.87783163755284e-14,1e-08,TRUE
+"C","C_k3_1","S1 CDF mu at reference 2.5% point",0.0250000000000057,0.025,5.68642355425197e-15,1e-08,TRUE
+"C","C_k3_1","S1 CDF mu at reference 97.5% point",0.974999999999995,0.975,4.66293670342566e-15,1e-08,TRUE
+"C","C_k3_1","S1 predictive CDF at reference 2.5% point",0.0250000000000057,0.025,5.68989300120393e-15,1e-08,TRUE
+"C","C_k3_1","S1 predictive CDF at reference 97.5% point",0.974999999999995,0.975,4.66293670342566e-15,1e-08,TRUE
+"C","C_k3_1","S1 P(tau <= reference tau_lo )",0.0249999999997793,0.025,2.20701928954625e-13,1e-08,TRUE
+"C","C_k3_1","S1 P(tau <= reference tau_hi )",0.974999999999994,0.975,5.6621374255883e-15,1e-08,TRUE
+"C","C_k3_2","S1 P(tau <= 0.04481): own rule vs bayesmeta pposterior",0.0999999999997622,0.0999999999999475,1.85337856173362e-13,1e-08,TRUE
+"C","C_k3_2","S1 P(tau <= 0.2332): own rule vs bayesmeta pposterior",0.500000000000608,0.500000000000712,1.0325074129014e-13,1e-08,TRUE
+"C","C_k3_2","S1 P(tau <= 0.915): own rule vs bayesmeta pposterior",0.899999999999979,0.9,2.1316282072803e-14,1e-08,TRUE
+"C","C_k3_2","S1 mean mu",0.219935580161321,0.219935580161317,3.3584246494911e-15,1e-08,TRUE
+"C","C_k3_2","S1 sd mu",0.367324644915311,0.367324644915274,3.64708263589364e-14,1e-08,TRUE
+"C","C_k3_2","S1 mean tau",0.391902850831839,0.391902850831758,8.07687250414801e-14,1e-08,TRUE
+"C","C_k3_2","S1 CDF mu at reference 2.5% point",0.0250000000000052,0.025,5.16600651145893e-15,1e-08,TRUE
+"C","C_k3_2","S1 CDF mu at reference 97.5% point",0.974999999999995,0.975,4.9960036108132e-15,1e-08,TRUE
+"C","C_k3_2","S1 predictive CDF at reference 2.5% point",0.0250000000000052,0.025,5.14865927669916e-15,1e-08,TRUE
+"C","C_k3_2","S1 predictive CDF at reference 97.5% point",0.974999999999995,0.975,4.9960036108132e-15,1e-08,TRUE
+"C","C_k3_2","S1 P(tau <= reference tau_lo )",0.0249999999997993,0.025,2.00717914511372e-13,1e-08,TRUE
+"C","C_k3_2","S1 P(tau <= reference tau_hi )",0.974999999999994,0.975,5.6621374255883e-15,1e-08,TRUE
+"C","C_k5_0.5","S1 P(tau <= 0.0501): own rule vs bayesmeta pposterior",0.0999999999998702,0.1,1.29785071578681e-13,1e-08,TRUE
+"C","C_k5_0.5","S1 P(tau <= 0.1469): own rule vs bayesmeta pposterior",0.499999999999956,0.500000000000029,7.22200077518664e-14,1e-08,TRUE
+"C","C_k5_0.5","S1 P(tau <= 0.3237): own rule vs bayesmeta pposterior",0.90000000000004,0.900000000000053,1.38777878078145e-14,1e-08,TRUE
+"C","C_k5_0.5","S1 mean mu",0.285164905477829,0.285164905477824,5.10702591327572e-15,1e-08,TRUE
+"C","C_k5_0.5","S1 sd mu",0.108382263725227,0.108382263725221,5.50948175970234e-15,1e-08,TRUE
+"C","C_k5_0.5","S1 mean tau",0.172609743177507,0.172609743177482,2.49522624784504e-14,1e-08,TRUE
+"C","C_k5_0.5","S1 CDF mu at reference 2.5% point",0.0250000000000036,0.025,3.62557206479153e-15,1e-08,TRUE
+"C","C_k5_0.5","S1 CDF mu at reference 97.5% point",0.974999999999997,0.975,2.88657986402541e-15,1e-08,TRUE
+"C","C_k5_0.5","S1 predictive CDF at reference 2.5% point",0.0250000000000036,0.025,3.62210261783957e-15,1e-08,TRUE
+"C","C_k5_0.5","S1 predictive CDF at reference 97.5% point",0.974999999999997,0.975,3.21964677141295e-15,1e-08,TRUE
+"C","C_k5_0.5","S1 P(tau <= reference tau_lo )",0.0249999999998595,0.025,1.40543826576689e-13,1e-08,TRUE
+"C","C_k5_0.5","S1 P(tau <= reference tau_hi )",0.974999999999996,0.975,3.99680288865056e-15,1e-08,TRUE
+"C","C_k5_1","S1 P(tau <= 0.05272): own rule vs bayesmeta pposterior",0.0999999999998796,0.1,1.20417564808406e-13,1e-08,TRUE
+"C","C_k5_1","S1 P(tau <= 0.1545): own rule vs bayesmeta pposterior",0.500000000000175,0.500000000000242,6.66133814775094e-14,1e-08,TRUE
+"C","C_k5_1","S1 P(tau <= 0.3604): own rule vs bayesmeta pposterior",0.899999999999985,0.899999999999999,1.37667655053519e-14,1e-08,TRUE
+"C","C_k5_1","S1 mean mu",0.286382765558458,0.286382765558454,4.55191440096314e-15,1e-08,TRUE
+"C","C_k5_1","S1 sd mu",0.120547938727769,0.120547938727763,6.56419363309624e-15,1e-08,TRUE
+"C","C_k5_1","S1 mean tau",0.189522997326701,0.189522997326676,2.52298182346067e-14,1e-08,TRUE
+"C","C_k5_1","S1 CDF mu at reference 2.5% point",0.0250000000000034,0.025,3.4035274598665e-15,1e-08,TRUE
+"C","C_k5_1","S1 CDF mu at reference 97.5% point",0.974999999999996,0.975,3.77475828372553e-15,1e-08,TRUE
+"C","C_k5_1","S1 predictive CDF at reference 2.5% point",0.0250000000000033,0.025,3.33066907387547e-15,1e-08,TRUE
+"C","C_k5_1","S1 predictive CDF at reference 97.5% point",0.974999999999996,0.975,3.77475828372553e-15,1e-08,TRUE
+"C","C_k5_1","S1 P(tau <= reference tau_lo )",0.0249999999998695,0.025,1.30461613734312e-13,1e-08,TRUE
+"C","C_k5_1","S1 P(tau <= reference tau_hi )",0.974999999999996,0.975,3.99680288865056e-15,1e-08,TRUE
+"C","C_k5_2","S1 P(tau <= 0.05356): own rule vs bayesmeta pposterior",0.0999999999998823,0.1,1.1772527397369e-13,1e-08,TRUE
+"C","C_k5_2","S1 P(tau <= 0.1571): own rule vs bayesmeta pposterior",0.500000000000364,0.50000000000043,6.56141807553468e-14,1e-08,TRUE
+"C","C_k5_2","S1 P(tau <= 0.3758): own rule vs bayesmeta pposterior",0.899999999999985,0.899999999999999,1.38777878078145e-14,1e-08,TRUE
+"C","C_k5_2","S1 mean mu",0.286789935479587,0.286789935479582,4.38538094726937e-15,1e-08,TRUE
+"C","C_k5_2","S1 sd mu",0.128418509565231,0.128418509565224,7.07767178198537e-15,1e-08,TRUE
+"C","C_k5_2","S1 mean tau",0.197569994718553,0.197569994718527,2.56183962932255e-14,1e-08,TRUE
+"C","C_k5_2","S1 CDF mu at reference 2.5% point",0.0249999999999968,0.025,3.16066617322974e-15,1e-08,TRUE
+"C","C_k5_2","S1 CDF mu at reference 97.5% point",0.974999999999996,0.975,3.66373598126302e-15,1e-08,TRUE
+"C","C_k5_2","S1 predictive CDF at reference 2.5% point",0.0250000000000032,0.025,3.23352455922077e-15,1e-08,TRUE
+"C","C_k5_2","S1 predictive CDF at reference 97.5% point",0.974999999999996,0.975,4.21884749357559e-15,1e-08,TRUE
+"C","C_k5_2","S1 P(tau <= reference tau_lo )",0.0249999999998687,0.025,1.31349792154012e-13,1e-08,TRUE
+"C","C_k5_2","S1 P(tau <= reference tau_hi )",0.974999999999996,0.975,3.99680288865056e-15,1e-08,TRUE
+"C","C_k5z_0.5","S1 P(tau <= 0.009371): own rule vs bayesmeta pposterior",0.0999999999616236,0.0999999999625261,9.02458663354366e-13,1e-08,TRUE
+"C","C_k5z_0.5","S1 P(tau <= 0.05263): own rule vs bayesmeta pposterior",0.499999999999521,0.500000000000022,5.00877117559639e-13,1e-08,TRUE
+"C","C_k5z_0.5","S1 P(tau <= 0.1604): own rule vs bayesmeta pposterior",0.899999999999904,0.900000000000004,1.00253139123652e-13,1e-08,TRUE
+"C","C_k5z_0.5","S1 mean mu",0.19999999900505,0.19999999900505,2.77555756156289e-17,1e-08,TRUE
+"C","C_k5z_0.5","S1 sd mu",0.0705318963481179,0.0705318963481005,1.73749903353837e-14,1e-08,TRUE
+"C","C_k5z_0.5","S1 mean tau",0.0735211477586824,0.0735211477586087,7.3746564410726e-14,1e-08,TRUE
+"C","C_k5z_0.5","S1 CDF mu at reference 2.5% point",0.0250000000000217,0.025,2.17291462600855e-14,1e-08,TRUE
+"C","C_k5z_0.5","S1 CDF mu at reference 97.5% point",0.974999999999979,0.975,2.14273043752655e-14,1e-08,TRUE
+"C","C_k5z_0.5","S1 predictive CDF at reference 2.5% point",0.0250000000000251,0.025,2.50806320156727e-14,1e-08,TRUE
+"C","C_k5z_0.5","S1 predictive CDF at reference 97.5% point",0.974999999999975,0.975,2.48689957516035e-14,1e-08,TRUE
+"C","C_k5z_0.5","S1 P(tau <= reference tau_lo )",0.0249999999990223,0.025,9.77738723317856e-13,1e-08,TRUE
+"C","C_k5z_0.5","S1 P(tau <= reference tau_hi )",0.974999999999975,0.975,2.4757973449141e-14,1e-08,TRUE
+"C","C_k5z_1","S1 P(tau <= 0.009541): own rule vs bayesmeta pposterior",0.099999999965411,0.0999999999662977,8.86665740829073e-13,1e-08,TRUE
+"C","C_k5z_1","S1 P(tau <= 0.05376): own rule vs bayesmeta pposterior",0.499999999999514,0.500000000000006,4.92328400270026e-13,1e-08,TRUE
+"C","C_k5z_1","S1 P(tau <= 0.1676): own rule vs bayesmeta pposterior",0.899999999999929,0.900000000000027,9.75886038645513e-14,1e-08,TRUE
+"C","C_k5z_1","S1 mean mu",0.199999998917318,0.199999998917318,0,1e-08,TRUE
+"C","C_k5z_1","S1 sd mu",0.0735758797521762,0.073575879752157,1.92901250528621e-14,1e-08,TRUE
+"C","C_k5z_1","S1 mean tau",0.0772174680737248,0.0772174680736487,7.6064154974631e-14,1e-08,TRUE
+"C","C_k5z_1","S1 CDF mu at reference 2.5% point",0.025000000000022,0.025,2.19789464406261e-14,1e-08,TRUE
+"C","C_k5z_1","S1 CDF mu at reference 97.5% point",0.974999999999978,0.975,2.18713935851156e-14,1e-08,TRUE
+"C","C_k5z_1","S1 predictive CDF at reference 2.5% point",0.0250000000000249,0.025,2.49279763497867e-14,1e-08,TRUE
+"C","C_k5z_1","S1 predictive CDF at reference 97.5% point",0.974999999999975,0.975,2.46469511466785e-14,1e-08,TRUE
+"C","C_k5z_1","S1 P(tau <= reference tau_lo )",0.0249999999990395,0.025,9.60464346944079e-13,1e-08,TRUE
+"C","C_k5z_1","S1 P(tau <= reference tau_hi )",0.974999999999975,0.975,2.4757973449141e-14,1e-08,TRUE
+"C","C_k5z_2","S1 P(tau <= 0.00959): own rule vs bayesmeta pposterior",0.0999999999667123,0.0999999999675943,8.8198892633784e-13,1e-08,TRUE
+"C","C_k5z_2","S1 P(tau <= 0.05409): own rule vs bayesmeta pposterior",0.499999999999515,0.500000000000004,4.89552842708463e-13,1e-08,TRUE
+"C","C_k5z_2","S1 P(tau <= 0.1699): own rule vs bayesmeta pposterior",0.899999999999903,0.9,9.74775815620887e-14,1e-08,TRUE
+"C","C_k5z_2","S1 mean mu",0.199999998863668,0.199999998863668,2.77555756156289e-17,1e-08,TRUE
+"C","C_k5z_2","S1 sd mu",0.0753767846919035,0.075376784691883,2.04836148043341e-14,1e-08,TRUE
+"C","C_k5z_2","S1 mean tau",0.0787046792754502,0.0787046792753731,7.71327446358328e-14,1e-08,TRUE
+"C","C_k5z_2","S1 CDF mu at reference 2.5% point",0.0250000000000252,0.025,2.52436960224145e-14,1e-08,TRUE
+"C","C_k5z_2","S1 CDF mu at reference 97.5% point",0.974999999999975,0.975,2.50910403565285e-14,1e-08,TRUE
+"C","C_k5z_2","S1 predictive CDF at reference 2.5% point",0.0250000000000245,0.025,2.45151121625042e-14,1e-08,TRUE
+"C","C_k5z_2","S1 predictive CDF at reference 97.5% point",0.974999999999976,0.975,2.43138842392909e-14,1e-08,TRUE
+"C","C_k5z_2","S1 P(tau <= reference tau_lo )",0.0249999999990444,0.025,9.55558548954016e-13,1e-08,TRUE
+"C","C_k5z_2","S1 P(tau <= reference tau_hi )",0.974999999999977,0.975,2.29816166097407e-14,1e-08,TRUE
+"C","C_k6_0.5","S1 P(tau <= 0.04614): own rule vs bayesmeta pposterior",0.0999999999900079,0.0999999999901636,1.55722656991486e-13,1e-08,TRUE
+"C","C_k6_0.5","S1 P(tau <= 0.145): own rule vs bayesmeta pposterior",0.499999999999916,0.500000000000002,8.64308624670684e-14,1e-08,TRUE
+"C","C_k6_0.5","S1 P(tau <= 0.3041): own rule vs bayesmeta pposterior",0.899999999999984,0.9,1.67643676718399e-14,1e-08,TRUE
+"C","C_k6_0.5","S1 mean mu",0.239879402166165,0.239879402166159,6.43929354282591e-15,1e-08,TRUE
+"C","C_k6_0.5","S1 sd mu",0.0962278179797091,0.0962278179797037,5.37070388162419e-15,1e-08,TRUE
+"C","C_k6_0.5","S1 mean tau",0.164975620844474,0.164975620844446,2.87270207621759e-14,1e-08,TRUE
+"C","C_k6_0.5","S1 CDF mu at reference 2.5% point",0.0250000000000042,0.025,4.22231694052755e-15,1e-08,TRUE
+"C","C_k6_0.5","S1 CDF mu at reference 97.5% point",0.974999999999996,0.975,3.5527136788005e-15,1e-08,TRUE
+"C","C_k6_0.5","S1 predictive CDF at reference 2.5% point",0.0250000000000044,0.025,4.35762537165374e-15,1e-08,TRUE
+"C","C_k6_0.5","S1 predictive CDF at reference 97.5% point",0.974999999999996,0.975,3.5527136788005e-15,1e-08,TRUE
+"C","C_k6_0.5","S1 P(tau <= reference tau_lo )",0.0249999999998312,0.025,1.68788594212543e-13,1e-08,TRUE
+"C","C_k6_0.5","S1 P(tau <= reference tau_hi )",0.974999999999996,0.975,3.99680288865056e-15,1e-08,TRUE
+"C","C_k6_1","S1 P(tau <= 0.04845): own rule vs bayesmeta pposterior",0.0999999999990041,0.0999999999991504,1.46369028009019e-13,1e-08,TRUE
+"C","C_k6_1","S1 P(tau <= 0.1511): own rule vs bayesmeta pposterior",0.499999999999936,0.500000000000018,8.18789480661053e-14,1e-08,TRUE
+"C","C_k6_1","S1 P(tau <= 0.3276): own rule vs bayesmeta pposterior",0.900000000000148,0.900000000000166,1.765254609154e-14,1e-08,TRUE
+"C","C_k6_1","S1 mean mu",0.241145244213888,0.241145244213882,5.88418203051333e-15,1e-08,TRUE
+"C","C_k6_1","S1 sd mu",0.102868657150779,0.102868657150773,5.96744875736022e-15,1e-08,TRUE
+"C","C_k6_1","S1 mean tau",0.176320901673861,0.176320901673832,2.85327317328665e-14,1e-08,TRUE
+"C","C_k6_1","S1 CDF mu at reference 2.5% point",0.025000000000004,0.025,3.9794556538908e-15,1e-08,TRUE
+"C","C_k6_1","S1 CDF mu at reference 97.5% point",0.974999999999995,0.975,4.88498130835069e-15,1e-08,TRUE
+"C","C_k6_1","S1 predictive CDF at reference 2.5% point",0.0250000000000041,0.025,4.04884459292987e-15,1e-08,TRUE
+"C","C_k6_1","S1 predictive CDF at reference 97.5% point",0.974999999999993,0.975,7.43849426498855e-15,1e-08,TRUE
+"C","C_k6_1","S1 P(tau <= reference tau_lo )",0.0249999999998416,0.025,1.5839413114449e-13,1e-08,TRUE
+"C","C_k6_1","S1 P(tau <= reference tau_hi )",0.974999999999994,0.975,5.6621374255883e-15,1e-08,TRUE
+"C","C_k6_2","S1 P(tau <= 0.04913): own rule vs bayesmeta pposterior",0.0999999999998564,0.0999999999999999,1.43551837084033e-13,1e-08,TRUE
+"C","C_k6_2","S1 P(tau <= 0.1529): own rule vs bayesmeta pposterior",0.499999999999949,0.50000000000003,8.03246358316301e-14,1e-08,TRUE
+"C","C_k6_2","S1 P(tau <= 0.3357): own rule vs bayesmeta pposterior",0.900000000000572,0.900000000000589,1.72084568816899e-14,1e-08,TRUE
+"C","C_k6_2","S1 mean mu",0.241525678575442,0.241525678575436,6.21724893790088e-15,1e-08,TRUE
+"C","C_k6_2","S1 sd mu",0.105965360017129,0.105965360017124,5.70377078901174e-15,1e-08,TRUE
+"C","C_k6_2","S1 mean tau",0.180560781899855,0.180560781899826,2.89213097914853e-14,1e-08,TRUE
+"C","C_k6_2","S1 CDF mu at reference 2.5% point",0.025000000000004,0.025,3.95863897217907e-15,1e-08,TRUE
+"C","C_k6_2","S1 CDF mu at reference 97.5% point",0.974999999999997,0.975,3.33066907387547e-15,1e-08,TRUE
+"C","C_k6_2","S1 predictive CDF at reference 2.5% point",0.0250000000000042,0.025,4.21884749357559e-15,1e-08,TRUE
+"C","C_k6_2","S1 predictive CDF at reference 97.5% point",0.974999999999997,0.975,3.33066907387547e-15,1e-08,TRUE
+"C","C_k6_2","S1 P(tau <= reference tau_lo )",0.0249999999998445,0.025,1.55465917917041e-13,1e-08,TRUE
+"C","C_k6_2","S1 P(tau <= reference tau_hi )",0.974999999999996,0.975,3.99680288865056e-15,1e-08,TRUE
+"C","C_k10_0.5","S1 P(tau <= 0.01519): own rule vs bayesmeta pposterior",0.0999999999994459,0.1,5.54098433802608e-13,1e-08,TRUE
+"C","C_k10_0.5","S1 P(tau <= 0.07676): own rule vs bayesmeta pposterior",0.499999999999692,0.5,3.07920355879787e-13,1e-08,TRUE
+"C","C_k10_0.5","S1 P(tau <= 0.1771): own rule vs bayesmeta pposterior",0.899999999999934,0.899999999999996,6.18394224716212e-14,1e-08,TRUE
+"C","C_k10_0.5","S1 mean mu",0.19033472540325,0.190334725403241,8.49320613838245e-15,1e-08,TRUE
+"C","C_k10_0.5","S1 sd mu",0.0572443491311609,0.0572443491311536,7.3899220076612e-15,1e-08,TRUE
+"C","C_k10_0.5","S1 mean tau",0.0889795097406136,0.0889795097405588,5.4747872901828e-14,1e-08,TRUE
+"C","C_k10_0.5","S1 CDF mu at reference 2.5% point",0.0250000000000072,0.025,7.1505301679764e-15,1e-08,TRUE
+"C","C_k10_0.5","S1 CDF mu at reference 97.5% point",0.975000000000001,0.975,1.33226762955019e-15,1e-08,TRUE
+"C","C_k10_0.5","S1 predictive CDF at reference 2.5% point",0.0250000000000154,0.025,1.53835277849623e-14,1e-08,TRUE
+"C","C_k10_0.5","S1 predictive CDF at reference 97.5% point",0.974999999999984,0.975,1.57651669496772e-14,1e-08,TRUE
+"C","C_k10_0.5","S1 P(tau <= reference tau_lo )",0.0249999999993983,0.025,6.01664551513892e-13,1e-08,TRUE
+"C","C_k10_0.5","S1 P(tau <= reference tau_hi )",0.974999999999985,0.975,1.52100554373646e-14,1e-08,TRUE
+"C","C_k10_1","S1 P(tau <= 0.01547): own rule vs bayesmeta pposterior",0.0999999999994563,0.1,5.43620704007708e-13,1e-08,TRUE
+"C","C_k10_1","S1 P(tau <= 0.07808): own rule vs bayesmeta pposterior",0.499999999999698,0.5,3.02424751907893e-13,1e-08,TRUE
+"C","C_k10_1","S1 P(tau <= 0.1808): own rule vs bayesmeta pposterior",0.899999999999936,0.899999999999996,6.07291994469961e-14,1e-08,TRUE
+"C","C_k10_1","S1 mean mu",0.190640985313357,0.190640985313348,8.52096171399808e-15,1e-08,TRUE
+"C","C_k10_1","S1 sd mu",0.0578252297314881,0.0578252297314805,7.61890550649014e-15,1e-08,TRUE
+"C","C_k10_1","S1 mean tau",0.0907885631506765,0.0907885631506217,5.48311396286749e-14,1e-08,TRUE
+"C","C_k10_1","S1 CDF mu at reference 2.5% point",0.0250000000000073,0.025,7.28236915215064e-15,1e-08,TRUE
+"C","C_k10_1","S1 CDF mu at reference 97.5% point",0.974999999999985,0.975,1.49880108324396e-14,1e-08,TRUE
+"C","C_k10_1","S1 predictive CDF at reference 2.5% point",0.0250000000000151,0.025,1.51025025818541e-14,1e-08,TRUE
+"C","C_k10_1","S1 predictive CDF at reference 97.5% point",0.974999999999985,0.975,1.49880108324396e-14,1e-08,TRUE
+"C","C_k10_1","S1 P(tau <= reference tau_lo )",0.0249999999994076,0.025,5.92449700409503e-13,1e-08,TRUE
+"C","C_k10_1","S1 P(tau <= reference tau_hi )",0.974999999999985,0.975,1.52100554373646e-14,1e-08,TRUE
+"C","C_k10_2","S1 P(tau <= 0.01555): own rule vs bayesmeta pposterior",0.0999999999994589,0.1,5.41108824414493e-13,1e-08,TRUE
+"C","C_k10_2","S1 P(tau <= 0.07843): own rule vs bayesmeta pposterior",0.499999999999699,0.5,3.00481861614799e-13,1e-08,TRUE
+"C","C_k10_2","S1 P(tau <= 0.1817): own rule vs bayesmeta pposterior",0.899999999999936,0.899999999999997,6.01740879346835e-14,1e-08,TRUE
+"C","C_k10_2","S1 mean mu",0.190721172161103,0.190721172161094,8.46545056276682e-15,1e-08,TRUE
+"C","C_k10_2","S1 sd mu",0.0579844873596762,0.0579844873596686,7.66053886991358e-15,1e-08,TRUE
+"C","C_k10_2","S1 mean tau",0.0912709153834316,0.0912709153833767,5.48450174164827e-14,1e-08,TRUE
+"C","C_k10_2","S1 CDF mu at reference 2.5% point",0.0250000000000073,0.025,7.30318583386236e-15,1e-08,TRUE
+"C","C_k10_2","S1 CDF mu at reference 97.5% point",0.974999999999985,0.975,1.50990331349021e-14,1e-08,TRUE
+"C","C_k10_2","S1 predictive CDF at reference 2.5% point",0.025000000000015,0.025,1.50157664080552e-14,1e-08,TRUE
+"C","C_k10_2","S1 predictive CDF at reference 97.5% point",0.974999999999985,0.975,1.54321000422897e-14,1e-08,TRUE
+"C","C_k10_2","S1 P(tau <= reference tau_lo )",0.0249999999994095,0.025,5.9047211564689e-13,1e-08,TRUE
+"C","C_k10_2","S1 P(tau <= reference tau_hi )",0.974999999999985,0.975,1.52100554373646e-14,1e-08,TRUE
+"C","C_k4s_0.5","S1 P(tau <= 0.1726): own rule vs bayesmeta pposterior",0.0999999999999567,0.1,4.32431868091498e-14,1e-08,TRUE
+"C","C_k4s_0.5","S1 P(tau <= 0.5245): own rule vs bayesmeta pposterior",0.499999999999976,0.499999999999999,2.34812169708221e-14,1e-08,TRUE
+"C","C_k4s_0.5","S1 P(tau <= 0.9201): own rule vs bayesmeta pposterior",0.900000000000143,0.900000000000148,4.44089209850063e-15,1e-08,TRUE
+"C","C_k4s_0.5","S1 mean mu",1.34659674409461,1.34659674409461,5.4414745874443e-15,1e-08,TRUE
+"C","C_k4s_0.5","S1 sd mu",0.413517979321691,0.413517979321687,3.77475828372553e-15,1e-08,TRUE
+"C","C_k4s_0.5","S1 mean tau",0.541916521909582,0.541916521909555,2.63122856836162e-14,1e-08,TRUE
+"C","C_k4s_0.5","S1 CDF mu at reference 2.5% point",0.0250000000000009,0.025,8.95117313604032e-16,1e-08,TRUE
+"C","C_k4s_0.5","S1 CDF mu at reference 97.5% point",0.974999999999999,0.975,8.88178419700125e-16,1e-08,TRUE
+"C","C_k4s_0.5","S1 predictive CDF at reference 2.5% point",0.0250000000000012,0.025,1.22471477403963e-15,1e-08,TRUE
+"C","C_k4s_0.5","S1 predictive CDF at reference 97.5% point",0.974999999999999,0.975,9.99200722162641e-16,1e-08,TRUE
+"C","C_k4s_0.5","S1 P(tau <= reference tau_lo )",0.0249999999999516,0.025,4.84404183431764e-14,1e-08,TRUE
+"C","C_k4s_0.5","S1 P(tau <= reference tau_hi )",0.975,0.975,4.44089209850063e-16,1e-08,TRUE
+"C","C_k4s_1","S1 P(tau <= 0.3039): own rule vs bayesmeta pposterior",0.0999999999999809,0.0999999999999999,1.90542026601292e-14,1e-08,TRUE
+"C","C_k4s_1","S1 P(tau <= 0.7634): own rule vs bayesmeta pposterior",0.499999999999989,0.5,1.08246744900953e-14,1e-08,TRUE
+"C","C_k4s_1","S1 P(tau <= 1.41): own rule vs bayesmeta pposterior",0.899999999999998,0.9,1.88737914186277e-15,1e-08,TRUE
+"C","C_k4s_1","S1 mean mu",1.39205402597614,1.39205402597614,2.55213778524815e-15,1e-08,TRUE
+"C","C_k4s_1","S1 sd mu",0.545083277950375,0.545083277950371,3.88578058618805e-15,1e-08,TRUE
+"C","C_k4s_1","S1 mean tau",0.821752821108303,0.821752821108286,1.68753899743024e-14,1e-08,TRUE
+"C","C_k4s_1","S1 CDF mu at reference 2.5% point",0.0250000000000005,0.025,4.9960036108132e-16,1e-08,TRUE
+"C","C_k4s_1","S1 CDF mu at reference 97.5% point",0.974999999999999,0.975,8.88178419700125e-16,1e-08,TRUE
+"C","C_k4s_1","S1 predictive CDF at reference 2.5% point",0.0250000000000005,0.025,5.23886489744996e-16,1e-08,TRUE
+"C","C_k4s_1","S1 predictive CDF at reference 97.5% point",0.974999999999999,0.975,8.88178419700125e-16,1e-08,TRUE
+"C","C_k4s_1","S1 P(tau <= reference tau_lo )",0.0249999999999735,0.025,2.64996358190217e-14,1e-08,TRUE
+"C","C_k4s_1","S1 P(tau <= reference tau_hi )",0.974999999999998,0.975,2.22044604925031e-15,1e-08,TRUE
+"C","C_k4s_2","S1 P(tau <= 0.3853): own rule vs bayesmeta pposterior",0.0999999999999876,0.1,1.23651089367627e-14,1e-08,TRUE
+"C","C_k4s_2","S1 P(tau <= 0.949): own rule vs bayesmeta pposterior",0.499999999999993,0.5,7.38298311375729e-15,1e-08,TRUE
+"C","C_k4s_2","S1 P(tau <= 1.967): own rule vs bayesmeta pposterior",0.899999999999998,0.9,1.99840144432528e-15,1e-08,TRUE
+"C","C_k4s_2","S1 mean mu",1.41473803194751,1.41473803194751,9.41706237808711e-16,1e-08,TRUE
+"C","C_k4s_2","S1 sd mu",0.700195159636229,0.700195159636224,4.9960036108132e-15,1e-08,TRUE
+"C","C_k4s_2","S1 mean tau",1.08803286525583,1.08803286525581,1.265289491243e-14,1e-08,TRUE
+"C","C_k4s_2","S1 CDF mu at reference 2.5% point",0.0250000000000004,0.025,4.09394740330526e-16,1e-08,TRUE
+"C","C_k4s_2","S1 CDF mu at reference 97.5% point",0.974999999999999,0.975,9.99200722162641e-16,1e-08,TRUE
+"C","C_k4s_2","S1 predictive CDF at reference 2.5% point",0.0250000000000003,0.025,3.15719672627779e-16,1e-08,TRUE
+"C","C_k4s_2","S1 predictive CDF at reference 97.5% point",0.974999999999999,0.975,1.22124532708767e-15,1e-08,TRUE
+"C","C_k4s_2","S1 P(tau <= reference tau_lo )",0.0249999999999866,0.025,1.33573707650214e-14,1e-08,TRUE
+"C","C_k4s_2","S1 P(tau <= reference tau_hi )",0.975,0.975,4.44089209850063e-16,1e-08,TRUE
+"C","C_lin9_0.5","S1 P(tau <= 0.02833): own rule vs bayesmeta pposterior",0.0999999999997036,0.100000000000002,2.98747138138822e-13,1e-08,TRUE
+"C","C_lin9_0.5","S1 P(tau <= 0.153): own rule vs bayesmeta pposterior",0.499999999999832,0.5,1.6769918786963e-13,1e-08,TRUE
+"C","C_lin9_0.5","S1 P(tau <= 0.4001): own rule vs bayesmeta pposterior",0.899999999999963,0.900000000000001,3.77475828372553e-14,1e-08,TRUE
+"C","C_lin9_0.5","S1 mean mu",-0.390365088576523,-0.390365088576515,8.38218383591993e-15,1e-08,TRUE
+"C","C_lin9_0.5","S1 sd mu",0.153202965328062,0.15320296532805,1.12410081243297e-14,1e-08,TRUE
+"C","C_lin9_0.5","S1 mean tau",0.190101998649462,0.190101998649399,6.30606677987089e-14,1e-08,TRUE
+"C","C_lin9_0.5","S1 CDF mu at reference 2.5% point",0.025000000000008,0.025,7.99360577730113e-15,1e-08,TRUE
+"C","C_lin9_0.5","S1 CDF mu at reference 97.5% point",0.974999999999994,0.975,5.6621374255883e-15,1e-08,TRUE
+"C","C_lin9_0.5","S1 predictive CDF at reference 2.5% point",0.0250000000000085,0.025,8.45504222191096e-15,1e-08,TRUE
+"C","C_lin9_0.5","S1 predictive CDF at reference 97.5% point",0.974999999999989,0.975,1.0547118733939e-14,1e-08,TRUE
+"C","C_lin9_0.5","S1 P(tau <= reference tau_lo )",0.0249999999997565,0.025,2.43482317641153e-13,1e-08,TRUE
+"C","C_lin9_0.5","S1 P(tau <= reference tau_hi )",0.974999999999989,0.975,1.08801856413265e-14,1e-08,TRUE
+"C","C_lin9_1","S1 P(tau <= 0.03154): own rule vs bayesmeta pposterior",0.0999999999997338,0.100000000000002,2.68035593720128e-13,1e-08,TRUE
+"C","C_lin9_1","S1 P(tau <= 0.1715): own rule vs bayesmeta pposterior",0.49999999999985,0.500000000000001,1.5093482019779e-13,1e-08,TRUE
+"C","C_lin9_1","S1 P(tau <= 0.471): own rule vs bayesmeta pposterior",0.899999999998642,0.899999999998673,3.05311331771918e-14,1e-08,TRUE
+"C","C_lin9_1","S1 mean mu",-0.397601120062661,-0.397601120062651,9.93649607039515e-15,1e-08,TRUE
+"C","C_lin9_1","S1 sd mu",0.166666847201173,0.16666684720116,1.2490009027033e-14,1e-08,TRUE
+"C","C_lin9_1","S1 mean tau",0.221115509137926,0.22111550913786,6.60582699651968e-14,1e-08,TRUE
+"C","C_lin9_1","S1 CDF mu at reference 2.5% point",0.0250000000000076,0.025,7.62584440039404e-15,1e-08,TRUE
+"C","C_lin9_1","S1 CDF mu at reference 97.5% point",0.974999999999994,0.975,5.6621374255883e-15,1e-08,TRUE
+"C","C_lin9_1","S1 predictive CDF at reference 2.5% point",0.0250000000000076,0.025,7.62584440039404e-15,1e-08,TRUE
+"C","C_lin9_1","S1 predictive CDF at reference 97.5% point",0.974999999999991,0.975,9.2148511043888e-15,1e-08,TRUE
+"C","C_lin9_1","S1 P(tau <= reference tau_lo )",0.0249999999997098,0.025,2.9020189029616e-13,1e-08,TRUE
+"C","C_lin9_1","S1 P(tau <= reference tau_hi )",0.974999999999993,0.975,7.43849426498855e-15,1e-08,TRUE
+"C","C_lin9_2","S1 P(tau <= 0.03267): own rule vs bayesmeta pposterior",0.099999999999743,0.100000000000002,2.58848498191355e-13,1e-08,TRUE
+"C","C_lin9_2","S1 P(tau <= 0.1782): own rule vs bayesmeta pposterior",0.499999999999855,0.5,1.44939615864814e-13,1e-08,TRUE
+"C","C_lin9_2","S1 P(tau <= 0.5017): own rule vs bayesmeta pposterior",0.899999999999969,0.9,3.07531777821168e-14,1e-08,TRUE
+"C","C_lin9_2","S1 mean mu",-0.400792300565671,-0.400792300565661,1.07136521876328e-14,1e-08,TRUE
+"C","C_lin9_2","S1 sd mu",0.173685677227918,0.173685677227905,1.36002320516582e-14,1e-08,TRUE
+"C","C_lin9_2","S1 mean tau",0.234655132056988,0.23465513205692,6.80289158339065e-14,1e-08,TRUE
+"C","C_lin9_2","S1 CDF mu at reference 2.5% point",0.0250000000000075,0.025,7.45931094670027e-15,1e-08,TRUE
+"C","C_lin9_2","S1 CDF mu at reference 97.5% point",0.974999999999995,0.975,5.21804821573824e-15,1e-08,TRUE
+"C","C_lin9_2","S1 predictive CDF at reference 2.5% point",0.0250000000000074,0.025,7.4350248180366e-15,1e-08,TRUE
+"C","C_lin9_2","S1 predictive CDF at reference 97.5% point",0.974999999999991,0.975,8.54871728961371e-15,1e-08,TRUE
+"C","C_lin9_2","S1 P(tau <= reference tau_lo )",0.0249999999997198,0.025,2.80164780264158e-13,1e-08,TRUE
+"C","C_lin9_2","S1 P(tau <= reference tau_hi )",0.974999999999993,0.975,7.43849426498855e-15,1e-08,TRUE

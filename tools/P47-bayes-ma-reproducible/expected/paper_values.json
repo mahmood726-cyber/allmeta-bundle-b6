@@ -1,0 +1,323 @@
+{
+  "gate": {
+    "original": {
+      "passed": 1310,
+      "total": 1555
+    },
+    "fixed": {
+      "passed": 1555,
+      "total": 1555
+    },
+    "oracle_selfchecks": {
+      "passed": 786,
+      "total": 786
+    },
+    "planted": {
+      "P1": true,
+      "P2": true,
+      "P3": true,
+      "P4": true
+    }
+  },
+  "commits": {
+    "allmeta_original": "72fe82d31b63b7ff3b2a1c8f32d864ae59d9e3d1",
+    "allmeta_fixed": "72c1b66afada0075929abd2c7e40411af8e41cd8",
+    "fix_branch": "f1000/p47-bayesma (local, not pushed)"
+  },
+  "versions": {
+    "R": "4.6.0",
+    "bayesmeta": "3.5",
+    "metafor": "5.2.1",
+    "jsonlite": "2.0.0"
+  },
+  "corpus": {
+    "datasets": 10,
+    "A": 90,
+    "B": 10,
+    "C": 24,
+    "mcmc_replicates": 50
+  },
+  "values": {
+    "original_by_page": {
+      "value": {
+        "bayesian-ma": {
+          "passed": 1080,
+          "total": 1080
+        },
+        "bayesian-mcmc": {
+          "passed": 213,
+          "total": 213
+        },
+        "bma-tau-priors": {
+          "passed": 17,
+          "total": 262
+        }
+      },
+      "source": "results/checks-original.csv"
+    },
+    "fixed_by_page": {
+      "value": {
+        "bayesian-ma": {
+          "passed": 1080,
+          "total": 1080
+        },
+        "bayesian-mcmc": {
+          "passed": 213,
+          "total": 213
+        },
+        "bma-tau-priors": {
+          "passed": 262,
+          "total": 262
+        }
+      },
+      "source": "results/checks-fixed.csv"
+    },
+    "mc_checks": {
+      "value": 189,
+      "source": "R/compare.R mc_count (corpus/corpus.json)"
+    },
+    "mc_multiplier": {
+      "value": 3.9323,
+      "source": "R/compare.R mc_mult"
+    },
+    "mc_max_abs_z_fixed": {
+      "value": 2.417,
+      "source": "results/checks-fixed.csv (monte-carlo rows, (value-ref)/mcse)"
+    },
+    "oracle_selfchecks_max_rel_dev": {
+      "value": {
+        "A": 8.33e-16,
+        "B": 1.24e-08,
+        "C": 9.78e-13
+      },
+      "source": "results/oracle-selfchecks.csv"
+    },
+    "bayesmeta_direct_vs_reference_max_rel_dev": {
+      "value": 0.177,
+      "source": "results/oracle-direct.csv"
+    },
+    "bayesmeta_direct_vs_reference_median_rel_dev": {
+      "value": 5.14e-05,
+      "source": "results/oracle-direct.csv"
+    },
+    "mcmc_replicates_labelled_converged": {
+      "value": {
+        "converged": 719,
+        "total": 1050
+      },
+      "source": "results/convergence-fixed.csv"
+    },
+    "mcmc_configs_with_majority_not_converged": {
+      "value": ["C_k10_0.5", "C_k10_1", "C_k10_2", "C_lin9_0.5", "C_lin9_1", "C_lin9_2"],
+      "source": "results/convergence-fixed.csv"
+    },
+    "original_failures_by_class": {
+      "value": [
+        {
+          "app": "bma-tau-priors",
+          "class": "BMA 95% CrI lower",
+          "failed": 9,
+          "max_rel_dev": 0.545496636549603
+        },
+        {
+          "app": "bma-tau-priors",
+          "class": "BMA 95% CrI upper",
+          "failed": 9,
+          "max_rel_dev": 0.430881956490615
+        },
+        {
+          "app": "bma-tau-priors",
+          "class": "BMA mean mu",
+          "failed": 8,
+          "max_rel_dev": 0.0546751961725892
+        },
+        {
+          "app": "bma-tau-priors",
+          "class": "BMA sd mu",
+          "failed": 7,
+          "max_rel_dev": 0.0686628756188946
+        },
+        {
+          "app": "bma-tau-priors",
+          "class": "BMA sd mu (R: infinite)",
+          "failed": 2
+        },
+        {
+          "app": "bma-tau-priors",
+          "class": "mean mu",
+          "failed": 48,
+          "max_rel_dev": 0.0578905645028506
+        },
+        {
+          "app": "bma-tau-priors",
+          "class": "sd mu",
+          "failed": 48,
+          "max_rel_dev": 0.777726540811253
+        },
+        {
+          "app": "bma-tau-priors",
+          "class": "sd mu (R: infinite)",
+          "failed": 6
+        },
+        {
+          "app": "bma-tau-priors",
+          "class": "tau2 mode",
+          "failed": 54,
+          "max_rel_dev": 0.21
+        },
+        {
+          "app": "bma-tau-priors",
+          "class": "weight",
+          "failed": 54,
+          "max_rel_dev": 0.0493084089019135
+        }
+      ],
+      "source": "results/failures-original.csv"
+    },
+    "worked_example": {
+      "value": [
+        {
+          "page": "bayesian-ma",
+          "config": "A_lin9_P2_PM",
+          "quantity": "tau2 (PM)",
+          "app": 0.138591595483775,
+          "R": 0.138591595483779
+        },
+        {
+          "page": "bayesian-ma",
+          "config": "A_lin9_P2_PM",
+          "quantity": "mean",
+          "app": -0.425854883671138,
+          "R": -0.425854883671139,
+          "OR_app": 0.653211126843803,
+          "OR_R": 0.653211126843802
+        },
+        {
+          "page": "bayesian-ma",
+          "config": "A_lin9_P2_PM",
+          "quantity": "2.5%",
+          "app": -0.786086373711575,
+          "R": -0.786086373711579,
+          "OR_app": 0.45562445439287,
+          "OR_R": 0.455624454392868
+        },
+        {
+          "page": "bayesian-ma",
+          "config": "A_lin9_P2_PM",
+          "quantity": "97.5%",
+          "app": -0.065623393630701,
+          "R": -0.0656233936306997,
+          "OR_app": 0.936483483532767,
+          "OR_R": 0.936483483532768
+        },
+        {
+          "page": "bayesian-mcmc (mean of 50 replicates)",
+          "config": "C_lin9_0.5",
+          "quantity": "mean",
+          "app": -0.389660437417983,
+          "R": -0.390365088576515,
+          "OR_app": 0.677286816716319,
+          "OR_R": 0.676809733884487
+        },
+        {
+          "page": "bayesian-mcmc (mean of 50 replicates)",
+          "config": "C_lin9_0.5",
+          "quantity": "2.5%",
+          "app": -0.712399758772696,
+          "R": -0.712752335248364,
+          "OR_app": 0.490465784504003,
+          "OR_R": 0.490292888287627
+        },
+        {
+          "page": "bayesian-mcmc (mean of 50 replicates)",
+          "config": "C_lin9_0.5",
+          "quantity": "97.5%",
+          "app": -0.110047834946841,
+          "R": -0.10713545599363,
+          "OR_app": 0.895791284143188,
+          "OR_R": 0.898403970545318
+        },
+        {
+          "page": "bayesian-mcmc (mean of 50 replicates)",
+          "config": "C_lin9_0.5",
+          "quantity": "predictive 2.5%",
+          "app": -1.02451860590874,
+          "R": -1.03073649477269,
+          "OR_app": 0.358969229484831,
+          "OR_R": 0.356744123609778
+        },
+        {
+          "page": "bayesian-mcmc (mean of 50 replicates)",
+          "config": "C_lin9_0.5",
+          "quantity": "predictive 97.5%",
+          "app": 0.170437639468511,
+          "R": 0.172167775324713,
+          "OR_app": 1.1858237010318,
+          "OR_R": 1.18787711296467
+        },
+        {
+          "page": "bayesian-mcmc (mean of 50 replicates)",
+          "config": "C_lin9_0.5",
+          "quantity": "tau mean",
+          "app": 0.188412967008358,
+          "R": 0.190101998649399
+        },
+        {
+          "page": "bma-tau-priors (corrected)",
+          "config": "B_lin9",
+          "quantity": "mean",
+          "app": -0.394002939673303,
+          "R": -0.394002939673294,
+          "OR_app": 0.674352073862742,
+          "OR_R": 0.674352073862748
+        },
+        {
+          "page": "bma-tau-priors (corrected)",
+          "config": "B_lin9",
+          "quantity": "2.5%",
+          "app": -0.735138853548517,
+          "R": -0.735138853548482,
+          "OR_app": 0.479438882562675,
+          "OR_R": 0.479438882562691
+        },
+        {
+          "page": "bma-tau-priors (corrected)",
+          "config": "B_lin9",
+          "quantity": "97.5%",
+          "app": -0.103380575315822,
+          "R": -0.103380575315832,
+          "OR_app": 0.901783711546325,
+          "OR_R": 0.901783711546316
+        },
+        {
+          "page": "bma-tau-priors (original)",
+          "config": "B_lin9",
+          "quantity": "mean",
+          "app": -0.448678135845883,
+          "R": -0.394002939673294,
+          "OR_app": 0.638471566736351,
+          "OR_R": 0.674352073862748
+        },
+        {
+          "page": "bma-tau-priors (original)",
+          "config": "B_lin9",
+          "quantity": "2.5%",
+          "app": -0.874821603761064,
+          "R": -0.735138853548482,
+          "OR_app": 0.416936392928731,
+          "OR_R": 0.479438882562691
+        },
+        {
+          "page": "bma-tau-priors (original)",
+          "config": "B_lin9",
+          "quantity": "97.5%",
+          "app": -0.0225346679307027,
+          "R": -0.103380575315832,
+          "OR_app": 0.977717341168757,
+          "OR_R": 0.901783711546316
+        }
+      ],
+      "source": "results/worked_example.csv"
+    }
+  }
+}

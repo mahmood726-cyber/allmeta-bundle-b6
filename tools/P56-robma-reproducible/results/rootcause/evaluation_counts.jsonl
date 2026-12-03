@@ -1,0 +1,6 @@
+{"id":"S01_mu0_none_k5","k":5,"evaluations":1336663,"ms":4703,"maxIntegrand":22.826631541634168,"logLikAtFEmean":3.8047877853280134,"result":{"H0FE":28.608940018422015,"H1FE":3.1417494967622837,"H0RE":3.246940823447291,"H1RE":0.3758448854139479}}
+{"id":"E05_vague","k":5,"evaluations":1767,"ms":8,"maxIntegrand":0.0000024577270935345906,"logLikAtFEmean":-12.669322228193867,"result":{"H0FE":0.000003080304111990237,"H1FE":0.0000028218468963930115,"H0RE":0.0000028269710375666477,"H1RE":0.0000025960924117160445}}
+{"id":"E03_precise_k30","k":30,"evaluations":435,"ms":6,"maxIntegrand":4.1702314793031544e-7,"logLikAtFEmean":-13.752173722853769,"result":{"H0FE":8.843175820527305e-106,"H1FE":9.54232503743217e-9,"H0RE":1.3469461552979112e-25,"H1RE":5.921370157379574e-9}}
+{"id":"S03_mu0_none_k30","k":30,"evaluations":20000001,"ms":213355,"maxIntegrand":20889.03663354873,"logLikAtFEmean":9.655253034790837,"result":"ABORT after 2e7 evaluations"}
+{"id":"E04_strong","k":10,"evaluations":20000001,"ms":102546,"maxIntegrand":19334.683984815907,"logLikAtFEmean":11.504465597893725,"result":"ABORT after 2e7 evaluations"}
+{"id":"E09_k100","k":100,"evaluations":20000001,"ms":651112,"maxIntegrand":2988588712.7155175,"logLikAtFEmean":22.760021707396472,"result":"ABORT after 2e7 evaluations"}

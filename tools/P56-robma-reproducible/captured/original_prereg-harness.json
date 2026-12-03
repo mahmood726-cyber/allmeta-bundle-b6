@@ -1,0 +1,862 @@
+{
+ "app": "original",
+ "items": {
+  "S01_mu0_none_k5": {
+   "result": {
+    "last": {
+     "_schema": "robma-results-v1",
+     "k": 5,
+     "bfEffect": 0.11042213522951572,
+     "bfHetero": 0.11410100896009504,
+     "pInclEffect": 0.09944158327381715,
+     "pInclHetero": 0.10241531785937187,
+     "muMA": -0.006524501292177235,
+     "marginal": {
+      "H0FE": 28.608940018422015,
+      "H1FE": 3.1417494967622837,
+      "H0RE": 3.246940823447291,
+      "H1RE": 0.3758448854139479
+     },
+     "postProb": {
+      "H0FE": 0.8087681472408669,
+      "H1FE": 0.08881653489976135,
+      "H0RE": 0.09179026948531607,
+      "H1RE": 0.010625048374055793
+     }
+    },
+    "headline": "Effect: BF<sub>10</sub> = <strong>0.11</strong> <span class='chip n'>favours null</span> · P(effect) = 0.099<br>Heterogeneity: BF = <strong>0.11</strong> <span class='chip n'>favours null</span> · P(τ&gt;0) = 0.102<br><span class='stat'>Model-averaged effect = <strong>-0.0065</strong></span>",
+    "headlineText": "",
+    "table": "<tr><td>H0 · fixed</td><td>0.809</td><td>2.861e+1</td></tr><tr><td>H1 · fixed</td><td>0.089</td><td>3.142e+0</td></tr><tr><td>H0 · random</td><td>0.092</td><td>3.247e+0</td></tr><tr><td>H1 · random</td><td>0.011</td><td>3.758e-1</td></tr>",
+    "elapsed_ms": 0,
+    "rscript": "# Full robust Bayesian meta-analysis (effect × heterogeneity × publication bias).\n# The in-app result covers the effect/heterogeneity model-averaging; RoBMA adds\n# weight-function & PET-PEESE bias models via MCMC + bridge sampling.\ninstall.packages('RoBMA')  # once\nlibrary(RoBMA)\ny  <- c(-0.0648, -0.1263, -0.0124, 0.1067, -0.1171)\nse <- c(0.2041, 0.1319, 0.1841, 0.1873, 0.126)\nfit <- RoBMA(y = y, se = se, seed = 1)   # default RoBMA-PSMA model ensemble\nsummary(fit)                              # inclusion BFs for effect, heterogeneity, bias",
+    "loaded": [
+     "../shared/robma.js",
+     "../shared/build-info.js",
+     "inline",
+     "SKIP ../hub/shared/a11y-landmarks.js"
+    ],
+    "input": "# label, yi (effect), SE\nStudy 1, -0.0648, 0.2041\nStudy 2, -0.1263, 0.1319\nStudy 3, -0.0124, 0.1841\nStudy 4, 0.1067, 0.1873\nStudy 5, -0.1171, 0.126"
+   },
+   "failure": null,
+   "runs": 3,
+   "identical_runs": true
+  },
+  "S02_mu0_none_k10": {
+   "result": {
+    "last": {
+     "_schema": "robma-results-v1",
+     "k": 10,
+     "bfEffect": 0.0952300249755216,
+     "bfHetero": 0.3253659219326425,
+     "pInclEffect": 0.0869497939281294,
+     "pInclHetero": 0.2454913896218151,
+     "muMA": -0.004798764339744368,
+     "marginal": {
+      "H0FE": 2.918536177138006,
+      "H1FE": 0.2760694796536547,
+      "H0RE": 0.9473379999505419,
+      "H1RE": 0.09207781478271178
+     },
+     "postProb": {
+      "H0FE": 0.6893059463127553,
+      "H1FE": 0.06520266406542956,
+      "H0RE": 0.22374425975911527,
+      "H1RE": 0.02174712986269984
+     }
+    },
+    "headline": "Effect: BF<sub>10</sub> = <strong>0.10</strong> <span class='chip n'>favours null</span> · P(effect) = 0.087<br>Heterogeneity: BF = <strong>0.33</strong> <span class='chip n'>favours null</span> · P(τ&gt;0) = 0.245<br><span class='stat'>Model-averaged effect = <strong>-0.0048</strong></span>",
+    "headlineText": "",
+    "table": "<tr><td>H0 · fixed</td><td>0.689</td><td>2.919e+0</td></tr><tr><td>H1 · fixed</td><td>0.065</td><td>2.761e-1</td></tr><tr><td>H0 · random</td><td>0.224</td><td>9.473e-1</td></tr><tr><td>H1 · random</td><td>0.022</td><td>9.208e-2</td></tr>",
+    "elapsed_ms": 0,
+    "rscript": "# Full robust Bayesian meta-analysis (effect × heterogeneity × publication bias).\n# The in-app result covers the effect/heterogeneity model-averaging; RoBMA adds\n# weight-function & PET-PEESE bias models via MCMC + bridge sampling.\ninstall.packages('RoBMA')  # once\nlibrary(RoBMA)\ny  <- c(-0.3528, -0.0957, 0.113, -0.085, 0.0417, 0.1895, -0.0436, 0.2375, -0.3721, -0.1335)\nse <- c(0.2209, 0.1355, 0.1796, 0.1217, 0.3015, 0.12, 0.1348, 0.1943, 0.1414, 0.1174)\nfit <- RoBMA(y = y, se = se, seed = 1)   # default RoBMA-PSMA model ensemble\nsummary(fit)                              # inclusion BFs for effect, heterogeneity, bias",
+    "loaded": [
+     "../shared/robma.js",
+     "../shared/build-info.js",
+     "inline",
+     "SKIP ../hub/shared/a11y-landmarks.js"
+    ],
+    "input": "# label, yi (effect), SE\nStudy 1, -0.3528, 0.2209\nStudy 2, -0.0957, 0.1355\nStudy 3, 0.113, 0.1796\nStudy 4, -0.085, 0.1217\nStudy 5, 0.0417, 0.3015\nStudy 6, 0.1895, 0.12\nStudy 7, -0.0436, 0.1348\nStudy 8, 0.2375, 0.1943\nStudy 9, -0.3721, 0.1414\nStudy 10, -0.1335, 0.1174"
+   },
+   "failure": null,
+   "runs": 3,
+   "identical_runs": true
+  },
+  "S03_mu0_none_k30": {
+   "result": null,
+   "failure": "ETIMEDOUT",
+   "runs": 1,
+   "identical_runs": false
+  },
+  "S04_mu0_selection_k5": {
+   "result": {
+    "last": {
+     "_schema": "robma-results-v1",
+     "k": 5,
+     "bfEffect": 0.4104005004135318,
+     "bfHetero": 16.896148493801267,
+     "pInclEffect": 0.2909815334674099,
+     "pInclHetero": 0.9441220550697613,
+     "muMA": 0.05204652238814047,
+     "marginal": {
+      "H0FE": 0.00046775414644583145,
+      "H1FE": 0.004637702803239536,
+      "H0RE": 0.06431385623549159,
+      "H1RE": 0.021948702515102027
+     },
+     "postProb": {
+      "H0FE": 0.00511945173440385,
+      "H1FE": 0.05075849319583478,
+      "H0RE": 0.7038990147981862,
+      "H1RE": 0.24022304027157512
+     }
+    },
+    "headline": "Effect: BF<sub>10</sub> = <strong>0.41</strong> <span class='chip n'>favours null</span> · P(effect) = 0.291<br>Heterogeneity: BF = <strong>16.90</strong> <span class='chip y'>strong</span> · P(τ&gt;0) = 0.944<br><span class='stat'>Model-averaged effect = <strong>0.0520</strong></span>",
+    "headlineText": "",
+    "table": "<tr><td>H0 · fixed</td><td>0.005</td><td>4.678e-4</td></tr><tr><td>H1 · fixed</td><td>0.051</td><td>4.638e-3</td></tr><tr><td>H0 · random</td><td>0.704</td><td>6.431e-2</td></tr><tr><td>H1 · random</td><td>0.240</td><td>2.195e-2</td></tr>",
+    "elapsed_ms": 0,
+    "rscript": "# Full robust Bayesian meta-analysis (effect × heterogeneity × publication bias).\n# The in-app result covers the effect/heterogeneity model-averaging; RoBMA adds\n# weight-function & PET-PEESE bias models via MCMC + bridge sampling.\ninstall.packages('RoBMA')  # once\nlibrary(RoBMA)\ny  <- c(0.1383, -0.0841, 0.0051, 0.0608, 0.6451)\nse <- c(0.1348, 0.239, 0.189, 0.1622, 0.1355)\nfit <- RoBMA(y = y, se = se, seed = 1)   # default RoBMA-PSMA model ensemble\nsummary(fit)                              # inclusion BFs for effect, heterogeneity, bias",
+    "loaded": [
+     "../shared/robma.js",
+     "../shared/build-info.js",
+     "inline",
+     "SKIP ../hub/shared/a11y-landmarks.js"
+    ],
+    "input": "# label, yi (effect), SE\nStudy 1, 0.1383, 0.1348\nStudy 2, -0.0841, 0.239\nStudy 3, 0.0051, 0.189\nStudy 4, 0.0608, 0.1622\nStudy 5, 0.6451, 0.1355"
+   },
+   "failure": null,
+   "runs": 3,
+   "identical_runs": true
+  },
+  "S05_mu0_selection_k10": {
+   "result": {
+    "last": {
+     "_schema": "robma-results-v1",
+     "k": 10,
+     "bfEffect": 0.8881243637591505,
+     "bfHetero": 0.16903284066870214,
+     "pInclEffect": 0.4703738698604283,
+     "pInclHetero": 0.14459203778399682,
+     "muMA": 0.062213533628607334,
+     "marginal": {
+      "H0FE": 1.69721533848191,
+      "H1FE": 1.6410071286814438,
+      "H0RE": 0.369646235086483,
+      "H1RE": 0.19462299132222197
+     },
+     "postProb": {
+      "H0FE": 0.4349055607927257,
+      "H1FE": 0.4205024014232775,
+      "H0RE": 0.09472056934684607,
+      "H1RE": 0.04987146843715076
+     }
+    },
+    "headline": "Effect: BF<sub>10</sub> = <strong>0.89</strong> <span class='chip n'>favours null</span> · P(effect) = 0.470<br>Heterogeneity: BF = <strong>0.17</strong> <span class='chip n'>favours null</span> · P(τ&gt;0) = 0.145<br><span class='stat'>Model-averaged effect = <strong>0.0622</strong></span>",
+    "headlineText": "",
+    "table": "<tr><td>H0 · fixed</td><td>0.435</td><td>1.697e+0</td></tr><tr><td>H1 · fixed</td><td>0.421</td><td>1.641e+0</td></tr><tr><td>H0 · random</td><td>0.095</td><td>3.696e-1</td></tr><tr><td>H1 · random</td><td>0.050</td><td>1.946e-1</td></tr>",
+    "elapsed_ms": 0,
+    "rscript": "# Full robust Bayesian meta-analysis (effect × heterogeneity × publication bias).\n# The in-app result covers the effect/heterogeneity model-averaging; RoBMA adds\n# weight-function & PET-PEESE bias models via MCMC + bridge sampling.\ninstall.packages('RoBMA')  # once\nlibrary(RoBMA)\ny  <- c(0.2623, 0.5009, 0.0532, 0.163, -0.2572, 0.0634, 0.3735, 0.0684, 0.1336, -0.0259)\nse <- c(0.2582, 0.2462, 0.2294, 0.1826, 0.2949, 0.1499, 0.1534, 0.1336, 0.1407, 0.1552)\nfit <- RoBMA(y = y, se = se, seed = 1)   # default RoBMA-PSMA model ensemble\nsummary(fit)                              # inclusion BFs for effect, heterogeneity, bias",
+    "loaded": [
+     "../shared/robma.js",
+     "../shared/build-info.js",
+     "inline",
+     "SKIP ../hub/shared/a11y-landmarks.js"
+    ],
+    "input": "# label, yi (effect), SE\nStudy 1, 0.2623, 0.2582\nStudy 2, 0.5009, 0.2462\nStudy 3, 0.0532, 0.2294\nStudy 4, 0.163, 0.1826\nStudy 5, -0.2572, 0.2949\nStudy 6, 0.0634, 0.1499\nStudy 7, 0.3735, 0.1534\nStudy 8, 0.0684, 0.1336\nStudy 9, 0.1336, 0.1407\nStudy 10, -0.0259, 0.1552"
+   },
+   "failure": null,
+   "runs": 3,
+   "identical_runs": true
+  },
+  "S06_mu0_selection_k30": {
+   "result": null,
+   "failure": "ETIMEDOUT",
+   "runs": 1,
+   "identical_runs": false
+  },
+  "S07_mu0.3_none_k5": {
+   "result": {
+    "last": {
+     "_schema": "robma-results-v1",
+     "k": 5,
+     "bfEffect": 40.90776535106633,
+     "bfHetero": 0.12643149563547845,
+     "pInclEffect": 0.9761380738957833,
+     "pInclHetero": 0.11224073201553361,
+     "muMA": 0.2545582948652508,
+     "marginal": {
+      "H0FE": 0.02062969747819514,
+      "H1FE": 5.373306723993338,
+      "H0RE": 0.12435297625070268,
+      "H1RE": 0.5576104728786236
+     },
+     "postProb": {
+      "H0FE": 0.0033953320360025985,
+      "H1FE": 0.8843639359484639,
+      "H0RE": 0.020466594068214154,
+      "H1RE": 0.09177413794731945
+     }
+    },
+    "headline": "Effect: BF<sub>10</sub> = <strong>40.91</strong> <span class='chip y'>strong</span> · P(effect) = 0.976<br>Heterogeneity: BF = <strong>0.13</strong> <span class='chip n'>favours null</span> · P(τ&gt;0) = 0.112<br><span class='stat'>Model-averaged effect = <strong>0.2546</strong></span>",
+    "headlineText": "",
+    "table": "<tr><td>H0 · fixed</td><td>0.003</td><td>2.063e-2</td></tr><tr><td>H1 · fixed</td><td>0.884</td><td>5.373e+0</td></tr><tr><td>H0 · random</td><td>0.020</td><td>1.244e-1</td></tr><tr><td>H1 · random</td><td>0.092</td><td>5.576e-1</td></tr>",
+    "elapsed_ms": 0,
+    "rscript": "# Full robust Bayesian meta-analysis (effect × heterogeneity × publication bias).\n# The in-app result covers the effect/heterogeneity model-averaging; RoBMA adds\n# weight-function & PET-PEESE bias models via MCMC + bridge sampling.\ninstall.packages('RoBMA')  # once\nlibrary(RoBMA)\ny  <- c(0.3766, 0.1859, 0.2982, 0.2053, 0.2712)\nse <- c(0.1715, 0.1482, 0.1159, 0.1286, 0.1857)\nfit <- RoBMA(y = y, se = se, seed = 1)   # default RoBMA-PSMA model ensemble\nsummary(fit)                              # inclusion BFs for effect, heterogeneity, bias",
+    "loaded": [
+     "../shared/robma.js",
+     "../shared/build-info.js",
+     "inline",
+     "SKIP ../hub/shared/a11y-landmarks.js"
+    ],
+    "input": "# label, yi (effect), SE\nStudy 1, 0.3766, 0.1715\nStudy 2, 0.1859, 0.1482\nStudy 3, 0.2982, 0.1159\nStudy 4, 0.2053, 0.1286\nStudy 5, 0.2712, 0.1857"
+   },
+   "failure": null,
+   "runs": 3,
+   "identical_runs": true
+  },
+  "S08_mu0.3_none_k10": {
+   "result": {
+    "last": {
+     "_schema": "robma-results-v1",
+     "k": 10,
+     "bfEffect": 693.065080924251,
+     "bfHetero": 0.150639207923105,
+     "pInclEffect": 0.9985592129218368,
+     "pInclHetero": 0.1309178471286474,
+     "muMA": 0.28205111332156774,
+     "marginal": {
+      "H0FE": 5.174337598885797e-9,
+      "H1FE": 5.841073985155473,
+      "H0RE": 0.00968347975290204,
+      "H1RE": 0.8702112795706309
+     },
+     "postProb": {
+      "H0FE": 7.69879728893648e-10,
+      "H1FE": 0.8690821521014729,
+      "H0RE": 0.0014407863082835338,
+      "H1RE": 0.12947706082036387
+     }
+    },
+    "headline": "Effect: BF<sub>10</sub> = <strong>693.07</strong> <span class='chip y'>extreme</span> · P(effect) = 0.999<br>Heterogeneity: BF = <strong>0.15</strong> <span class='chip n'>favours null</span> · P(τ&gt;0) = 0.131<br><span class='stat'>Model-averaged effect = <strong>0.2821</strong></span>",
+    "headlineText": "",
+    "table": "<tr><td>H0 · fixed</td><td>0.000</td><td>5.174e-9</td></tr><tr><td>H1 · fixed</td><td>0.869</td><td>5.841e+0</td></tr><tr><td>H0 · random</td><td>0.001</td><td>9.683e-3</td></tr><tr><td>H1 · random</td><td>0.129</td><td>8.702e-1</td></tr>",
+    "elapsed_ms": 0,
+    "rscript": "# Full robust Bayesian meta-analysis (effect × heterogeneity × publication bias).\n# The in-app result covers the effect/heterogeneity model-averaging; RoBMA adds\n# weight-function & PET-PEESE bias models via MCMC + bridge sampling.\ninstall.packages('RoBMA')  # once\nlibrary(RoBMA)\ny  <- c(0.4497, 0.5967, 0.2044, 0.1883, 0.0295, 0.1638, 0.2064, 0.2656, 0.3145, 0.3944)\nse <- c(0.126, 0.1429, 0.1313, 0.1217, 0.1525, 0.1319, 0.1183, 0.1231, 0.1325, 0.1204)\nfit <- RoBMA(y = y, se = se, seed = 1)   # default RoBMA-PSMA model ensemble\nsummary(fit)                              # inclusion BFs for effect, heterogeneity, bias",
+    "loaded": [
+     "../shared/robma.js",
+     "../shared/build-info.js",
+     "inline",
+     "SKIP ../hub/shared/a11y-landmarks.js"
+    ],
+    "input": "# label, yi (effect), SE\nStudy 1, 0.4497, 0.126\nStudy 2, 0.5967, 0.1429\nStudy 3, 0.2044, 0.1313\nStudy 4, 0.1883, 0.1217\nStudy 5, 0.0295, 0.1525\nStudy 6, 0.1638, 0.1319\nStudy 7, 0.2064, 0.1183\nStudy 8, 0.2656, 0.1231\nStudy 9, 0.3145, 0.1325\nStudy 10, 0.3944, 0.1204"
+   },
+   "failure": null,
+   "runs": 3,
+   "identical_runs": true
+  },
+  "S09_mu0.3_none_k30": {
+   "result": null,
+   "failure": "ETIMEDOUT",
+   "runs": 1,
+   "identical_runs": false
+  },
+  "S10_mu0.3_selection_k5": {
+   "result": {
+    "last": {
+     "_schema": "robma-results-v1",
+     "k": 5,
+     "bfEffect": 163.75227580540005,
+     "bfHetero": 0.1354396453586069,
+     "pInclEffect": 0.993930281113803,
+     "pInclHetero": 0.11928387907913049,
+     "muMA": 0.38352735978375735,
+     "marginal": {
+      "H0FE": 1.3098606300579424e-8,
+      "H1FE": 2.7515142405227735,
+      "H0RE": 0.018962871347501065,
+      "H1RE": 0.3537012433621305
+     },
+     "postProb": {
+      "H0FE": 4.1926563583426e-9,
+      "H1FE": 0.8807161167282133,
+      "H0RE": 0.0060697146935408015,
+      "H1RE": 0.11321416438558969
+     }
+    },
+    "headline": "Effect: BF<sub>10</sub> = <strong>163.75</strong> <span class='chip y'>extreme</span> · P(effect) = 0.994<br>Heterogeneity: BF = <strong>0.14</strong> <span class='chip n'>favours null</span> · P(τ&gt;0) = 0.119<br><span class='stat'>Model-averaged effect = <strong>0.3835</strong></span>",
+    "headlineText": "",
+    "table": "<tr><td>H0 · fixed</td><td>0.000</td><td>1.310e-8</td></tr><tr><td>H1 · fixed</td><td>0.881</td><td>2.752e+0</td></tr><tr><td>H0 · random</td><td>0.006</td><td>1.896e-2</td></tr><tr><td>H1 · random</td><td>0.113</td><td>3.537e-1</td></tr>",
+    "elapsed_ms": 0,
+    "rscript": "# Full robust Bayesian meta-analysis (effect × heterogeneity × publication bias).\n# The in-app result covers the effect/heterogeneity model-averaging; RoBMA adds\n# weight-function & PET-PEESE bias models via MCMC + bridge sampling.\ninstall.packages('RoBMA')  # once\nlibrary(RoBMA)\ny  <- c(0.3324, 0.5061, 0.3464, 0.2786, 0.5682)\nse <- c(0.138, 0.1159, 0.117, 0.1195, 0.2)\nfit <- RoBMA(y = y, se = se, seed = 1)   # default RoBMA-PSMA model ensemble\nsummary(fit)                              # inclusion BFs for effect, heterogeneity, bias",
+    "loaded": [
+     "../shared/robma.js",
+     "../shared/build-info.js",
+     "inline",
+     "SKIP ../hub/shared/a11y-landmarks.js"
+    ],
+    "input": "# label, yi (effect), SE\nStudy 1, 0.3324, 0.138\nStudy 2, 0.5061, 0.1159\nStudy 3, 0.3464, 0.117\nStudy 4, 0.2786, 0.1195\nStudy 5, 0.5682, 0.2"
+   },
+   "failure": null,
+   "runs": 3,
+   "identical_runs": true
+  },
+  "S11_mu0.3_selection_k10": {
+   "result": {
+    "last": {
+     "_schema": "robma-results-v1",
+     "k": 10,
+     "bfEffect": 1170512300.0627735,
+     "bfHetero": 0.17304201704800656,
+     "pInclEffect": 0.9999999991456734,
+     "pInclHetero": 0.14751561711614705,
+     "muMA": 0.43938643603730676,
+     "marginal": {
+      "H0FE": 3.6577473343702804e-20,
+      "H1FE": 1.0813971638160695,
+      "H0RE": 1.0837342837646534e-9,
+      "H1RE": 0.18712714537299197
+     },
+     "postProb": {
+      "H0FE": 2.883466485229348e-20,
+      "H1FE": 0.8524843828838531,
+      "H0RE": 8.543267755992763e-10,
+      "H1RE": 0.14751561626182028
+     }
+    },
+    "headline": "Effect: BF<sub>10</sub> = <strong>1170512300.06</strong> <span class='chip y'>extreme</span> · P(effect) = 1.000<br>Heterogeneity: BF = <strong>0.17</strong> <span class='chip n'>favours null</span> · P(τ&gt;0) = 0.148<br><span class='stat'>Model-averaged effect = <strong>0.4394</strong></span>",
+    "headlineText": "",
+    "table": "<tr><td>H0 · fixed</td><td>0.000</td><td>3.658e-20</td></tr><tr><td>H1 · fixed</td><td>0.852</td><td>1.081e+0</td></tr><tr><td>H0 · random</td><td>0.000</td><td>1.084e-9</td></tr><tr><td>H1 · random</td><td>0.148</td><td>1.871e-1</td></tr>",
+    "elapsed_ms": 0,
+    "rscript": "# Full robust Bayesian meta-analysis (effect × heterogeneity × publication bias).\n# The in-app result covers the effect/heterogeneity model-averaging; RoBMA adds\n# weight-function & PET-PEESE bias models via MCMC + bridge sampling.\ninstall.packages('RoBMA')  # once\nlibrary(RoBMA)\ny  <- c(0.3761, 0.3265, 0.5429, 0.6636, 0.4434, 0.4924, 0.7772, 0.478, 0.3033, 0.013)\nse <- c(0.1213, 0.12, 0.1155, 0.125, 0.2209, 0.1552, 0.25, 0.138, 0.1255, 0.202)\nfit <- RoBMA(y = y, se = se, seed = 1)   # default RoBMA-PSMA model ensemble\nsummary(fit)                              # inclusion BFs for effect, heterogeneity, bias",
+    "loaded": [
+     "../shared/robma.js",
+     "../shared/build-info.js",
+     "inline",
+     "SKIP ../hub/shared/a11y-landmarks.js"
+    ],
+    "input": "# label, yi (effect), SE\nStudy 1, 0.3761, 0.1213\nStudy 2, 0.3265, 0.12\nStudy 3, 0.5429, 0.1155\nStudy 4, 0.6636, 0.125\nStudy 5, 0.4434, 0.2209\nStudy 6, 0.4924, 0.1552\nStudy 7, 0.7772, 0.25\nStudy 8, 0.478, 0.138\nStudy 9, 0.3033, 0.1255\nStudy 10, 0.013, 0.202"
+   },
+   "failure": null,
+   "runs": 3,
+   "identical_runs": true
+  },
+  "S12_mu0.3_selection_k30": {
+   "result": null,
+   "failure": "ETIMEDOUT",
+   "runs": 1,
+   "identical_runs": false
+  },
+  "E01_k2": {
+   "result": {
+    "last": {
+     "_schema": "robma-results-v1",
+     "k": 2,
+     "bfEffect": 0.6767131658930643,
+     "bfHetero": 0.5673081678649687,
+     "pInclEffect": 0.4035950690067063,
+     "pInclHetero": 0.3619633837790636,
+     "muMA": 0.11357319638337789,
+     "marginal": {
+      "H0FE": 0.40117592244621303,
+      "H1FE": 0.29548148271051883,
+      "H0RE": 0.25002480974592467,
+      "H1RE": 0.14519462640310413
+     },
+     "postProb": {
+      "H0FE": 0.36741865682072,
+      "H1FE": 0.2706179594002164,
+      "H0RE": 0.22898627417257372,
+      "H1RE": 0.1329771096064899
+     }
+    },
+    "headline": "Effect: BF<sub>10</sub> = <strong>0.68</strong> <span class='chip n'>favours null</span> · P(effect) = 0.404<br>Heterogeneity: BF = <strong>0.57</strong> <span class='chip n'>favours null</span> · P(τ&gt;0) = 0.362<br><span class='stat'>Model-averaged effect = <strong>0.1136</strong></span>",
+    "headlineText": "",
+    "table": "<tr><td>H0 · fixed</td><td>0.367</td><td>4.012e-1</td></tr><tr><td>H1 · fixed</td><td>0.271</td><td>2.955e-1</td></tr><tr><td>H0 · random</td><td>0.229</td><td>2.500e-1</td></tr><tr><td>H1 · random</td><td>0.133</td><td>1.452e-1</td></tr>",
+    "elapsed_ms": 0,
+    "rscript": "# Full robust Bayesian meta-analysis (effect × heterogeneity × publication bias).\n# The in-app result covers the effect/heterogeneity model-averaging; RoBMA adds\n# weight-function & PET-PEESE bias models via MCMC + bridge sampling.\ninstall.packages('RoBMA')  # once\nlibrary(RoBMA)\ny  <- c(0.2, 0.5)\nse <- c(0.2, 0.3)\nfit <- RoBMA(y = y, se = se, seed = 1)   # default RoBMA-PSMA model ensemble\nsummary(fit)                              # inclusion BFs for effect, heterogeneity, bias",
+    "loaded": [
+     "../shared/robma.js",
+     "../shared/build-info.js",
+     "inline",
+     "SKIP ../hub/shared/a11y-landmarks.js"
+    ],
+    "input": "# label, yi (effect), SE\nStudy 1, 0.2, 0.2\nStudy 2, 0.5, 0.3"
+   },
+   "failure": null,
+   "runs": 3,
+   "identical_runs": true
+  },
+  "E02_identical": {
+   "result": {
+    "last": {
+     "_schema": "robma-results-v1",
+     "k": 5,
+     "bfEffect": 14.239021952030678,
+     "bfHetero": 0.1530260996784763,
+     "pInclEffect": 0.9343789907811804,
+     "pInclHetero": 0.13271694345960422,
+     "muMA": 0.2779208295448745,
+     "marginal": {
+      "H0FE": 0.11389217587135592,
+      "H1FE": 2.6904624289935937,
+      "H0RE": 0.09829296713461814,
+      "H1RE": 0.33084648016323964
+     },
+     "postProb": {
+      "H0FE": 0.03522263348379322,
+      "H1FE": 0.8320604230566025,
+      "H0RE": 0.030398375735026423,
+      "H1RE": 0.10231856772457779
+     }
+    },
+    "headline": "Effect: BF<sub>10</sub> = <strong>14.24</strong> <span class='chip y'>strong</span> · P(effect) = 0.934<br>Heterogeneity: BF = <strong>0.15</strong> <span class='chip n'>favours null</span> · P(τ&gt;0) = 0.133<br><span class='stat'>Model-averaged effect = <strong>0.2779</strong></span>",
+    "headlineText": "",
+    "table": "<tr><td>H0 · fixed</td><td>0.035</td><td>1.139e-1</td></tr><tr><td>H1 · fixed</td><td>0.832</td><td>2.690e+0</td></tr><tr><td>H0 · random</td><td>0.030</td><td>9.829e-2</td></tr><tr><td>H1 · random</td><td>0.102</td><td>3.308e-1</td></tr>",
+    "elapsed_ms": 0,
+    "rscript": "# Full robust Bayesian meta-analysis (effect × heterogeneity × publication bias).\n# The in-app result covers the effect/heterogeneity model-averaging; RoBMA adds\n# weight-function & PET-PEESE bias models via MCMC + bridge sampling.\ninstall.packages('RoBMA')  # once\nlibrary(RoBMA)\ny  <- c(0.3, 0.3, 0.3, 0.3, 0.3)\nse <- c(0.2, 0.2, 0.2, 0.2, 0.2)\nfit <- RoBMA(y = y, se = se, seed = 1)   # default RoBMA-PSMA model ensemble\nsummary(fit)                              # inclusion BFs for effect, heterogeneity, bias",
+    "loaded": [
+     "../shared/robma.js",
+     "../shared/build-info.js",
+     "inline",
+     "SKIP ../hub/shared/a11y-landmarks.js"
+    ],
+    "input": "# label, yi (effect), SE\nStudy 1, 0.3, 0.2\nStudy 2, 0.3, 0.2\nStudy 3, 0.3, 0.2\nStudy 4, 0.3, 0.2\nStudy 5, 0.3, 0.2"
+   },
+   "failure": null,
+   "runs": 3,
+   "identical_runs": true
+  },
+  "E03_precise_k30": {
+   "result": {
+    "last": {
+     "_schema": "robma-results-v1",
+     "k": 30,
+     "bfEffect": 114805592888689440,
+     "bfHetero": 0.6205374616931942,
+     "pInclEffect": 0.9999999999999999,
+     "pInclHetero": 0.3829207755832037,
+     "muMA": 0.1950054555395773,
+     "marginal": {
+      "H0FE": 8.843175820527305e-106,
+      "H1FE": 9.54232503743217e-9,
+      "H0RE": 1.3469461552979112e-25,
+      "H1RE": 5.921370157379574e-9
+     },
+     "postProb": {
+      "H0FE": 5.718669250215366e-98,
+      "H1FE": 0.6170792244167962,
+      "H0RE": 8.710377036853569e-18,
+      "H1RE": 0.3829207755832037
+     }
+    },
+    "headline": "Effect: BF<sub>10</sub> = <strong>114805592888689440.00</strong> <span class='chip y'>extreme</span> · P(effect) = 1.000<br>Heterogeneity: BF = <strong>0.62</strong> <span class='chip n'>favours null</span> · P(τ&gt;0) = 0.383<br><span class='stat'>Model-averaged effect = <strong>0.1950</strong></span>",
+    "headlineText": "",
+    "table": "<tr><td>H0 · fixed</td><td>0.000</td><td>8.843e-106</td></tr><tr><td>H1 · fixed</td><td>0.617</td><td>9.542e-9</td></tr><tr><td>H0 · random</td><td>0.000</td><td>1.347e-25</td></tr><tr><td>H1 · random</td><td>0.383</td><td>5.921e-9</td></tr>",
+    "elapsed_ms": 0,
+    "rscript": "# Full robust Bayesian meta-analysis (effect × heterogeneity × publication bias).\n# The in-app result covers the effect/heterogeneity model-averaging; RoBMA adds\n# weight-function & PET-PEESE bias models via MCMC + bridge sampling.\ninstall.packages('RoBMA')  # once\nlibrary(RoBMA)\ny  <- c(0.1553, 0.1376, 0.1828, 0.2403, 0.1122, -0.0996, 0.1024, 0.2623, 0.2731, 0.1955, 0.2943, 0.1583, 0.2875, 0.3933, 0.2223, 0.4358, 0.3276, 0.0481, 0.2709, 0.2374, 0.1025, 0.217, 0.249, 0.1169, 0.2548, 0.2269, -0.0237, 0.1835, 0.2422, 0.0434)\nse <- c(0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05)\nfit <- RoBMA(y = y, se = se, seed = 1)   # default RoBMA-PSMA model ensemble\nsummary(fit)                              # inclusion BFs for effect, heterogeneity, bias",
+    "loaded": [
+     "../shared/robma.js",
+     "../shared/build-info.js",
+     "inline",
+     "SKIP ../hub/shared/a11y-landmarks.js"
+    ],
+    "input": "# label, yi (effect), SE\nStudy 1, 0.1553, 0.05\nStudy 2, 0.1376, 0.05\nStudy 3, 0.1828, 0.05\nStudy 4, 0.2403, 0.05\nStudy 5, 0.1122, 0.05\nStudy 6, -0.0996, 0.05\nStudy 7, 0.1024, 0.05\nStudy 8, 0.2623, 0.05\nStudy 9, 0.2731, 0.05\nStudy 10, 0.1955, 0.05\nStudy 11, 0.2943, 0.05\nStudy 12, 0.1583, 0.05\nStudy 13, 0.2875, 0.05\nStudy 14, 0.3933, 0.05\nStudy 15, 0.2223, 0.05\nStudy 16, 0.4358, 0.05\nStudy 17, 0.3276, 0.05\nStudy 18, 0.0481, 0.05\nStudy 19, 0.2709, 0.05\nStudy 20, 0.2374, 0.05\nStudy 21, 0.1025, 0.05\nStudy 22, 0.217, 0.05\nStudy 23, 0.249, 0.05\nStudy 24, 0.1169, 0.05\nStudy 25, 0.2548, 0.05\nStudy 26, 0.2269, 0.05\nStudy 27, -0.0237, 0.05\nStudy 28, 0.1835, 0.05\nStudy 29, 0.2422, 0.05\nStudy 30, 0.0434, 0.05"
+   },
+   "failure": null,
+   "runs": 3,
+   "identical_runs": true
+  },
+  "E04_strong": {
+   "result": null,
+   "failure": "ETIMEDOUT",
+   "runs": 1,
+   "identical_runs": false
+  },
+  "E05_vague": {
+   "result": {
+    "last": {
+     "_schema": "robma-results-v1",
+     "k": 5,
+     "bfEffect": 0.9171638650546801,
+     "bfHetero": 0.918828312183122,
+     "pInclEffect": 0.4783961776937212,
+     "pInclHetero": 0.4788486319225387,
+     "muMA": 0.03621554958987161,
+     "marginal": {
+      "H0FE": 0.000003080304111990237,
+      "H1FE": 0.0000028218468963930115,
+      "H0RE": 0.0000028269710375666477,
+      "H1RE": 0.0000025960924117160445
+     },
+     "postProb": {
+      "H0FE": 0.2719863825541251,
+      "H1FE": 0.24916498552333616,
+      "H0RE": 0.24961743975215367,
+      "H1RE": 0.22923119217038504
+     }
+    },
+    "headline": "Effect: BF<sub>10</sub> = <strong>0.92</strong> <span class='chip n'>favours null</span> · P(effect) = 0.478<br>Heterogeneity: BF = <strong>0.92</strong> <span class='chip n'>favours null</span> · P(τ&gt;0) = 0.479<br><span class='stat'>Model-averaged effect = <strong>0.0362</strong></span>",
+    "headlineText": "",
+    "table": "<tr><td>H0 · fixed</td><td>0.272</td><td>3.080e-6</td></tr><tr><td>H1 · fixed</td><td>0.249</td><td>2.822e-6</td></tr><tr><td>H0 · random</td><td>0.250</td><td>2.827e-6</td></tr><tr><td>H1 · random</td><td>0.229</td><td>2.596e-6</td></tr>",
+    "elapsed_ms": 0,
+    "rscript": "# Full robust Bayesian meta-analysis (effect × heterogeneity × publication bias).\n# The in-app result covers the effect/heterogeneity model-averaging; RoBMA adds\n# weight-function & PET-PEESE bias models via MCMC + bridge sampling.\ninstall.packages('RoBMA')  # once\nlibrary(RoBMA)\ny  <- c(0.5, -0.3, 1.2, 0.1, 0.8)\nse <- c(5, 5, 5, 5, 5)\nfit <- RoBMA(y = y, se = se, seed = 1)   # default RoBMA-PSMA model ensemble\nsummary(fit)                              # inclusion BFs for effect, heterogeneity, bias",
+    "loaded": [
+     "../shared/robma.js",
+     "../shared/build-info.js",
+     "inline",
+     "SKIP ../hub/shared/a11y-landmarks.js"
+    ],
+    "input": "# label, yi (effect), SE\nStudy 1, 0.5, 5\nStudy 2, -0.3, 5\nStudy 3, 1.2, 5\nStudy 4, 0.1, 5\nStudy 5, 0.8, 5"
+   },
+   "failure": null,
+   "runs": 3,
+   "identical_runs": true
+  },
+  "E06_negative": {
+   "result": {
+    "last": {
+     "_schema": "robma-results-v1",
+     "k": 10,
+     "bfEffect": 1170512300.0627735,
+     "bfHetero": 0.17304201704800656,
+     "pInclEffect": 0.9999999991456734,
+     "pInclHetero": 0.14751561711614705,
+     "muMA": -0.43938643603730676,
+     "marginal": {
+      "H0FE": 3.6577473343702804e-20,
+      "H1FE": 1.0813971638160695,
+      "H0RE": 1.0837342837646534e-9,
+      "H1RE": 0.18712714537299197
+     },
+     "postProb": {
+      "H0FE": 2.883466485229348e-20,
+      "H1FE": 0.8524843828838531,
+      "H0RE": 8.543267755992763e-10,
+      "H1RE": 0.14751561626182028
+     }
+    },
+    "headline": "Effect: BF<sub>10</sub> = <strong>1170512300.06</strong> <span class='chip y'>extreme</span> · P(effect) = 1.000<br>Heterogeneity: BF = <strong>0.17</strong> <span class='chip n'>favours null</span> · P(τ&gt;0) = 0.148<br><span class='stat'>Model-averaged effect = <strong>-0.4394</strong></span>",
+    "headlineText": "",
+    "table": "<tr><td>H0 · fixed</td><td>0.000</td><td>3.658e-20</td></tr><tr><td>H1 · fixed</td><td>0.852</td><td>1.081e+0</td></tr><tr><td>H0 · random</td><td>0.000</td><td>1.084e-9</td></tr><tr><td>H1 · random</td><td>0.148</td><td>1.871e-1</td></tr>",
+    "elapsed_ms": 0,
+    "rscript": "# Full robust Bayesian meta-analysis (effect × heterogeneity × publication bias).\n# The in-app result covers the effect/heterogeneity model-averaging; RoBMA adds\n# weight-function & PET-PEESE bias models via MCMC + bridge sampling.\ninstall.packages('RoBMA')  # once\nlibrary(RoBMA)\ny  <- c(-0.3761, -0.3265, -0.5429, -0.6636, -0.4434, -0.4924, -0.7772, -0.478, -0.3033, -0.013)\nse <- c(0.1213, 0.12, 0.1155, 0.125, 0.2209, 0.1552, 0.25, 0.138, 0.1255, 0.202)\nfit <- RoBMA(y = y, se = se, seed = 1)   # default RoBMA-PSMA model ensemble\nsummary(fit)                              # inclusion BFs for effect, heterogeneity, bias",
+    "loaded": [
+     "../shared/robma.js",
+     "../shared/build-info.js",
+     "inline",
+     "SKIP ../hub/shared/a11y-landmarks.js"
+    ],
+    "input": "# label, yi (effect), SE\nStudy 1, -0.3761, 0.1213\nStudy 2, -0.3265, 0.12\nStudy 3, -0.5429, 0.1155\nStudy 4, -0.6636, 0.125\nStudy 5, -0.4434, 0.2209\nStudy 6, -0.4924, 0.1552\nStudy 7, -0.7772, 0.25\nStudy 8, -0.478, 0.138\nStudy 9, -0.3033, 0.1255\nStudy 10, -0.013, 0.202"
+   },
+   "failure": null,
+   "runs": 3,
+   "identical_runs": true
+  },
+  "E07_builtin": {
+   "result": {
+    "last": {
+     "_schema": "robma-results-v1",
+     "k": 8,
+     "bfEffect": 6.7388567501904975,
+     "bfHetero": 2.698953415489748,
+     "pInclEffect": 0.8707819472203844,
+     "pInclHetero": 0.7296532592672302,
+     "muMA": 0.33364195261137736,
+     "marginal": {
+      "H0FE": 3.026393575373681e-7,
+      "H1FE": 0.0008743032051949008,
+      "H0RE": 0.0004177340785123084,
+      "H1RE": 0.0019427863528497901
+     },
+     "postProb": {
+      "H0FE": 0.00009354792726037103,
+      "H1FE": 0.27025319280550936,
+      "H0RE": 0.12912450485235522,
+      "H1RE": 0.6005287544148751
+     }
+    },
+    "headline": "Effect: BF<sub>10</sub> = <strong>6.74</strong> <span class='chip y'>moderate</span> · P(effect) = 0.871<br>Heterogeneity: BF = <strong>2.70</strong> <span class='chip y'>weak</span> · P(τ&gt;0) = 0.730<br><span class='stat'>Model-averaged effect = <strong>0.3336</strong></span>",
+    "headlineText": "",
+    "table": "<tr><td>H0 · fixed</td><td>0.000</td><td>3.026e-7</td></tr><tr><td>H1 · fixed</td><td>0.270</td><td>8.743e-4</td></tr><tr><td>H0 · random</td><td>0.129</td><td>4.177e-4</td></tr><tr><td>H1 · random</td><td>0.601</td><td>1.943e-3</td></tr>",
+    "elapsed_ms": 0,
+    "rscript": "# Full robust Bayesian meta-analysis (effect × heterogeneity × publication bias).\n# The in-app result covers the effect/heterogeneity model-averaging; RoBMA adds\n# weight-function & PET-PEESE bias models via MCMC + bridge sampling.\ninstall.packages('RoBMA')  # once\nlibrary(RoBMA)\ny  <- c(0.1, 0.3, 0.5, 0.2, 0.9, 0.4, 1.1, 0.05)\nse <- c(0.2, 0.25, 0.18, 0.3, 0.22, 0.28, 0.35, 0.15)\nfit <- RoBMA(y = y, se = se, seed = 1)   # default RoBMA-PSMA model ensemble\nsummary(fit)                              # inclusion BFs for effect, heterogeneity, bias",
+    "loaded": [
+     "../shared/robma.js",
+     "../shared/build-info.js",
+     "inline",
+     "SKIP ../hub/shared/a11y-landmarks.js"
+    ],
+    "input": "# label, yi (effect), SE\nStudy 1, 0.1, 0.2\nStudy 2, 0.3, 0.25\nStudy 3, 0.5, 0.18\nStudy 4, 0.2, 0.3\nStudy 5, 0.9, 0.22\nStudy 6, 0.4, 0.28\nStudy 7, 1.1, 0.35\nStudy 8, 0.05, 0.15"
+   },
+   "failure": null,
+   "runs": 3,
+   "identical_runs": true
+  },
+  "E08_one_precise": {
+   "result": {
+    "last": {
+     "_schema": "robma-results-v1",
+     "k": 6,
+     "bfEffect": 44.24434788577999,
+     "bfHetero": 0.1484700621679921,
+     "pInclEffect": 0.9778977917302618,
+     "pInclHetero": 0.1292763887007398,
+     "muMA": 0.21885815928991734,
+     "marginal": {
+      "H0FE": 0,
+      "H1FE": 1.821561688251058,
+      "H0RE": 0.046238020064513524,
+      "H1RE": 0.22420935703295375
+     },
+     "postProb": {
+      "H0FE": 0,
+      "H1FE": 0.8707236112992602,
+      "H0RE": 0.022102208269738233,
+      "H1RE": 0.10717418043100155
+     }
+    },
+    "headline": "Effect: BF<sub>10</sub> = <strong>44.24</strong> <span class='chip y'>strong</span> · P(effect) = 0.978<br>Heterogeneity: BF = <strong>0.15</strong> <span class='chip n'>favours null</span> · P(τ&gt;0) = 0.129<br><span class='stat'>Model-averaged effect = <strong>0.2189</strong></span>",
+    "headlineText": "",
+    "table": "<tr><td>H0 · fixed</td><td>0.000</td><td>0.000e+0</td></tr><tr><td>H1 · fixed</td><td>0.871</td><td>1.822e+0</td></tr><tr><td>H0 · random</td><td>0.022</td><td>4.624e-2</td></tr><tr><td>H1 · random</td><td>0.107</td><td>2.242e-1</td></tr>",
+    "elapsed_ms": 0,
+    "rscript": "# Full robust Bayesian meta-analysis (effect × heterogeneity × publication bias).\n# The in-app result covers the effect/heterogeneity model-averaging; RoBMA adds\n# weight-function & PET-PEESE bias models via MCMC + bridge sampling.\ninstall.packages('RoBMA')  # once\nlibrary(RoBMA)\ny  <- c(0.25, 0.4, 0.1, 0.3, 0.5, 0.22)\nse <- c(0.2, 0.25, 0.3, 0.2, 0.25, 0.005)\nfit <- RoBMA(y = y, se = se, seed = 1)   # default RoBMA-PSMA model ensemble\nsummary(fit)                              # inclusion BFs for effect, heterogeneity, bias",
+    "loaded": [
+     "../shared/robma.js",
+     "../shared/build-info.js",
+     "inline",
+     "SKIP ../hub/shared/a11y-landmarks.js"
+    ],
+    "input": "# label, yi (effect), SE\nStudy 1, 0.25, 0.2\nStudy 2, 0.4, 0.25\nStudy 3, 0.1, 0.3\nStudy 4, 0.3, 0.2\nStudy 5, 0.5, 0.25\nStudy 6, 0.22, 0.005"
+   },
+   "failure": null,
+   "runs": 3,
+   "identical_runs": true
+  },
+  "E09_k100": {
+   "result": null,
+   "failure": "ETIMEDOUT",
+   "runs": 1,
+   "identical_runs": false
+  },
+  "E10_large_tau": {
+   "result": {
+    "last": {
+     "_schema": "robma-results-v1",
+     "k": 10,
+     "bfEffect": 1.2167714946101627,
+     "bfHetero": 2.7958104506908477e+78,
+     "pInclEffect": 0.5488935136384645,
+     "pInclHetero": 1,
+     "muMA": 0.46870592271931266,
+     "marginal": {
+      "H0FE": 2.924057756881783e-164,
+      "H1FE": 3.2080275340508525e-88,
+      "H0RE": 4.045990724623893e-10,
+      "H1RE": 4.923046181179469e-10
+     },
+     "postProb": {
+      "H0FE": 3.2601691659778865e-155,
+      "H1FE": 3.5767803920787944e-79,
+      "H0RE": 0.4511064863615355,
+      "H1RE": 0.5488935136384645
+     }
+    },
+    "headline": "Effect: BF<sub>10</sub> = <strong>1.22</strong> <span class='chip y'>weak</span> · P(effect) = 0.549<br>Heterogeneity: BF = <strong>2.7958104506908477e+78</strong> <span class='chip y'>extreme</span> · P(τ&gt;0) = 1.000<br><span class='stat'>Model-averaged effect = <strong>0.4687</strong></span>",
+    "headlineText": "",
+    "table": "<tr><td>H0 · fixed</td><td>0.000</td><td>2.924e-164</td></tr><tr><td>H1 · fixed</td><td>0.000</td><td>3.208e-88</td></tr><tr><td>H0 · random</td><td>0.451</td><td>4.046e-10</td></tr><tr><td>H1 · random</td><td>0.549</td><td>4.923e-10</td></tr>",
+    "elapsed_ms": 0,
+    "rscript": "# Full robust Bayesian meta-analysis (effect × heterogeneity × publication bias).\n# The in-app result covers the effect/heterogeneity model-averaging; RoBMA adds\n# weight-function & PET-PEESE bias models via MCMC + bridge sampling.\ninstall.packages('RoBMA')  # once\nlibrary(RoBMA)\ny  <- c(1.0997, 0.2481, -0.5241, 1.5674, -0.7492, 0.9738, 2.3802, 0.4689, 1.3741, 1.205)\nse <- c(0.1499, 0.1667, 0.1393, 0.2085, 0.1525, 0.128, 0.1231, 0.1342, 0.1166, 0.1925)\nfit <- RoBMA(y = y, se = se, seed = 1)   # default RoBMA-PSMA model ensemble\nsummary(fit)                              # inclusion BFs for effect, heterogeneity, bias",
+    "loaded": [
+     "../shared/robma.js",
+     "../shared/build-info.js",
+     "inline",
+     "SKIP ../hub/shared/a11y-landmarks.js"
+    ],
+    "input": "# label, yi (effect), SE\nStudy 1, 1.0997, 0.1499\nStudy 2, 0.2481, 0.1667\nStudy 3, -0.5241, 0.1393\nStudy 4, 1.5674, 0.2085\nStudy 5, -0.7492, 0.1525\nStudy 6, 0.9738, 0.128\nStudy 7, 2.3802, 0.1231\nStudy 8, 0.4689, 0.1342\nStudy 9, 1.3741, 0.1166\nStudy 10, 1.205, 0.1925"
+   },
+   "failure": null,
+   "runs": 3,
+   "identical_runs": true
+  },
+  "R01_k1": {
+   "result": {
+    "last": null,
+    "headline": "Effect: BF<sub>10</sub> = <strong>6.74</strong> <span class='chip y'>moderate</span> · P(effect) = 0.871<br>Heterogeneity: BF = <strong>2.70</strong> <span class='chip y'>weak</span> · P(τ&gt;0) = 0.730<br><span class='stat'>Model-averaged effect = <strong>0.3336</strong></span>",
+    "headlineText": "Enter at least 2 studies.",
+    "table": "",
+    "elapsed_ms": 0,
+    "rscript": null,
+    "loaded": [
+     "../shared/robma.js",
+     "../shared/build-info.js",
+     "inline",
+     "SKIP ../hub/shared/a11y-landmarks.js"
+    ],
+    "input": "Only, 0.3, 0.2"
+   },
+   "failure": null,
+   "runs": 3,
+   "identical_runs": true
+  },
+  "R02_empty": {
+   "result": {
+    "last": null,
+    "headline": "Effect: BF<sub>10</sub> = <strong>6.74</strong> <span class='chip y'>moderate</span> · P(effect) = 0.871<br>Heterogeneity: BF = <strong>2.70</strong> <span class='chip y'>weak</span> · P(τ&gt;0) = 0.730<br><span class='stat'>Model-averaged effect = <strong>0.3336</strong></span>",
+    "headlineText": "Enter at least 2 studies.",
+    "table": "",
+    "elapsed_ms": 0,
+    "rscript": null,
+    "loaded": [
+     "../shared/robma.js",
+     "../shared/build-info.js",
+     "inline",
+     "SKIP ../hub/shared/a11y-landmarks.js"
+    ],
+    "input": ""
+   },
+   "failure": null,
+   "runs": 3,
+   "identical_runs": true
+  },
+  "P01_parse": {
+   "result": {
+    "last": {
+     "_schema": "robma-results-v1",
+     "k": 3,
+     "bfEffect": 2.6914088229873503,
+     "bfHetero": 0.5412074710347119,
+     "pInclEffect": 0.7291007179229937,
+     "pInclHetero": 0.35115808948899296,
+     "muMA": 0.1710771215793559,
+     "marginal": {
+      "H0FE": 0.07220628659972542,
+      "H1FE": 0.6450638371384887,
+      "H0RE": 0.22726259546268168,
+      "H1RE": 0.160929354254432
+     },
+     "postProb": {
+      "H0FE": 0.06531774208592359,
+      "H1FE": 0.5835241684250835,
+      "H0RE": 0.20558153999108272,
+      "H1RE": 0.14557654949791024
+     }
+    },
+    "headline": "Effect: BF<sub>10</sub> = <strong>2.69</strong> <span class='chip y'>weak</span> · P(effect) = 0.729<br>Heterogeneity: BF = <strong>0.54</strong> <span class='chip n'>favours null</span> · P(τ&gt;0) = 0.351<br><span class='stat'>Model-averaged effect = <strong>0.1711</strong></span>",
+    "headlineText": "",
+    "table": "<tr><td>H0 · fixed</td><td>0.065</td><td>7.221e-2</td></tr><tr><td>H1 · fixed</td><td>0.584</td><td>6.451e-1</td></tr><tr><td>H0 · random</td><td>0.206</td><td>2.273e-1</td></tr><tr><td>H1 · random</td><td>0.146</td><td>1.609e-1</td></tr>",
+    "elapsed_ms": 0,
+    "rscript": "# Full robust Bayesian meta-analysis (effect × heterogeneity × publication bias).\n# The in-app result covers the effect/heterogeneity model-averaging; RoBMA adds\n# weight-function & PET-PEESE bias models via MCMC + bridge sampling.\ninstall.packages('RoBMA')  # once\nlibrary(RoBMA)\ny  <- c(0.2, 0.4, 0.1)\nse <- c(0.1, 0.15, 0.2)\nfit <- RoBMA(y = y, se = se, seed = 1)   # default RoBMA-PSMA model ensemble\nsummary(fit)                              # inclusion BFs for effect, heterogeneity, bias",
+    "loaded": [
+     "../shared/robma.js",
+     "../shared/build-info.js",
+     "inline",
+     "SKIP ../hub/shared/a11y-landmarks.js"
+    ],
+    "input": "# comment line\nSmith, 2001, 0.2, 0.1\n\nBad SE, 0.3, 0\nNeg SE, 0.3, -0.1\nText, abc, 0.2\nTwo fields, 0.3\nJones, 0.4, 0.15\n  Lee , 0.1 , 0.2  "
+   },
+   "failure": null,
+   "runs": 3,
+   "identical_runs": true
+  }
+ },
+ "D1": {
+  "grid": [
+   -3,
+   -2.7,
+   -2.4,
+   -2.1,
+   -1.8,
+   -1.5,
+   -1.2000000000000002,
+   -0.8999999999999999,
+   -0.6000000000000001,
+   -0.30000000000000027,
+   0,
+   0.2999999999999998,
+   0.5999999999999996,
+   0.8999999999999999,
+   1.2000000000000002,
+   1.5,
+   1.7999999999999998,
+   2.0999999999999996,
+   2.3999999999999995,
+   2.7,
+   3
+  ],
+  "normal": [
+   0.004431848411938007,
+   0.01042093481442259,
+   0.022394530294842896,
+   0.043983595980427184,
+   0.07895015830089414,
+   0.12951759566589172,
+   0.1941860549832129,
+   0.2660852498987548,
+   0.3332246028917996,
+   0.381387815460524,
+   0.39894228040143265,
+   0.3813878154605241,
+   0.33322460289179967,
+   0.2660852498987548,
+   0.1941860549832129,
+   0.12951759566589172,
+   0.07895015830089418,
+   0.043983595980427226,
+   0.022394530294842927,
+   0.01042093481442259,
+   0.004431848411938007
+  ],
+  "gpos": [
+   0.05,
+   0.35,
+   0.65,
+   0.95,
+   1.25,
+   1.55,
+   1.8499999999999999,
+   2.15,
+   2.4499999999999997,
+   2.7499999999999996,
+   3.05,
+   3.3499999999999996,
+   3.6499999999999995,
+   3.9499999999999997,
+   4.25,
+   4.55,
+   4.85,
+   5.1499999999999995,
+   5.449999999999999,
+   5.75,
+   6.05
+  ],
+  "halfnormal": [
+   0.796887828189528,
+   0.7504806938338757,
+   0.6459447193358285,
+   0.5081181129383779,
+   0.3652981707780438,
+   0.24001800139397114,
+   0.144129748672436,
+   0.07910008317874044,
+   0.03967470878359067,
+   0.018187125003182127,
+   0.00761952419644362,
+   0.0029174616093334944,
+   0.001020929948688373,
+   0.0003265128175324846,
+   0.00009543727308240989,
+   0.000025494664763666928,
+   0.000006224351158297888,
+   0.0000013888404707710748,
+   2.832201426032245e-7,
+   5.2784864071411464e-8,
+   8.99100366202649e-9
+  ]
+ },
+ "D3": {
+  "D3a": 1.0000000000050653,
+  "D3b": 1.000000000012587,
+  "D3c": 0,
+  "D3d": 3.536750723708514e-194,
+  "D3e": 1.7182818284590458
+ }
+}

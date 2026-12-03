@@ -1,0 +1,131 @@
+"dataset","check","value","alt","absdiff","tol","pass"
+"S01_mu0_none_k5","logml_H1FE closed form vs integrate over mu",1.14477980933553,1.14477980933553,6.66133814775094e-16,1.14477980933553e-09,TRUE
+"S01_mu0_none_k5","logml_H0RE tau vs u = tau/(1+tau)",1.17771326796056,1.17771326796056,0,1.17771326796056e-09,TRUE
+"S01_mu0_none_k5","logml_H1RE 1-D (closed mu) vs nested 2-D",-0.978578759783918,-0.978578759783918,0,1e-08,TRUE
+"S01_mu0_none_k5","post probs sum to 1",1,1,0,1e-12,TRUE
+"S02_mu0_none_k10","logml_H1FE closed form vs integrate over mu",-1.28710270707021,-1.28710270707021,2.22044604925031e-16,1.28710270707021e-09,TRUE
+"S02_mu0_none_k10","logml_H0RE tau vs u = tau/(1+tau)",-0.0540993329700834,-0.0540993329700834,0,1e-09,TRUE
+"S02_mu0_none_k10","logml_H1RE 1-D (closed mu) vs nested 2-D",-2.38512124683947,-2.38512124683947,0,2.38512124683947e-08,TRUE
+"S02_mu0_none_k10","post probs sum to 1",1,1,1.11022302462516e-16,1e-12,TRUE
+"S03_mu0_none_k30","logml_H1FE closed form vs integrate over mu",6.08798725368413,6.08798725368413,2.66453525910038e-15,6.08798725368413e-09,TRUE
+"S03_mu0_none_k30","logml_H0RE tau vs u = tau/(1+tau)",7.77570122541657,7.77570122541657,0,7.77570122541657e-09,TRUE
+"S03_mu0_none_k30","logml_H1RE 1-D (closed mu) vs nested 2-D",4.40575877262018,4.40575877262018,0,4.40575877262018e-08,TRUE
+"S03_mu0_none_k30","post probs sum to 1",1,1,4.44089209850063e-16,1e-12,TRUE
+"S04_mu0_selection_k5","logml_H1FE closed form vs integrate over mu",-5.37353612112104,-5.37353612112104,0,5.37353612112104e-09,TRUE
+"S04_mu0_selection_k5","logml_H0RE tau vs u = tau/(1+tau)",-2.74398017744558,-2.74398017744558,4.44089209850063e-16,2.74398017744558e-09,TRUE
+"S04_mu0_selection_k5","logml_H1RE 1-D (closed mu) vs nested 2-D",-3.81904725989449,-3.81904725989449,0,3.81904725989449e-08,TRUE
+"S04_mu0_selection_k5","post probs sum to 1",1,1,2.22044604925031e-16,1e-12,TRUE
+"S05_mu0_selection_k10","logml_H1FE closed form vs integrate over mu",0.495310156206636,0.495310156206636,2.22044604925031e-16,1e-09,TRUE
+"S05_mu0_selection_k10","logml_H0RE tau vs u = tau/(1+tau)",-0.995208852159562,-0.995208852159561,1.11022302462516e-16,1e-09,TRUE
+"S05_mu0_selection_k10","logml_H1RE 1-D (closed mu) vs nested 2-D",-1.63669096977595,-1.63669096977595,0,1.63669096977595e-08,TRUE
+"S05_mu0_selection_k10","post probs sum to 1",1,1,1.11022302462516e-16,1e-12,TRUE
+"S06_mu0_selection_k30","logml_H1FE closed form vs integrate over mu",2.90733386018788,2.90733386018788,1.33226762955019e-15,2.90733386018788e-09,TRUE
+"S06_mu0_selection_k30","logml_H0RE tau vs u = tau/(1+tau)",2.59417532662911,2.59417532662911,4.44089209850063e-16,2.59417532662911e-09,TRUE
+"S06_mu0_selection_k30","logml_H1RE 1-D (closed mu) vs nested 2-D",1.98818972504417,1.98818972504417,0,1.98818972504417e-08,TRUE
+"S06_mu0_selection_k30","post probs sum to 1",1,1,2.22044604925031e-16,1e-12,TRUE
+"S07_mu0.3_none_k5","logml_H1FE closed form vs integrate over mu",1.68144349628768,1.68144349628768,1.77635683940025e-15,1.68144349628768e-09,TRUE
+"S07_mu0.3_none_k5","logml_H0RE tau vs u = tau/(1+tau)",-2.08463117457728,-2.08463117457728,0,2.08463117457728e-09,TRUE
+"S07_mu0.3_none_k5","logml_H1RE 1-D (closed mu) vs nested 2-D",-0.584094637830535,-0.584094637830535,2.22044604925031e-16,1e-08,TRUE
+"S07_mu0.3_none_k5","post probs sum to 1",1,1,1.11022302462516e-16,1e-12,TRUE
+"S08_mu0.3_none_k10","logml_H1FE closed form vs integrate over mu",1.76491468149676,1.76491468149675,1.77635683940025e-15,1.76491468149675e-09,TRUE
+"S08_mu0.3_none_k10","logml_H0RE tau vs u = tau/(1+tau)",-4.63733396563719,-4.63733396563719,0,4.63733396563719e-09,TRUE
+"S08_mu0.3_none_k10","logml_H1RE 1-D (closed mu) vs nested 2-D",-0.139019246773979,-0.139019246773979,1.11022302462516e-16,1e-08,TRUE
+"S08_mu0.3_none_k10","post probs sum to 1",1,1,1.11022302462516e-16,1e-12,TRUE
+"S09_mu0.3_none_k30","logml_H1FE closed form vs integrate over mu",8.59590615732958,8.59590615732959,1.06581410364015e-14,8.59590615732959e-09,TRUE
+"S09_mu0.3_none_k30","logml_H0RE tau vs u = tau/(1+tau)",-14.9314098358659,-14.9314098358659,0,1.49314098358659e-08,TRUE
+"S09_mu0.3_none_k30","logml_H1RE 1-D (closed mu) vs nested 2-D",6.866712639654,6.866712639654,8.88178419700125e-16,6.866712639654e-08,TRUE
+"S09_mu0.3_none_k30","post probs sum to 1",1,1,0,1e-12,TRUE
+"S10_mu0.3_selection_k5","logml_H1FE closed form vs integrate over mu",1.01215139305314,1.01215139305314,3.33066907387547e-15,1.01215139305314e-09,TRUE
+"S10_mu0.3_selection_k5","logml_H0RE tau vs u = tau/(1+tau)",-3.96527235139553,-3.96527235139553,0,3.96527235139553e-09,TRUE
+"S10_mu0.3_selection_k5","logml_H1RE 1-D (closed mu) vs nested 2-D",-1.03930266782298,-1.03930266782298,8.88178419700125e-16,1.03930266782298e-08,TRUE
+"S10_mu0.3_selection_k5","post probs sum to 1",1,1,1.11022302462516e-16,1e-12,TRUE
+"S11_mu0.3_selection_k10","logml_H1FE closed form vs integrate over mu",0.0782538752658724,0.078253875265875,2.66453525910038e-15,1e-09,TRUE
+"S11_mu0.3_selection_k10","logml_H0RE tau vs u = tau/(1+tau)",-8.40205978158279,-8.40205978158279,0,8.40205978158279e-09,TRUE
+"S11_mu0.3_selection_k10","logml_H1RE 1-D (closed mu) vs nested 2-D",-1.67596697169367,-1.67596697169367,6.66133814775094e-16,1.67596697169367e-08,TRUE
+"S11_mu0.3_selection_k10","post probs sum to 1",1,1,0,1e-12,TRUE
+"S12_mu0.3_selection_k30","logml_H1FE closed form vs integrate over mu",10.7327734663301,10.7327734663301,2.48689957516035e-14,1.07327734663301e-08,TRUE
+"S12_mu0.3_selection_k30","logml_H0RE tau vs u = tau/(1+tau)",-16.320419044124,-16.320419044124,0,1.6320419044124e-08,TRUE
+"S12_mu0.3_selection_k30","logml_H1RE 1-D (closed mu) vs nested 2-D",8.39104974255283,8.39104974255283,3.5527136788005e-15,8.39104974255283e-08,TRUE
+"S12_mu0.3_selection_k30","post probs sum to 1",0.999999999999999,1,8.88178419700125e-16,1e-12,TRUE
+"E01_k2","logml_H1FE closed form vs integrate over mu",-1.21914910836775,-1.21914910836775,0,1.21914910836775e-09,TRUE
+"E01_k2","logml_H0RE tau vs u = tau/(1+tau)",-1.38619512706105,-1.38619512706105,2.22044604925031e-16,1.38619512706105e-09,TRUE
+"E01_k2","logml_H1RE 1-D (closed mu) vs nested 2-D",-1.9296801914035,-1.9296801914035,2.22044604925031e-16,1.9296801914035e-08,TRUE
+"E01_k2","post probs sum to 1",1,1,0,1e-12,TRUE
+"E02_identical","logml_H1FE closed form vs integrate over mu",0.98971308552854,0.989713085528542,1.77635683940025e-15,1e-09,TRUE
+"E02_identical","logml_H0RE tau vs u = tau/(1+tau)",-2.31980279933558,-2.31980279933558,4.44089209850063e-16,2.31980279933558e-09,TRUE
+"E02_identical","logml_H1RE 1-D (closed mu) vs nested 2-D",-1.1061008177075,-1.1061008177075,0,1.1061008177075e-08,TRUE
+"E02_identical","post probs sum to 1",1,1,1.11022302462516e-16,1e-12,TRUE
+"E03_precise_k30","logml_H1FE closed form vs integrate over mu",-18.4675566179863,-18.4675566179862,3.19744231092045e-14,1.84675566179862e-08,TRUE
+"E03_precise_k30","logml_H0RE tau vs u = tau/(1+tau)",-0.656795567796257,-0.656795567796256,8.88178419700125e-16,1e-09,TRUE
+"E03_precise_k30","logml_H1RE 1-D (closed mu) vs nested 2-D",15.6822814118805,15.6822814118805,1.77635683940025e-15,1.56822814118805e-07,TRUE
+"E03_precise_k30","post probs sum to 1",1,1,8.88178419700125e-16,1e-12,TRUE
+"E04_strong","logml_H1FE closed form vs integrate over mu",6.93219809834613,6.932198098346,1.31450406115619e-13,6.932198098346e-09,TRUE
+"E04_strong","logml_H0RE tau vs u = tau/(1+tau)",-19.8501769372584,-19.8501769372584,3.5527136788005e-15,1.98501769372584e-08,TRUE
+"E04_strong","logml_H1RE 1-D (closed mu) vs nested 2-D",3.93819482291288,3.93819482291289,9.32587340685131e-15,3.93819482291289e-08,TRUE
+"E04_strong","post probs sum to 1",1,1,2.22044604925031e-16,1e-12,TRUE
+"E05_vague","logml_H1FE closed form vs integrate over mu",-12.7781163399242,-12.7781163399242,0,1.27781163399242e-08,TRUE
+"E05_vague","logml_H0RE tau vs u = tau/(1+tau)",-12.7763049790268,-12.7763049790268,1.77635683940025e-15,1.27763049790268e-08,TRUE
+"E05_vague","logml_H1RE 1-D (closed mu) vs nested 2-D",-12.8615317686381,-12.8615317686381,0,1.28615317686381e-07,TRUE
+"E05_vague","post probs sum to 1",0.999999999999999,1,7.7715611723761e-16,1e-12,TRUE
+"E06_negative","logml_H1FE closed form vs integrate over mu",0.0782538752658724,0.078253875265875,2.66453525910038e-15,1e-09,TRUE
+"E06_negative","logml_H0RE tau vs u = tau/(1+tau)",-8.40205978158279,-8.40205978158279,0,8.40205978158279e-09,TRUE
+"E06_negative","logml_H1RE 1-D (closed mu) vs nested 2-D",-1.67596697169367,-1.67596697169367,6.66133814775094e-16,1.67596697169367e-08,TRUE
+"E06_negative","post probs sum to 1",1,1,0,1e-12,TRUE
+"E07_builtin","logml_H1FE closed form vs integrate over mu",-7.04208332698872,-7.04208332698872,2.66453525910038e-15,7.04208332698872e-09,TRUE
+"E07_builtin","logml_H0RE tau vs u = tau/(1+tau)",-7.78066550739696,-7.78066550739696,0,7.78066550739696e-09,TRUE
+"E07_builtin","logml_H1RE 1-D (closed mu) vs nested 2-D",-6.24363216659811,-6.24363216659811,0,6.24363216659811e-08,TRUE
+"E07_builtin","post probs sum to 1",1,1,2.22044604925031e-16,1e-12,TRUE
+"E08_one_precise","logml_H1FE closed form vs integrate over mu",0.599694203622676,0.599694203622589,8.61533067109121e-14,1e-09,TRUE
+"E08_one_precise","logml_H0RE tau vs u = tau/(1+tau)",-3.07395287427522,-3.07395287427522,0,3.07395287427522e-09,TRUE
+"E08_one_precise","logml_H1RE 1-D (closed mu) vs nested 2-D",-1.49517503445937,-1.49517503445937,1.33226762955019e-15,1.49517503445937e-08,TRUE
+"E08_one_precise","post probs sum to 1",1,1,1.11022302462516e-16,1e-12,TRUE
+"E09_k100","logml_H1FE closed form vs integrate over mu",18.5625116587311,18.5625116587311,1.06581410364015e-14,1.85625116587311e-08,TRUE
+"E09_k100","logml_H0RE tau vs u = tau/(1+tau)",-19.1446084041343,-19.1446084041343,0,1.91446084041343e-08,TRUE
+"E09_k100","logml_H1RE 1-D (closed mu) vs nested 2-D",18.5453577209326,18.5453577209326,0,1.85453577209326e-07,TRUE
+"E09_k100","post probs sum to 1",0.999999999999999,1,1.22124532708767e-15,1e-12,TRUE
+"E10_large_tau","logml_H1FE closed form vs integrate over mu",-204.597343619479,-204.597343619479,0,2.04597343619479e-07,TRUE
+"E10_large_tau","logml_H0RE tau vs u = tau/(1+tau)",-17.5402081742593,-17.5402081742593,0,1.75402081742593e-08,TRUE
+"E10_large_tau","logml_H1RE 1-D (closed mu) vs nested 2-D",-16.0890778426237,-16.0890778426237,0,1.60890778426237e-07,TRUE
+"E10_large_tau","post probs sum to 1",1,1,0,1e-12,TRUE
+"D1","BayesTools normal pdf at -3.00 vs dnorm",0.00443184841193801,0.00443184841193801,0,1e-12,TRUE
+"D1","BayesTools normal pdf at -2.70 vs dnorm",0.0104209348144226,0.0104209348144226,0,1e-12,TRUE
+"D1","BayesTools normal pdf at -2.40 vs dnorm",0.0223945302948429,0.0223945302948429,0,1e-12,TRUE
+"D1","BayesTools normal pdf at -2.10 vs dnorm",0.0439835959804272,0.0439835959804272,0,1e-12,TRUE
+"D1","BayesTools normal pdf at -1.80 vs dnorm",0.0789501583008941,0.0789501583008941,0,1e-12,TRUE
+"D1","BayesTools normal pdf at -1.50 vs dnorm",0.129517595665892,0.129517595665892,0,1e-12,TRUE
+"D1","BayesTools normal pdf at -1.20 vs dnorm",0.194186054983213,0.194186054983213,0,1e-12,TRUE
+"D1","BayesTools normal pdf at -0.90 vs dnorm",0.266085249898755,0.266085249898755,0,1e-12,TRUE
+"D1","BayesTools normal pdf at -0.60 vs dnorm",0.3332246028918,0.3332246028918,0,1e-12,TRUE
+"D1","BayesTools normal pdf at -0.30 vs dnorm",0.381387815460524,0.381387815460524,0,1e-12,TRUE
+"D1","BayesTools normal pdf at 0.00 vs dnorm",0.398942280401433,0.398942280401433,0,1e-12,TRUE
+"D1","BayesTools normal pdf at 0.30 vs dnorm",0.381387815460524,0.381387815460524,0,1e-12,TRUE
+"D1","BayesTools normal pdf at 0.60 vs dnorm",0.3332246028918,0.3332246028918,0,1e-12,TRUE
+"D1","BayesTools normal pdf at 0.90 vs dnorm",0.266085249898755,0.266085249898755,0,1e-12,TRUE
+"D1","BayesTools normal pdf at 1.20 vs dnorm",0.194186054983213,0.194186054983213,0,1e-12,TRUE
+"D1","BayesTools normal pdf at 1.50 vs dnorm",0.129517595665892,0.129517595665892,0,1e-12,TRUE
+"D1","BayesTools normal pdf at 1.80 vs dnorm",0.0789501583008942,0.0789501583008942,0,1e-12,TRUE
+"D1","BayesTools normal pdf at 2.10 vs dnorm",0.0439835959804272,0.0439835959804272,0,1e-12,TRUE
+"D1","BayesTools normal pdf at 2.40 vs dnorm",0.0223945302948429,0.0223945302948429,0,1e-12,TRUE
+"D1","BayesTools normal pdf at 2.70 vs dnorm",0.0104209348144226,0.0104209348144226,0,1e-12,TRUE
+"D1","BayesTools normal pdf at 3.00 vs dnorm",0.00443184841193801,0.00443184841193801,0,1e-12,TRUE
+"D1","BayesTools half-normal pdf at 0.05 vs 2 dnorm",0.796887828189528,0.796887828189528,0,1e-12,TRUE
+"D1","BayesTools half-normal pdf at 0.35 vs 2 dnorm",0.750480693833876,0.750480693833876,0,1e-12,TRUE
+"D1","BayesTools half-normal pdf at 0.65 vs 2 dnorm",0.645944719335829,0.645944719335829,0,1e-12,TRUE
+"D1","BayesTools half-normal pdf at 0.95 vs 2 dnorm",0.508118112938378,0.508118112938378,0,1e-12,TRUE
+"D1","BayesTools half-normal pdf at 1.25 vs 2 dnorm",0.365298170778044,0.365298170778044,0,1e-12,TRUE
+"D1","BayesTools half-normal pdf at 1.55 vs 2 dnorm",0.240018001393971,0.240018001393971,0,1e-12,TRUE
+"D1","BayesTools half-normal pdf at 1.85 vs 2 dnorm",0.144129748672436,0.144129748672436,0,1e-12,TRUE
+"D1","BayesTools half-normal pdf at 2.15 vs 2 dnorm",0.0791000831787404,0.0791000831787404,0,1e-12,TRUE
+"D1","BayesTools half-normal pdf at 2.45 vs 2 dnorm",0.0396747087835907,0.0396747087835907,0,1e-12,TRUE
+"D1","BayesTools half-normal pdf at 2.75 vs 2 dnorm",0.0181871250031821,0.0181871250031821,0,1e-12,TRUE
+"D1","BayesTools half-normal pdf at 3.05 vs 2 dnorm",0.00761952419644362,0.00761952419644362,0,1e-12,TRUE
+"D1","BayesTools half-normal pdf at 3.35 vs 2 dnorm",0.00291746160933349,0.00291746160933349,0,1e-12,TRUE
+"D1","BayesTools half-normal pdf at 3.65 vs 2 dnorm",0.00102092994868837,0.00102092994868837,0,1e-12,TRUE
+"D1","BayesTools half-normal pdf at 3.95 vs 2 dnorm",0.000326512817532485,0.000326512817532485,0,1e-12,TRUE
+"D1","BayesTools half-normal pdf at 4.25 vs 2 dnorm",9.54372730824099e-05,9.54372730824099e-05,0,1e-12,TRUE
+"D1","BayesTools half-normal pdf at 4.55 vs 2 dnorm",2.54946647636669e-05,2.54946647636669e-05,0,1e-12,TRUE
+"D1","BayesTools half-normal pdf at 4.85 vs 2 dnorm",6.22435115829789e-06,6.22435115829789e-06,0,1e-12,TRUE
+"D1","BayesTools half-normal pdf at 5.15 vs 2 dnorm",1.38884047077107e-06,1.38884047077107e-06,0,1e-12,TRUE
+"D1","BayesTools half-normal pdf at 5.45 vs 2 dnorm",2.83220142603225e-07,2.83220142603225e-07,0,1e-12,TRUE
+"D1","BayesTools half-normal pdf at 5.75 vs 2 dnorm",5.27848640714115e-08,5.27848640714115e-08,0,1e-12,TRUE
+"D1","BayesTools half-normal pdf at 6.05 vs 2 dnorm",8.9910036620265e-09,8.9910036620265e-09,0,1e-12,TRUE

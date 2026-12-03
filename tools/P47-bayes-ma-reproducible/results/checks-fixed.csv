@@ -1,0 +1,1556 @@
+"app","id","quantity","value","ref","type","abs_dev","bound","pass","mcse"
+"bayesian-ma","A_k1_P1_0","page k",1,1,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k1_P1_0","page mu",0.297029702970297,0.297029702970297,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P1_0","page lo",0.102005997361346,0.102005997361346,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P1_0","page hi",0.492053408579248,0.492053408579248,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P1_0","hook tau2PM",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P1_0","hook tau2",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P1_0","hook mu",0.297029702970297,0.297029702970297,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P1_0","hook sd",0.0995037190209989,0.0995037190209989,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P1_0","hook lo",0.102005997361346,0.102005997361346,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P1_0","hook hi",0.492053408579248,0.492053408579248,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P1_0","hook pLess",0.00141737454012972,0.0014173745401297,"exact-1e-9",2.12503625807159e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P1_0","hook pInside",0.0238117751659918,0.0238117751659917,"exact-1e-9",6.93889390390723e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P1_PM","page k",1,1,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k1_P1_PM","page mu",0.297029702970297,0.297029702970297,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P1_PM","page lo",0.102005997361346,0.102005997361346,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P1_PM","page hi",0.492053408579248,0.492053408579248,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P1_PM","hook tau2PM",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P1_PM","hook tau2",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P1_PM","hook mu",0.297029702970297,0.297029702970297,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P1_PM","hook sd",0.0995037190209989,0.0995037190209989,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P1_PM","hook lo",0.102005997361346,0.102005997361346,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P1_PM","hook hi",0.492053408579248,0.492053408579248,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P1_PM","hook pLess",0.00141737454012972,0.0014173745401297,"exact-1e-9",2.12503625807159e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P1_PM","hook pInside",0.0238117751659918,0.0238117751659917,"exact-1e-9",6.93889390390723e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P1_manual","page k",1,1,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k1_P1_manual","page mu",0.285714285714286,0.285714285714286,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P1_manual","page lo",-0.141984919930574,-0.141984919930574,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P1_manual","page hi",0.713413491359145,0.713413491359145,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P1_manual","hook tau2PM",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P1_manual","hook tau2",0.04,0.04,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P1_manual","hook mu",0.285714285714286,0.285714285714286,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P1_manual","hook sd",0.218217890235992,0.218217890235992,"exact-1e-9",3.60822483003176e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P1_manual","hook lo",-0.141984919930574,-0.141984919930574,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P1_manual","hook hi",0.713413491359145,0.713413491359145,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P1_manual","hook pLess",0.0952151319127621,0.0952151319127621,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P1_manual","hook pInside",0.158804018385901,0.158804018385901,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P2_0","page k",1,1,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k1_P2_0","page mu",0.2999997000003,0.2999997000003,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P2_0","page lo",0.10400339954442,0.10400339954442,"exact-1e-9",2.77555756156289e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P2_0","page hi",0.49599600045618,0.49599600045618,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P2_0","hook tau2PM",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P2_0","hook tau2",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P2_0","hook mu",0.2999997000003,0.2999997000003,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P2_0","hook sd",0.0999999500000375,0.0999999500000375,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P2_0","hook lo",0.10400339954442,0.10400339954442,"exact-1e-9",2.77555756156289e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P2_0","hook hi",0.49599600045618,0.49599600045618,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P2_0","hook pLess",0.00134990467941271,0.00134990467941269,"exact-1e-9",1.58293517182884e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P2_0","hook pInside",0.0227185685545973,0.0227185685545973,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P2_PM","page k",1,1,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k1_P2_PM","page mu",0.2999997000003,0.2999997000003,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P2_PM","page lo",0.10400339954442,0.10400339954442,"exact-1e-9",2.77555756156289e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P2_PM","page hi",0.49599600045618,0.49599600045618,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P2_PM","hook tau2PM",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P2_PM","hook tau2",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P2_PM","hook mu",0.2999997000003,0.2999997000003,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P2_PM","hook sd",0.0999999500000375,0.0999999500000375,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P2_PM","hook lo",0.10400339954442,0.10400339954442,"exact-1e-9",2.77555756156289e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P2_PM","hook hi",0.49599600045618,0.49599600045618,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P2_PM","hook pLess",0.00134990467941271,0.00134990467941269,"exact-1e-9",1.58293517182884e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P2_PM","hook pInside",0.0227185685545973,0.0227185685545973,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P2_manual","page k",1,1,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k1_P2_manual","page mu",0.2999985000075,0.2999985000075,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P2_manual","page lo",-0.138261674631724,-0.138261674631724,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P2_manual","page hi",0.738258674646724,0.738258674646724,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P2_manual","hook tau2PM",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P2_manual","hook tau2",0.04,0.04,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P2_manual","hook mu",0.2999985000075,0.2999985000075,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P2_manual","hook sd",0.223606238735081,0.223606238735081,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P2_manual","hook lo",-0.138261674631724,-0.138261674631724,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P2_manual","hook hi",0.738258674646724,0.738258674646724,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P2_manual","hook pLess",0.089856791466735,0.089856791466735,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P2_manual","hook pInside",0.148728565530329,0.148728565530329,"exact-1e-9",3.05311331771918e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P3_0","page k",1,1,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k1_P3_0","page mu",0.3,0.3,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P3_0","page lo",0.124695491884684,0.124695491884684,"exact-1e-9",3.7470027081099e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P3_0","page hi",0.475304508115316,0.475304508115316,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P3_0","hook tau2PM",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P3_0","hook tau2",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P3_0","hook mu",0.3,0.3,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P3_0","hook sd",0.0894427190999916,0.0894427190999916,"exact-1e-9",1.38777878078145e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P3_0","hook lo",0.124695491884684,0.124695491884684,"exact-1e-9",3.7470027081099e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P3_0","hook hi",0.475304508115316,0.475304508115316,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P3_0","hook pLess",0.131776238641487,0.131776238641487,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P3_0","hook pInside",0.00254874796560588,0.00254874796560586,"exact-1e-9",1.82145964977565e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P3_PM","page k",1,1,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k1_P3_PM","page mu",0.3,0.3,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P3_PM","page lo",0.124695491884684,0.124695491884684,"exact-1e-9",3.7470027081099e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P3_PM","page hi",0.475304508115316,0.475304508115316,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P3_PM","hook tau2PM",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P3_PM","hook tau2",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P3_PM","hook mu",0.3,0.3,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P3_PM","hook sd",0.0894427190999916,0.0894427190999916,"exact-1e-9",1.38777878078145e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P3_PM","hook lo",0.124695491884684,0.124695491884684,"exact-1e-9",3.7470027081099e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P3_PM","hook hi",0.475304508115316,0.475304508115316,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P3_PM","hook pLess",0.131776238641487,0.131776238641487,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P3_PM","hook pInside",0.00254874796560588,0.00254874796560586,"exact-1e-9",1.82145964977565e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P3_manual","page k",1,1,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k1_P3_manual","page mu",0.3,0.3,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P3_manual","page lo",0.00782581980780606,0.00782581980780622,"exact-1e-9",1.64798730217797e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P3_manual","page hi",0.592174180192194,0.592174180192194,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P3_manual","hook tau2PM",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P3_manual","hook tau2",0.04,0.04,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P3_manual","hook mu",0.3,0.3,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P3_manual","hook sd",0.149071198499986,0.149071198499986,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P3_manual","hook lo",0.00782581980780606,0.00782581980780622,"exact-1e-9",1.64798730217797e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P3_manual","hook hi",0.592174180192194,0.592174180192194,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P3_manual","hook pLess",0.251167477180251,0.251167477180251,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k1_P3_manual","hook pInside",0.0373257362664972,0.0373257362664972,"exact-1e-9",2.08166817117217e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P1_0","page k",2,2,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k2_P1_0","page mu",0.27602523659306,0.27602523659306,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P1_0","page lo",0.0425048952508568,0.0425048952508569,"exact-1e-9",1.04083408558608e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P1_0","page hi",0.509545577935263,0.509545577935263,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P1_0","hook tau2PM",0.09375,0.09375,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P1_0","hook tau2",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P1_0","hook mu",0.27602523659306,0.27602523659306,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P1_0","hook sd",0.119145220618431,0.119145220618431,"exact-1e-9",3.46944695195361e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P1_0","hook lo",0.0425048952508568,0.0425048952508569,"exact-1e-9",1.04083408558608e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P1_0","hook hi",0.509545577935263,0.509545577935263,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P1_0","hook pLess",0.0102596957413714,0.0102596957413714,"exact-1e-9",2.25514051876985e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P1_0","hook pInside",0.0689844474434669,0.0689844474434669,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P1_PM","page k",2,2,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k2_P1_PM","page mu",0.313031403169149,0.313031403169149,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P1_PM","page lo",-0.161231976664105,-0.161231976664105,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P1_PM","page hi",0.787294783002402,0.787294783002402,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P1_PM","hook tau2PM",0.09375,0.09375,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P1_PM","hook tau2",0.09375,0.09375,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P1_PM","hook mu",0.313031403169149,0.313031403169149,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P1_PM","hook sd",0.241975558517494,0.241975558517494,"exact-1e-9",3.88578058618805e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P1_PM","hook lo",-0.161231976664105,-0.161231976664105,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P1_PM","hook hi",0.787294783002402,0.787294783002402,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P1_PM","hook pLess",0.0978933702637118,0.0978933702637118,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P1_PM","hook pInside",0.145406624131167,0.145406624131167,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P1_manual","page k",2,2,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k2_P1_manual","page mu",0.308474576271186,0.308474576271186,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P1_manual","page lo",-0.0523840429613008,-0.0523840429613007,"exact-1e-9",8.32667268468867e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P1_manual","page hi",0.669333195503673,0.669333195503673,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P1_manual","hook tau2PM",0.09375,0.09375,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P1_manual","hook tau2",0.04,0.04,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P1_manual","hook mu",0.308474576271186,0.308474576271186,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P1_manual","hook sd",0.184114923579665,0.184114923579665,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P1_manual","hook lo",-0.0523840429613008,-0.0523840429613007,"exact-1e-9",8.32667268468867e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P1_manual","hook hi",0.669333195503673,0.669333195503673,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P1_manual","hook pLess",0.0469233979897827,0.0469233979897827,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P1_manual","hook pInside",0.115495249025538,0.115495249025538,"exact-1e-9",2.35922392732846e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P2_0","page k",2,2,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k2_P2_0","page mu",0.279999596800581,0.279999596800581,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P2_0","page lo",0.0448040879964795,0.0448040879964795,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P2_0","page hi",0.515195105604682,0.515195105604682,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P2_0","hook tau2PM",0.09375,0.09375,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P2_0","hook tau2",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P2_0","hook mu",0.279999596800581,0.279999596800581,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P2_0","hook sd",0.119999913600093,0.119999913600093,"exact-1e-9",3.05311331771918e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P2_0","hook lo",0.0448040879964795,0.0448040879964795,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P2_0","hook hi",0.515195105604682,0.515195105604682,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P2_0","hook pLess",0.00981537268145778,0.00981537268145779,"exact-1e-9",1.04083408558608e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P2_0","hook pInside",0.0660365089216935,0.0660365089216936,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P2_PM","page k",2,2,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k2_P2_PM","page mu",0.332497932070674,0.332497932070674,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P2_PM","page lo",-0.156289591950235,-0.156289591950235,"exact-1e-9",1.66533453693773e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P2_PM","page hi",0.821285456091583,0.821285456091582,"exact-1e-9",5.55111512312578e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P2_PM","hook tau2PM",0.09375,0.09375,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P2_PM","hook tau2",0.09375,0.09375,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P2_PM","hook mu",0.332497932070674,0.332497932070674,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P2_PM","hook sd",0.24938597233235,0.24938597233235,"exact-1e-9",2.4980018054066e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P2_PM","hook lo",-0.156289591950235,-0.156289591950235,"exact-1e-9",1.66533453693773e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P2_PM","hook hi",0.821285456091583,0.821285456091582,"exact-1e-9",5.55111512312578e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P2_PM","hook pLess",0.0912222015553275,0.0912222015553275,"exact-1e-9",4.16333634234434e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P2_PM","hook pInside",0.134158771759418,0.134158771759418,"exact-1e-9",2.77555756156289e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P2_manual","page k",2,2,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k2_P2_manual","page mu",0.319297125273245,0.319297125273245,"exact-1e-9",3.88578058618805e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P2_manual","page lo",-0.0478371224584164,-0.0478371224584163,"exact-1e-9",6.93889390390723e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P2_manual","page hi",0.686431373004906,0.686431373004905,"exact-1e-9",6.66133814775094e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P2_manual","hook tau2PM",0.09375,0.09375,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P2_manual","hook tau2",0.04,0.04,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P2_manual","hook mu",0.319297125273245,0.319297125273245,"exact-1e-9",3.88578058618805e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P2_manual","hook sd",0.187316833690603,0.187316833690603,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P2_manual","hook lo",-0.0478371224584164,-0.0478371224584163,"exact-1e-9",6.93889390390723e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P2_manual","hook hi",0.686431373004906,0.686431373004905,"exact-1e-9",6.66133814775094e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P2_manual","hook pLess",0.0441360946600388,0.0441360946600389,"exact-1e-9",6.24500451351651e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P2_manual","hook pInside",0.108257743520014,0.108257743520014,"exact-1e-9",2.35922392732846e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P3_0","page k",2,2,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k2_P3_0","page mu",0.285294117647059,0.285294117647059,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P3_0","page lo",0.0836154874797227,0.0836154874797229,"exact-1e-9",1.52655665885959e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P3_0","page hi",0.486972747814395,0.486972747814395,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P3_0","hook tau2PM",0.09375,0.09375,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P3_0","hook tau2",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P3_0","hook mu",0.285294117647059,0.285294117647059,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P3_0","hook sd",0.102899151085505,0.102899151085505,"exact-1e-9",3.05311331771918e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P3_0","hook lo",0.0836154874797227,0.0836154874797229,"exact-1e-9",1.52655665885959e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P3_0","hook hi",0.486972747814395,0.486972747814395,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P3_0","hook pLess",0.203577716794276,0.203577716794275,"exact-1e-9",5.55111512312578e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P3_0","hook pInside",0.0105481269153185,0.0105481269153185,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P3_PM","page k",2,2,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k2_P3_PM","page mu",0.312720934499419,0.312720934499419,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P3_PM","page lo",0.00691966040176883,0.00691966040176889,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P3_PM","page hi",0.618522208597069,0.618522208597069,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P3_PM","hook tau2PM",0.09375,0.09375,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P3_PM","hook tau2",0.09375,0.09375,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P3_PM","hook mu",0.312720934499419,0.312720934499419,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P3_PM","hook sd",0.156023925189326,0.156023925189326,"exact-1e-9",2.77555756156289e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P3_PM","hook lo",0.00691966040176883,0.00691966040176889,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P3_PM","hook hi",0.618522208597069,0.618522208597069,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P3_PM","hook pLess",0.235006072350262,0.235006072350261,"exact-1e-9",5.27355936696949e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P3_PM","hook pInside",0.0360633746279188,0.0360633746279188,"exact-1e-9",6.93889390390723e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P3_manual","page k",2,2,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k2_P3_manual","page mu",0.310280373831776,0.310280373831776,"exact-1e-9",3.88578058618805e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P3_manual","page lo",0.0423196143704225,0.0423196143704226,"exact-1e-9",1.2490009027033e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P3_manual","page hi",0.578241133293129,0.578241133293129,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P3_manual","hook tau2PM",0.09375,0.09375,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P3_manual","hook tau2",0.04,0.04,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P3_manual","hook mu",0.310280373831776,0.310280373831776,"exact-1e-9",3.88578058618805e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P3_manual","hook sd",0.136717185404933,0.136717185404933,"exact-1e-9",3.60822483003176e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P3_manual","hook lo",0.0423196143704225,0.0423196143704226,"exact-1e-9",1.2490009027033e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P3_manual","hook hi",0.578241133293129,0.578241133293129,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P3_manual","hook pLess",0.209939440534406,0.209939440534406,"exact-1e-9",4.9960036108132e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2_P3_manual","hook pInside",0.0242648858771152,0.0242648858771151,"exact-1e-9",6.59194920871187e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P1_0","page k",2,2,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k2h_P1_0","page mu",0.214905362776025,0.214905362776025,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P1_0","page lo",-0.0186149785661779,-0.0186149785661779,"exact-1e-9",1.38777878078145e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P1_0","page hi",0.448425704118228,0.448425704118228,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P1_0","hook tau2PM",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P1_0","hook tau2",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P1_0","hook mu",0.214905362776025,0.214905362776025,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P1_0","hook sd",0.119145220618431,0.119145220618431,"exact-1e-9",3.46944695195361e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P1_0","hook lo",-0.0186149785661779,-0.0186149785661779,"exact-1e-9",1.38777878078145e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P1_0","hook hi",0.448425704118228,0.448425704118228,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P1_0","hook pLess",0.035637115640797,0.0356371156407971,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P1_0","hook pInside",0.163310821602646,0.163310821602646,"exact-1e-9",3.05311331771918e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P1_PM","page k",2,2,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k2h_P1_PM","page mu",0.214905362776025,0.214905362776025,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P1_PM","page lo",-0.0186149785661779,-0.0186149785661779,"exact-1e-9",1.38777878078145e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P1_PM","page hi",0.448425704118228,0.448425704118228,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P1_PM","hook tau2PM",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P1_PM","hook tau2",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P1_PM","hook mu",0.214905362776025,0.214905362776025,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P1_PM","hook sd",0.119145220618431,0.119145220618431,"exact-1e-9",3.46944695195361e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P1_PM","hook lo",-0.0186149785661779,-0.0186149785661779,"exact-1e-9",1.38777878078145e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P1_PM","hook hi",0.448425704118228,0.448425704118228,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P1_PM","hook pLess",0.035637115640797,0.0356371156407971,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P1_PM","hook pInside",0.163310821602646,0.163310821602646,"exact-1e-9",3.05311331771918e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P1_manual","page k",2,2,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k2h_P1_manual","page mu",0.214406779661017,0.214406779661017,"exact-1e-9",8.32667268468867e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P1_manual","page lo",-0.14645183957147,-0.14645183957147,"exact-1e-9",1.94289029309402e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P1_manual","page hi",0.575265398893504,0.575265398893504,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P1_manual","hook tau2PM",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P1_manual","hook tau2",0.04,0.04,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P1_manual","hook mu",0.214406779661017,0.214406779661017,"exact-1e-9",8.32667268468867e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P1_manual","hook sd",0.184114923579665,0.184114923579665,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P1_manual","hook lo",-0.14645183957147,-0.14645183957147,"exact-1e-9",1.94289029309402e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P1_manual","hook hi",0.575265398893504,0.575265398893504,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P1_manual","hook pLess",0.122105275948209,0.122105275948209,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P1_manual","hook pInside",0.223323051596251,0.223323051596251,"exact-1e-9",1.38777878078145e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P2_0","page k",2,2,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k2h_P2_0","page mu",0.217999686080452,0.217999686080452,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P2_0","page lo",-0.0171958227236491,-0.017195822723649,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P2_0","page hi",0.453195194884553,0.453195194884553,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P2_0","hook tau2PM",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P2_0","hook tau2",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P2_0","hook mu",0.217999686080452,0.217999686080452,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P2_0","hook sd",0.119999913600093,0.119999913600093,"exact-1e-9",3.05311331771918e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P2_0","hook lo",-0.0171958227236491,-0.017195822723649,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P2_0","hook hi",0.453195194884553,0.453195194884553,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P2_0","hook pLess",0.034634184539312,0.034634184539312,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P2_0","hook pInside",0.158697577221672,0.158697577221672,"exact-1e-9",3.05311331771918e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P2_PM","page k",2,2,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k2h_P2_PM","page mu",0.217999686080452,0.217999686080452,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P2_PM","page lo",-0.0171958227236491,-0.017195822723649,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P2_PM","page hi",0.453195194884553,0.453195194884553,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P2_PM","hook tau2PM",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P2_PM","hook tau2",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P2_PM","hook mu",0.217999686080452,0.217999686080452,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P2_PM","hook sd",0.119999913600093,0.119999913600093,"exact-1e-9",3.05311331771918e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P2_PM","hook lo",-0.0171958227236491,-0.017195822723649,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P2_PM","hook hi",0.453195194884553,0.453195194884553,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P2_PM","hook pLess",0.034634184539312,0.034634184539312,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P2_PM","hook pInside",0.158697577221672,0.158697577221672,"exact-1e-9",3.05311331771918e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P2_manual","page k",2,2,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k2h_P2_manual","page mu",0.221929045862997,0.221929045862997,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P2_manual","page lo",-0.145205201868664,-0.145205201868664,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P2_manual","page hi",0.589063293594658,0.589063293594658,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P2_manual","hook tau2PM",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P2_manual","hook tau2",0.04,0.04,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P2_manual","hook mu",0.221929045862997,0.221929045862997,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P2_manual","hook sd",0.187316833690603,0.187316833690603,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P2_manual","hook lo",-0.145205201868664,-0.145205201868664,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P2_manual","hook hi",0.589063293594658,0.589063293594658,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P2_manual","hook pLess",0.118052424164453,0.118052424164453,"exact-1e-9",2.4980018054066e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P2_manual","hook pInside",0.214707199474095,0.214707199474095,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P3_0","page k",2,2,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k2h_P3_0","page mu",0.239705882352941,0.239705882352941,"exact-1e-9",1.38777878078145e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P3_0","page lo",0.0380272521856051,0.0380272521856052,"exact-1e-9",7.63278329429795e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P3_0","page hi",0.441384512520277,0.441384512520277,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P3_0","hook tau2PM",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P3_0","hook tau2",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P3_0","hook mu",0.239705882352941,0.239705882352941,"exact-1e-9",1.38777878078145e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P3_0","hook sd",0.102899151085505,0.102899151085505,"exact-1e-9",3.05311331771918e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P3_0","hook lo",0.0380272521856051,0.0380272521856052,"exact-1e-9",7.63278329429795e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P3_0","hook hi",0.441384512520277,0.441384512520277,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P3_0","hook pLess",0.349795802150195,0.349795802150195,"exact-1e-9",2.77555756156289e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P3_0","hook pInside",0.0301844524176305,0.0301844524176305,"exact-1e-9",3.46944695195361e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P3_PM","page k",2,2,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k2h_P3_PM","page mu",0.239705882352941,0.239705882352941,"exact-1e-9",1.38777878078145e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P3_PM","page lo",0.0380272521856051,0.0380272521856052,"exact-1e-9",7.63278329429795e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P3_PM","page hi",0.441384512520277,0.441384512520277,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P3_PM","hook tau2PM",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P3_PM","hook tau2",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P3_PM","hook mu",0.239705882352941,0.239705882352941,"exact-1e-9",1.38777878078145e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P3_PM","hook sd",0.102899151085505,0.102899151085505,"exact-1e-9",3.05311331771918e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P3_PM","hook lo",0.0380272521856051,0.0380272521856052,"exact-1e-9",7.63278329429795e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P3_PM","hook hi",0.441384512520277,0.441384512520277,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P3_PM","hook pLess",0.349795802150195,0.349795802150195,"exact-1e-9",2.77555756156289e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P3_PM","hook pInside",0.0301844524176305,0.0301844524176305,"exact-1e-9",3.46944695195361e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P3_manual","page k",2,2,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k2h_P3_manual","page mu",0.258411214953271,0.258411214953271,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P3_manual","page lo",-0.0095495445080821,-0.00954954450808204,"exact-1e-9",5.72458747072346e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P3_manual","page hi",0.526371974414624,0.526371974414624,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P3_manual","hook tau2PM",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P3_manual","hook tau2",0.04,0.04,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P3_manual","hook mu",0.258411214953271,0.258411214953271,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P3_manual","hook sd",0.136717185404933,0.136717185404933,"exact-1e-9",3.60822483003176e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P3_manual","hook lo",-0.0095495445080821,-0.00954954450808204,"exact-1e-9",5.72458747072346e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P3_manual","hook hi",0.526371974414624,0.526371974414624,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P3_manual","hook pLess",0.334601826205325,0.334601826205325,"exact-1e-9",3.88578058618805e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k2h_P3_manual","hook pInside",0.0516643039238074,0.0516643039238074,"exact-1e-9",6.93889390390723e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P1_0","page k",3,3,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k3_P1_0","page mu",0.202762786704281,0.202762786704281,"exact-1e-9",3.60822483003176e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P1_0","page lo",0.0646236042302629,0.0646236042302629,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P1_0","page hi",0.340901969178298,0.340901969178298,"exact-1e-9",3.88578058618805e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P1_0","hook tau2PM",0.00971260433029726,0.00971260433029736,"exact-1e-9",9.54097911787244e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P1_0","hook tau2",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P1_0","hook mu",0.202762786704281,0.202762786704281,"exact-1e-9",3.60822483003176e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P1_0","hook sd",0.0704804698268142,0.0704804698268142,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P1_0","hook lo",0.0646236042302629,0.0646236042302629,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P1_0","hook hi",0.340901969178298,0.340901969178298,"exact-1e-9",3.88578058618805e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P1_0","hook pLess",0.00200823784975851,0.00200823784975849,"exact-1e-9",1.56125112837913e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P1_0","hook pInside",0.0724071418294195,0.0724071418294195,"exact-1e-9",1.38777878078145e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P1_PM","page k",3,3,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k3_P1_PM","page mu",0.207394870736641,0.207394870736641,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P1_PM","page lo",0.0261550118824275,0.0261550118824272,"exact-1e-9",3.2612801348364e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P1_PM","page hi",0.388634729590855,0.388634729590856,"exact-1e-9",6.10622663543836e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P1_PM","hook tau2PM",0.00971260433029726,0.00971260433029736,"exact-1e-9",9.54097911787244e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P1_PM","hook tau2",0.00971260433029726,0.00971260433029736,"exact-1e-9",9.54097911787244e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P1_PM","hook mu",0.207394870736641,0.207394870736641,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P1_PM","hook sd",0.0924710149185448,0.092471014918545,"exact-1e-9",1.52655665885959e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P1_PM","hook lo",0.0261550118824275,0.0261550118824272,"exact-1e-9",3.2612801348364e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P1_PM","hook hi",0.388634729590855,0.388634729590856,"exact-1e-9",6.10622663543836e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P1_PM","hook pLess",0.0124545508015498,0.0124545508015499,"exact-1e-9",9.54097911787244e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P1_PM","hook pInside",0.122298441563,0.122298441563,"exact-1e-9",1.38777878078145e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P1_manual","page k",3,3,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k3_P1_manual","page mu",0.215134607571504,0.215134607571504,"exact-1e-9",8.32667268468867e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P1_manual","page lo",-0.0535944903555756,-0.0535944903555755,"exact-1e-9",9.0205620750794e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P1_manual","page hi",0.483863705498584,0.483863705498584,"exact-1e-9",2.77555756156289e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P1_manual","hook tau2PM",0.00971260433029726,0.00971260433029736,"exact-1e-9",9.54097911787244e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P1_manual","hook tau2",0.04,0.04,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P1_manual","hook mu",0.215134607571504,0.215134607571504,"exact-1e-9",8.32667268468867e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P1_manual","hook sd",0.137109202029619,0.137109202029619,"exact-1e-9",1.94289029309402e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P1_manual","hook lo",-0.0535944903555756,-0.0535944903555755,"exact-1e-9",9.0205620750794e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P1_manual","hook hi",0.483863705498584,0.483863705498584,"exact-1e-9",2.77555756156289e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P1_manual","hook pLess",0.0583152436867363,0.0583152436867363,"exact-1e-9",4.85722573273506e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P1_manual","hook pInside",0.189761172102983,0.189761172102983,"exact-1e-9",3.88578058618805e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P2_0","page k",3,3,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k3_P2_0","page mu",0.203774936790324,0.203774936790324,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P2_0","page lo",0.0652914023356257,0.0652914023356258,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P2_0","page hi",0.342258471245023,0.342258471245023,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P2_0","hook tau2PM",0.00971260433029726,0.00971260433029736,"exact-1e-9",9.54097911787244e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P2_0","hook tau2",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P2_0","hook mu",0.203774936790324,0.203774936790324,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P2_0","hook sd",0.0706561628412762,0.0706561628412762,"exact-1e-9",1.38777878078145e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P2_0","hook lo",0.0652914023356257,0.0652914023356258,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P2_0","hook hi",0.342258471245023,0.342258471245023,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P2_0","hook pLess",0.0019630676149686,0.00196306761496859,"exact-1e-9",1.38777878078145e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P2_0","hook pInside",0.0709442405434739,0.0709442405434739,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P2_PM","page k",3,3,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k3_P2_PM","page mu",0.209183395780553,0.209183395780553,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P2_PM","page lo",0.0271637293792504,0.0271637293792502,"exact-1e-9",2.32452945780892e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P2_PM","page hi",0.391203062181856,0.391203062181856,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P2_PM","hook tau2PM",0.00971260433029726,0.00971260433029736,"exact-1e-9",9.54097911787244e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P2_PM","hook tau2",0.00971260433029726,0.00971260433029736,"exact-1e-9",9.54097911787244e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P2_PM","hook mu",0.209183395780553,0.209183395780553,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P2_PM","hook sd",0.0928688832228809,0.092868883222881,"exact-1e-9",1.38777878078145e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P2_PM","hook lo",0.0271637293792504,0.0271637293792502,"exact-1e-9",2.32452945780892e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P2_PM","hook hi",0.391203062181856,0.391203062181856,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P2_PM","hook pLess",0.0121466255051925,0.0121466255051926,"exact-1e-9",9.36750677027476e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P2_PM","hook pInside",0.119427471383055,0.119427471383056,"exact-1e-9",5.27355936696949e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P2_manual","page k",3,3,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k3_P2_manual","page mu",0.219255973816951,0.219255973816951,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P2_manual","page lo",-0.0520349549752295,-0.0520349549752295,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P2_manual","page hi",0.490546902609131,0.490546902609131,"exact-1e-9",3.88578058618805e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P2_manual","hook tau2PM",0.00971260433029726,0.00971260433029736,"exact-1e-9",9.54097911787244e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P2_manual","hook tau2",0.04,0.04,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P2_manual","hook mu",0.219255973816951,0.219255973816951,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P2_manual","hook sd",0.138416282611359,0.138416282611359,"exact-1e-9",4.71844785465692e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P2_manual","hook lo",-0.0520349549752295,-0.0520349549752295,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P2_manual","hook hi",0.490546902609131,0.490546902609131,"exact-1e-9",3.88578058618805e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P2_manual","hook pLess",0.0565930929686004,0.0565930929686004,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P2_manual","hook pInside",0.183919192524501,0.183919192524501,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P3_0","page k",3,3,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k3_P3_0","page mu",0.214452054794521,0.214452054794521,"exact-1e-9",4.71844785465692e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P3_0","page lo",0.0838773159012209,0.0838773159012209,"exact-1e-9",1.38777878078145e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P3_0","page hi",0.34502679368782,0.34502679368782,"exact-1e-9",1.66533453693773e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P3_0","hook tau2PM",0.00971260433029726,0.00971260433029736,"exact-1e-9",9.54097911787244e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P3_0","hook tau2",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P3_0","hook mu",0.214452054794521,0.214452054794521,"exact-1e-9",4.71844785465692e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P3_0","hook sd",0.0666209889177845,0.0666209889177845,"exact-1e-9",1.38777878078145e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P3_0","hook lo",0.0838773159012209,0.0838773159012209,"exact-1e-9",1.38777878078145e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P3_0","hook hi",0.34502679368782,0.34502679368782,"exact-1e-9",1.66533453693773e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P3_0","hook pLess",0.414131661315389,0.414131661315389,"exact-1e-9",1.66533453693773e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P3_0","hook pInside",0.0067485490773868,0.00674854907738682,"exact-1e-9",2.34187669256869e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P3_PM","page k",3,3,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k3_P3_PM","page mu",0.225291844152667,0.225291844152667,"exact-1e-9",2.77555756156289e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P3_PM","page lo",0.0602020175695501,0.06020201756955,"exact-1e-9",9.71445146547012e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P3_PM","page hi",0.390381670735783,0.390381670735784,"exact-1e-9",6.66133814775094e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P3_PM","hook tau2PM",0.00971260433029726,0.00971260433029736,"exact-1e-9",9.54097911787244e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P3_PM","hook tau2",0.00971260433029726,0.00971260433029736,"exact-1e-9",9.54097911787244e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P3_PM","hook mu",0.225291844152667,0.225291844152667,"exact-1e-9",2.77555756156289e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P3_PM","hook sd",0.0842310511240636,0.0842310511240637,"exact-1e-9",1.38777878078145e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P3_PM","hook lo",0.0602020175695501,0.06020201756955,"exact-1e-9",9.71445146547012e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P3_PM","hook hi",0.390381670735783,0.390381670735784,"exact-1e-9",6.66133814775094e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P3_PM","hook pLess",0.381986574205682,0.381986574205682,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P3_PM","hook pInside",0.0181721460377272,0.0181721460377273,"exact-1e-9",1.00613961606655e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P3_manual","page k",3,3,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k3_P3_manual","page mu",0.24540579511846,0.24540579511846,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P3_manual","page lo",0.0223287463699245,0.0223287463699245,"exact-1e-9",3.81639164714898e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P3_manual","page hi",0.468482843866996,0.468482843866995,"exact-1e-9",5.55111512312578e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P3_manual","hook tau2PM",0.00971260433029726,0.00971260433029736,"exact-1e-9",9.54097911787244e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P3_manual","hook tau2",0.04,0.04,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P3_manual","hook mu",0.24540579511846,0.24540579511846,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P3_manual","hook sd",0.11381691220254,0.11381691220254,"exact-1e-9",1.38777878078145e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P3_manual","hook lo",0.0223287463699245,0.0223287463699245,"exact-1e-9",3.81639164714898e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P3_manual","hook hi",0.468482843866996,0.468482843866995,"exact-1e-9",5.55111512312578e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P3_manual","hook pLess",0.344969755693322,0.344969755693322,"exact-1e-9",2.77555756156289e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k3_P3_manual","hook pInside",0.0382805152454544,0.0382805152454544,"exact-1e-9",6.93889390390723e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P1_0","page k",5,5,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k5_P1_0","page mu",0.250635800366924,0.250635800366924,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P1_0","page lo",0.163380426207204,0.163380426207204,"exact-1e-9",1.66533453693773e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P1_0","page hi",0.337891174526644,0.337891174526644,"exact-1e-9",2.77555756156289e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P1_0","hook tau2PM",0.0128926002503828,0.0128926002503828,"exact-1e-9",4.33680868994202e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P1_0","hook tau2",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P1_0","hook mu",0.250635800366924,0.250635800366924,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P1_0","hook sd",0.044518866085285,0.044518866085285,"exact-1e-9",2.08166817117217e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P1_0","hook lo",0.163380426207204,0.163380426207204,"exact-1e-9",1.66533453693773e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P1_0","hook hi",0.337891174526644,0.337891174526644,"exact-1e-9",2.77555756156289e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P1_0","hook pLess",9.01683840735559e-09,9.01683840511937e-09,"exact-1e-9",2.23621661158811e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P1_0","hook pInside",0.000357659098973471,0.000357659098973477,"exact-1e-9",5.85469173142172e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P1_PM","page k",5,5,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k5_P1_PM","page mu",0.279105907293757,0.279105907293757,"exact-1e-9",1.66533453693773e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P1_PM","page lo",0.13988892069355,0.13988892069355,"exact-1e-9",1.94289029309402e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P1_PM","page hi",0.418322893893964,0.418322893893964,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P1_PM","hook tau2PM",0.0128926002503828,0.0128926002503828,"exact-1e-9",4.33680868994202e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P1_PM","hook tau2",0.0128926002503828,0.0128926002503828,"exact-1e-9",4.33680868994202e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P1_PM","hook mu",0.279105907293757,0.279105907293757,"exact-1e-9",1.66533453693773e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P1_PM","hook sd",0.0710303799959249,0.0710303799959249,"exact-1e-9",4.16333634234434e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P1_PM","hook lo",0.13988892069355,0.13988892069355,"exact-1e-9",1.94289029309402e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P1_PM","hook hi",0.418322893893964,0.418322893893964,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P1_PM","hook pLess",4.25812040969011e-05,4.25812040969106e-05,"exact-1e-9",9.46644021851406e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P1_PM","hook pInside",0.00584208100144116,0.0058420810014412,"exact-1e-9",3.81639164714898e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P1_manual","page k",5,5,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k5_P1_manual","page mu",0.2914577963295,0.2914577963295,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P1_manual","page lo",0.0885897766828218,0.0885897766828219,"exact-1e-9",6.93889390390723e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P1_manual","page hi",0.494325815976178,0.494325815976178,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P1_manual","hook tau2PM",0.0128926002503828,0.0128926002503828,"exact-1e-9",4.33680868994202e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P1_manual","hook tau2",0.04,0.04,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P1_manual","hook mu",0.2914577963295,0.2914577963295,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P1_manual","hook sd",0.10350599360339,0.10350599360339,"exact-1e-9",2.77555756156289e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P1_manual","hook lo",0.0885897766828218,0.0885897766828219,"exact-1e-9",6.93889390390723e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P1_manual","hook hi",0.494325815976178,0.494325815976178,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P1_manual","hook pLess",0.0024323862345869,0.0024323862345869,"exact-1e-9",3.03576608295941e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P1_manual","hook pInside",0.0320986853143213,0.0320986853143213,"exact-1e-9",6.93889390390723e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P2_0","page k",5,5,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k5_P2_0","page mu",0.251133479429669,0.251133479429669,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P2_0","page lo",0.163791518203839,0.163791518203839,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P2_0","page hi",0.338475440655499,0.338475440655499,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P2_0","hook tau2PM",0.0128926002503828,0.0128926002503828,"exact-1e-9",4.33680868994202e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P2_0","hook tau2",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P2_0","hook mu",0.251133479429669,0.251133479429669,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P2_0","hook sd",0.0445630439716097,0.0445630439716097,"exact-1e-9",4.85722573273506e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P2_0","hook lo",0.163791518203839,0.163791518203839,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P2_0","hook hi",0.338475440655499,0.338475440655499,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P2_0","hook pLess",8.7293245696702e-09,8.72932456747786e-09,"exact-1e-9",2.19234460625952e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P2_0","hook pInside",0.000347615138514658,0.000347615138514665,"exact-1e-9",6.93889390390723e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P2_PM","page k",5,5,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k5_P2_PM","page mu",0.280521082956696,0.280521082956696,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P2_PM","page lo",0.140951600440586,0.140951600440586,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P2_PM","page hi",0.420090565472806,0.420090565472806,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P2_PM","hook tau2PM",0.0128926002503828,0.0128926002503828,"exact-1e-9",4.33680868994202e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P2_PM","hook tau2",0.0128926002503828,0.0128926002503828,"exact-1e-9",4.33680868994202e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P2_PM","hook mu",0.280521082956696,0.280521082956696,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P2_PM","hook sd",0.0712102281557297,0.0712102281557297,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P2_PM","hook lo",0.140951600440586,0.140951600440586,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P2_PM","hook hi",0.420090565472806,0.420090565472806,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P2_PM","hook pLess",4.08535547088865e-05,4.08535547088953e-05,"exact-1e-9",8.82947144217883e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P2_PM","hook pInside",0.00562160978575747,0.00562160978575751,"exact-1e-9",4.42354486374086e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P2_manual","page k",5,5,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k5_P2_manual","page mu",0.294613823153181,0.294613823153181,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P2_manual","page lo",0.0906503910686402,0.0906503910686403,"exact-1e-9",1.2490009027033e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P2_manual","page hi",0.498577255237722,0.498577255237722,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P2_manual","hook tau2PM",0.0128926002503828,0.0128926002503828,"exact-1e-9",4.33680868994202e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P2_manual","hook tau2",0.04,0.04,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P2_manual","hook mu",0.294613823153181,0.294613823153181,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P2_manual","hook sd",0.10406488777007,0.10406488777007,"exact-1e-9",4.85722573273506e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P2_manual","hook lo",0.0906503910686402,0.0906503910686403,"exact-1e-9",1.2490009027033e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P2_manual","hook hi",0.498577255237722,0.498577255237722,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P2_manual","hook pLess",0.0023197090815267,0.00231970908152669,"exact-1e-9",1.0842021724855e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P2_manual","hook pInside",0.0306588609184482,0.0306588609184481,"exact-1e-9",8.32667268468867e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P3_0","page k",5,5,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k5_P3_0","page mu",0.253444836380103,0.253444836380103,"exact-1e-9",3.88578058618805e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P3_0","page lo",0.16819345508963,0.16819345508963,"exact-1e-9",2.4980018054066e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P3_0","page hi",0.338696217670577,0.338696217670577,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P3_0","hook tau2PM",0.0128926002503828,0.0128926002503828,"exact-1e-9",4.33680868994202e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P3_0","hook tau2",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P3_0","hook mu",0.253444836380103,0.253444836380103,"exact-1e-9",3.88578058618805e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P3_0","hook sd",0.0434964019558141,0.0434964019558141,"exact-1e-9",2.08166817117217e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P3_0","hook lo",0.16819345508963,0.16819345508963,"exact-1e-9",2.4980018054066e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P3_0","hook hi",0.338696217670577,0.338696217670577,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P3_0","hook pLess",0.109588672483451,0.109588672483451,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P3_0","hook pInside",1.45352681062149e-06,1.45352681060095e-06,"exact-1e-9",2.05433018279954e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P3_PM","page k",5,5,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k5_P3_PM","page mu",0.28271277018689,0.28271277018689,"exact-1e-9",4.9960036108132e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P3_PM","page lo",0.151228904860426,0.151228904860426,"exact-1e-9",2.77555756156289e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P3_PM","page hi",0.414196635513353,0.414196635513353,"exact-1e-9",2.77555756156289e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P3_PM","hook tau2PM",0.0128926002503828,0.0128926002503828,"exact-1e-9",4.33680868994202e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P3_PM","hook tau2",0.0128926002503828,0.0128926002503828,"exact-1e-9",4.33680868994202e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P3_PM","hook mu",0.28271277018689,0.28271277018689,"exact-1e-9",4.9960036108132e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P3_PM","hook sd",0.0670848374580304,0.0670848374580304,"exact-1e-9",4.16333634234434e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P3_PM","hook lo",0.151228904860426,0.151228904860426,"exact-1e-9",2.77555756156289e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P3_PM","hook hi",0.414196635513353,0.414196635513353,"exact-1e-9",2.77555756156289e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P3_PM","hook pLess",0.108795763994789,0.108795763994789,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P3_PM","hook pInside",0.000260912175099913,0.000260912175099942,"exact-1e-9",2.86229373536173e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P3_manual","page k",5,5,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k5_P3_manual","page mu",0.295761629400319,0.295761629400319,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P3_manual","page lo",0.114825802555139,0.114825802555139,"exact-1e-9",3.05311331771918e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P3_manual","page hi",0.476697456245498,0.476697456245498,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P3_manual","hook tau2PM",0.0128926002503828,0.0128926002503828,"exact-1e-9",4.33680868994202e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P3_manual","hook tau2",0.04,0.04,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P3_manual","hook mu",0.295761629400319,0.295761629400319,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P3_manual","hook sd",0.0923158936961995,0.0923158936961995,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P3_manual","hook lo",0.114825802555139,0.114825802555139,"exact-1e-9",3.05311331771918e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P3_manual","hook hi",0.476697456245498,0.476697456245498,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P3_manual","hook pLess",0.149792095759017,0.149792095759018,"exact-1e-9",6.38378239159465e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5_P3_manual","hook pInside",0.00379175778977545,0.00379175778977544,"exact-1e-9",6.07153216591882e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P1_0","page k",5,5,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k5z_P1_0","page mu",0.199495126568964,0.199495126568964,"exact-1e-9",3.05311331771918e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P1_0","page lo",0.10102049798408,0.10102049798408,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P1_0","page hi",0.297969755153848,0.297969755153848,"exact-1e-9",1.66533453693773e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P1_0","hook tau2PM",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P1_0","hook tau2",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P1_0","hook mu",0.199495126568964,0.199495126568964,"exact-1e-9",3.05311331771918e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P1_0","hook sd",0.0502430806696649,0.0502430806696649,"exact-1e-9",4.16333634234434e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P1_0","hook lo",0.10102049798408,0.10102049798408,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P1_0","hook hi",0.297969755153848,0.297969755153848,"exact-1e-9",1.66533453693773e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P1_0","hook pLess",3.58460767947151e-05,3.58460767947214e-05,"exact-1e-9",6.26804380968182e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P1_0","hook pInside",0.0238363057576613,0.0238363057576613,"exact-1e-9",4.5102810375397e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P1_PM","page k",5,5,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k5z_P1_PM","page mu",0.199495126568964,0.199495126568964,"exact-1e-9",3.05311331771918e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P1_PM","page lo",0.10102049798408,0.10102049798408,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P1_PM","page hi",0.297969755153848,0.297969755153848,"exact-1e-9",1.66533453693773e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P1_PM","hook tau2PM",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P1_PM","hook tau2",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P1_PM","hook mu",0.199495126568964,0.199495126568964,"exact-1e-9",3.05311331771918e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P1_PM","hook sd",0.0502430806696649,0.0502430806696649,"exact-1e-9",4.16333634234434e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P1_PM","hook lo",0.10102049798408,0.10102049798408,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P1_PM","hook hi",0.297969755153848,0.297969755153848,"exact-1e-9",1.66533453693773e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P1_PM","hook pLess",3.58460767947151e-05,3.58460767947214e-05,"exact-1e-9",6.26804380968182e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P1_PM","hook pInside",0.0238363057576613,0.0238363057576613,"exact-1e-9",4.5102810375397e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P1_manual","page k",5,5,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k5z_P1_manual","page mu",0.197763715951101,0.197763715951101,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P1_manual","page lo",-0.00948725612406348,-0.00948725612406343,"exact-1e-9",5.20417042793042e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P1_manual","page hi",0.405014688026266,0.405014688026266,"exact-1e-9",2.77555756156289e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P1_manual","hook tau2PM",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P1_manual","hook tau2",0.04,0.04,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P1_manual","hook mu",0.197763715951101,0.197763715951101,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P1_manual","hook sd",0.105742234913465,0.105742234913465,"exact-1e-9",3.46944695195361e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P1_manual","hook lo",-0.00948725612406348,-0.00948725612406343,"exact-1e-9",5.20417042793042e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P1_manual","hook hi",0.405014688026266,0.405014688026266,"exact-1e-9",2.77555756156289e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P1_manual","hook pLess",0.0307250133615169,0.0307250133615169,"exact-1e-9",3.81639164714898e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P1_manual","hook pInside",0.175168930991628,0.175168930991628,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P2_0","page k",5,5,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k5z_P2_0","page mu",0.199999949384899,0.199999949384899,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P2_0","page lo",0.101400804400409,0.101400804400409,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P2_0","page hi",0.298599094369388,0.298599094369388,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P2_0","hook tau2PM",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P2_0","hook tau2",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P2_0","hook mu",0.199999949384899,0.199999949384899,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P2_0","hook sd",0.0503066106123515,0.0503066106123515,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P2_0","hook lo",0.101400804400409,0.101400804400409,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P2_0","hook hi",0.298599094369388,0.298599094369388,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P2_0","hook pLess",3.50981208002185e-05,3.50981208002243e-05,"exact-1e-9",5.82758667710959e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P2_0","hook pInside",0.0234163901099312,0.0234163901099312,"exact-1e-9",1.38777878078145e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P2_PM","page k",5,5,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k5z_P2_PM","page mu",0.199999949384899,0.199999949384899,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P2_PM","page lo",0.101400804400409,0.101400804400409,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P2_PM","page hi",0.298599094369388,0.298599094369388,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P2_PM","hook tau2PM",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P2_PM","hook tau2",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P2_PM","hook mu",0.199999949384899,0.199999949384899,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P2_PM","hook sd",0.0503066106123515,0.0503066106123515,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P2_PM","hook lo",0.101400804400409,0.101400804400409,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P2_PM","hook hi",0.298599094369388,0.298599094369388,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P2_PM","hook pLess",3.50981208002185e-05,3.50981208002243e-05,"exact-1e-9",5.82758667710959e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P2_PM","hook pInside",0.0234163901099312,0.0234163901099312,"exact-1e-9",1.38777878078145e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P2_manual","page k",5,5,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k5z_P2_manual","page mu",0.199999773843093,0.199999773843093,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P2_manual","page lo",-0.00841956870181995,-0.0084195687018199,"exact-1e-9",5.20417042793042e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P2_manual","page hi",0.408419116388005,0.408419116388005,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P2_manual","hook tau2PM",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P2_manual","hook tau2",0.04,0.04,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P2_manual","hook mu",0.199999773843093,0.199999773843093,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P2_manual","hook sd",0.106338353249803,0.106338353249803,"exact-1e-9",4.16333634234434e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P2_manual","hook lo",-0.00841956870181995,-0.0084195687018199,"exact-1e-9",5.20417042793042e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P2_manual","hook hi",0.408419116388005,0.408419116388005,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P2_manual","hook pLess",0.0300004615042531,0.0300004615042531,"exact-1e-9",3.81639164714898e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P2_manual","hook pInside",0.171115814885114,0.171115814885114,"exact-1e-9",3.60822483003176e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P3_0","page k",5,5,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k5z_P3_0","page mu",0.205950413223141,0.205950413223141,"exact-1e-9",4.9960036108132e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P3_0","page lo",0.110329772432968,0.110329772432968,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P3_0","page hi",0.301571054013313,0.301571054013313,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P3_0","hook tau2PM",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P3_0","hook tau2",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P3_0","hook mu",0.205950413223141,0.205950413223141,"exact-1e-9",4.9960036108132e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P3_0","hook sd",0.0487869376909045,0.0487869376909045,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P3_0","hook lo",0.110329772432968,0.110329772432968,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P3_0","hook hi",0.301571054013313,0.301571054013313,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P3_0","hook pLess",0.451462440336903,0.451462440336903,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P3_0","hook pInside",0.000695304934096149,0.000695304934096144,"exact-1e-9",5.31259064517897e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P3_PM","page k",5,5,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k5z_P3_PM","page mu",0.205950413223141,0.205950413223141,"exact-1e-9",4.9960036108132e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P3_PM","page lo",0.110329772432968,0.110329772432968,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P3_PM","page hi",0.301571054013313,0.301571054013313,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P3_PM","hook tau2PM",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P3_PM","hook tau2",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P3_PM","hook mu",0.205950413223141,0.205950413223141,"exact-1e-9",4.9960036108132e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P3_PM","hook sd",0.0487869376909045,0.0487869376909045,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P3_PM","hook lo",0.110329772432968,0.110329772432968,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P3_PM","hook hi",0.301571054013313,0.301571054013313,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P3_PM","hook pLess",0.451462440336903,0.451462440336903,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P3_PM","hook pInside",0.000695304934096149,0.000695304934096144,"exact-1e-9",5.31259064517897e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P3_manual","page k",5,5,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k5z_P3_manual","page mu",0.222039232516138,0.222039232516138,"exact-1e-9",2.4980018054066e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P3_manual","page lo",0.0380144470654299,0.0380144470654299,"exact-1e-9",6.93889390390723e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P3_manual","page hi",0.406064017966847,0.406064017966847,"exact-1e-9",3.88578058618805e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P3_manual","hook tau2PM",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P3_manual","hook tau2",0.04,0.04,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P3_manual","hook mu",0.222039232516138,0.222039232516138,"exact-1e-9",2.4980018054066e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P3_manual","hook sd",0.0938919219446237,0.0938919219446237,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P3_manual","hook lo",0.0380144470654299,0.0380144470654299,"exact-1e-9",6.93889390390723e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P3_manual","hook hi",0.406064017966847,0.406064017966847,"exact-1e-9",3.88578058618805e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P3_manual","hook pLess",0.407209226506398,0.407209226506398,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k5z_P3_manual","hook pInside",0.0315709707181021,0.0315709707181022,"exact-1e-9",6.24500451351651e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P1_0","page k",6,6,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k6_P1_0","page mu",0.20336473635127,0.20336473635127,"exact-1e-9",2.4980018054066e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P1_0","page lo",0.11738119550449,0.11738119550449,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P1_0","page hi",0.289348277198051,0.289348277198051,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P1_0","hook tau2PM",0.0178141135177038,0.0178141135177039,"exact-1e-9",6.93889390390723e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P1_0","hook tau2",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P1_0","hook mu",0.20336473635127,0.20336473635127,"exact-1e-9",2.4980018054066e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P1_0","hook sd",0.0438699596140582,0.0438699596140582,"exact-1e-9",3.46944695195361e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P1_0","hook lo",0.11738119550449,0.11738119550449,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P1_0","hook hi",0.289348277198051,0.289348277198051,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P1_0","hook pLess",1.77929224067983e-06,1.77929224065875e-06,"exact-1e-9",2.10811677495018e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P1_0","hook pInside",0.00923242894720739,0.00923242894720737,"exact-1e-9",1.56125112837913e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P1_PM","page k",6,6,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k6_P1_PM","page mu",0.237494109879457,0.237494109879457,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P1_PM","page lo",0.0952975877622907,0.0952975877622907,"exact-1e-9",4.16333634234434e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P1_PM","page hi",0.379690631996623,0.379690631996623,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P1_PM","hook tau2PM",0.0178141135177038,0.0178141135177039,"exact-1e-9",6.93889390390723e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P1_PM","hook tau2",0.0178141135177038,0.0178141135177039,"exact-1e-9",6.93889390390723e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P1_PM","hook mu",0.237494109879457,0.237494109879457,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P1_PM","hook sd",0.0725505791120624,0.0725505791120625,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P1_PM","hook lo",0.0952975877622907,0.0952975877622907,"exact-1e-9",4.16333634234434e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P1_PM","hook hi",0.379690631996623,0.379690631996623,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P1_PM","hook pLess",0.000531127414883754,0.00053112741488375,"exact-1e-9",3.68628738645072e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P1_PM","hook pInside",0.0290347308136824,0.0290347308136825,"exact-1e-9",5.89805981832114e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P1_manual","page k",6,6,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k6_P1_manual","page mu",0.250078037450095,0.250078037450095,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P1_manual","page lo",0.0633928696358605,0.0633928696358605,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P1_manual","page hi",0.436763205264329,0.436763205264329,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P1_manual","hook tau2PM",0.0178141135177038,0.0178141135177039,"exact-1e-9",6.93889390390723e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P1_manual","hook tau2",0.04,0.04,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P1_manual","hook mu",0.250078037450095,0.250078037450095,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P1_manual","hook sd",0.0952492848270596,0.0952492848270596,"exact-1e-9",1.38777878078145e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P1_manual","hook lo",0.0633928696358605,0.0633928696358605,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P1_manual","hook hi",0.436763205264329,0.436763205264329,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P1_manual","hook pLess",0.00432595168003923,0.00432595168003925,"exact-1e-9",2.16840434497101e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P1_manual","hook pInside",0.0574363123558916,0.0574363123558916,"exact-1e-9",4.16333634234434e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P2_0","page k",6,6,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k6_P2_0","page mu",0.20375684212634,0.20375684212634,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P2_0","page lo",0.117690449139232,0.117690449139232,"exact-1e-9",2.4980018054066e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P2_0","page hi",0.289823235113449,0.289823235113449,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P2_0","hook tau2PM",0.0178141135177038,0.0178141135177039,"exact-1e-9",6.93889390390723e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P2_0","hook tau2",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P2_0","hook mu",0.20375684212634,0.20375684212634,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P2_0","hook sd",0.0439122318909884,0.0439122318909884,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P2_0","hook lo",0.117690449139232,0.117690449139232,"exact-1e-9",2.4980018054066e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P2_0","hook hi",0.289823235113449,0.289823235113449,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P2_0","hook pLess",1.74126164475569e-06,1.74126164473467e-06,"exact-1e-9",2.10182755531682e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P2_0","hook pInside",0.00906815873648828,0.0090681587364883,"exact-1e-9",2.08166817117217e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P2_PM","page k",6,6,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k6_P2_PM","page mu",0.238750669016319,0.238750669016319,"exact-1e-9",1.38777878078145e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P2_PM","page lo",0.0961784689091542,0.0961784689091542,"exact-1e-9",1.38777878078145e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P2_PM","page hi",0.381322869123484,0.381322869123484,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P2_PM","hook tau2PM",0.0178141135177038,0.0178141135177039,"exact-1e-9",6.93889390390723e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P2_PM","hook tau2",0.0178141135177038,0.0178141135177039,"exact-1e-9",6.93889390390723e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P2_PM","hook mu",0.238750669016319,0.238750669016319,"exact-1e-9",1.38777878078145e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P2_PM","hook sd",0.07274225507803,0.07274225507803,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P2_PM","hook lo",0.0961784689091542,0.0961784689091542,"exact-1e-9",1.38777878078145e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P2_PM","hook hi",0.381322869123484,0.381322869123484,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P2_PM","hook pLess",0.000515102062895754,0.000515102062895751,"exact-1e-9",2.81892564846231e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P2_PM","hook pInside",0.028230939053398,0.028230939053398,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P2_manual","page k",6,6,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k6_P2_manual","page mu",0.25236739305558,0.25236739305558,"exact-1e-9",2.77555756156289e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P2_manual","page lo",0.0648296612736339,0.064829661273634,"exact-1e-9",6.93889390390723e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P2_manual","page hi",0.439905124837527,0.439905124837527,"exact-1e-9",3.88578058618805e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P2_manual","hook tau2PM",0.0178141135177038,0.0178141135177039,"exact-1e-9",6.93889390390723e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P2_manual","hook tau2",0.04,0.04,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P2_manual","hook mu",0.25236739305558,0.25236739305558,"exact-1e-9",2.77555756156289e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P2_manual","hook sd",0.0956842744362754,0.0956842744362754,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P2_manual","hook lo",0.0648296612736339,0.064829661273634,"exact-1e-9",6.93889390390723e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P2_manual","hook hi",0.439905124837527,0.439905124837527,"exact-1e-9",3.88578058618805e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P2_manual","hook pLess",0.00417596593509699,0.00417596593509701,"exact-1e-9",1.47451495458029e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P2_manual","hook pInside",0.055532284916861,0.055532284916861,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P3_0","page k",6,6,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k6_P3_0","page mu",0.208183108587651,0.208183108587651,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P3_0","page lo",0.124119100465923,0.124119100465924,"exact-1e-9",5.13478148889135e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P3_0","page hi",0.292247116709378,0.292247116709378,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P3_0","hook tau2PM",0.0178141135177038,0.0178141135177039,"exact-1e-9",6.93889390390723e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P3_0","hook tau2",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P3_0","hook mu",0.208183108587651,0.208183108587651,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P3_0","hook sd",0.0428905881867287,0.0428905881867287,"exact-1e-9",4.16333634234434e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P3_0","hook lo",0.124119100465923,0.124119100465924,"exact-1e-9",5.13478148889135e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P3_0","hook hi",0.292247116709378,0.292247116709378,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P3_0","hook pLess",0.424344940628418,0.424344940628417,"exact-1e-9",9.43689570931383e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P3_0","hook pInside",0.000112983836524753,0.000112983836524775,"exact-1e-9",2.15485181781494e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P3_PM","page k",6,6,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k6_P3_PM","page mu",0.245906593639583,0.245906593639583,"exact-1e-9",8.32667268468867e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P3_PM","page lo",0.111921370175789,0.111921370175789,"exact-1e-9",1.2490009027033e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P3_PM","page hi",0.379891817103377,0.379891817103377,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P3_PM","hook tau2PM",0.0178141135177038,0.0178141135177039,"exact-1e-9",6.93889390390723e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P3_PM","hook tau2",0.0178141135177038,0.0178141135177039,"exact-1e-9",6.93889390390723e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P3_PM","hook mu",0.245906593639583,0.245906593639583,"exact-1e-9",8.32667268468867e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P3_PM","hook sd",0.0683610640402846,0.0683610640402846,"exact-1e-9",1.38777878078145e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P3_PM","hook lo",0.111921370175789,0.111921370175789,"exact-1e-9",1.2490009027033e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P3_PM","hook hi",0.379891817103377,0.379891817103377,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P3_PM","hook pLess",0.25094106602982,0.25094106602982,"exact-1e-9",3.88578058618805e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P3_PM","hook pInside",0.00207252561138233,0.00207252561138233,"exact-1e-9",2.60208521396521e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P3_manual","page k",6,6,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k6_P3_manual","page mu",0.261239424451246,0.261239424451246,"exact-1e-9",1.66533453693773e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P3_manual","page lo",0.0920657258964771,0.0920657258964772,"exact-1e-9",9.71445146547012e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P3_manual","page hi",0.430413123006015,0.430413123006015,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P3_manual","hook tau2PM",0.0178141135177038,0.0178141135177039,"exact-1e-9",6.93889390390723e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P3_manual","hook tau2",0.04,0.04,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P3_manual","hook mu",0.261239424451246,0.261239424451246,"exact-1e-9",1.66533453693773e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P3_manual","hook sd",0.0863146975603579,0.0863146975603579,"exact-1e-9",1.38777878078145e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P3_manual","hook lo",0.0920657258964771,0.0920657258964772,"exact-1e-9",9.71445146547012e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P3_manual","hook hi",0.430413123006015,0.430413123006015,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P3_manual","hook pLess",0.239010192679332,0.239010192679332,"exact-1e-9",1.38777878078145e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k6_P3_manual","hook pInside",0.0070406546223398,0.00704065462233978,"exact-1e-9",2.16840434497101e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P1_0","page k",10,10,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k10_P1_0","page mu",0.176156544511077,0.176156544511077,"exact-1e-9",8.32667268468867e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P1_0","page lo",0.0949787727127457,0.0949787727127457,"exact-1e-9",1.38777878078145e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P1_0","page hi",0.257334316309409,0.257334316309408,"exact-1e-9",4.9960036108132e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P1_0","hook tau2PM",0.00329428149144384,0.00329428149144385,"exact-1e-9",6.50521303491303e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P1_0","hook tau2",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P1_0","hook mu",0.176156544511077,0.176156544511077,"exact-1e-9",8.32667268468867e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P1_0","hook sd",0.0414179915746673,0.0414179915746673,"exact-1e-9",3.46944695195361e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P1_0","hook lo",0.0949787727127457,0.0949787727127457,"exact-1e-9",1.38777878078145e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P1_0","hook hi",0.257334316309409,0.257334316309408,"exact-1e-9",4.9960036108132e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P1_0","hook pLess",1.05396532186892e-05,1.05396532186754e-05,"exact-1e-9",1.38320480286627e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P1_0","hook pInside",0.0329773816914776,0.0329773816914776,"exact-1e-9",2.08166817117217e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P1_PM","page k",10,10,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k10_P1_PM","page mu",0.182710145216678,0.182710145216678,"exact-1e-9",2.4980018054066e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P1_PM","page lo",0.0921907026536083,0.0921907026536083,"exact-1e-9",4.16333634234434e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P1_PM","page hi",0.273229587779747,0.273229587779747,"exact-1e-9",2.77555756156289e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P1_PM","hook tau2PM",0.00329428149144384,0.00329428149144385,"exact-1e-9",6.50521303491303e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P1_PM","hook tau2",0.00329428149144384,0.00329428149144385,"exact-1e-9",6.50521303491303e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P1_PM","hook mu",0.182710145216678,0.182710145216678,"exact-1e-9",2.4980018054066e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P1_PM","hook sd",0.0461842377089963,0.0461842377089963,"exact-1e-9",4.16333634234434e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P1_PM","hook lo",0.0921907026536083,0.0921907026536083,"exact-1e-9",4.16333634234434e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P1_PM","hook hi",0.273229587779747,0.273229587779747,"exact-1e-9",2.77555756156289e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P1_PM","hook pLess",3.8089285731388e-05,3.80892857313955e-05,"exact-1e-9",7.54198136235229e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P1_PM","hook pInside",0.0366567671737406,0.0366567671737407,"exact-1e-9",9.0205620750794e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P1_manual","page k",10,10,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k10_P1_manual","page mu",0.210894322441653,0.210894322441653,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P1_manual","page lo",0.0575928067262339,0.057592806726234,"exact-1e-9",1.2490009027033e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P1_manual","page hi",0.364195838157071,0.364195838157071,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P1_manual","hook tau2PM",0.00329428149144384,0.00329428149144385,"exact-1e-9",6.50521303491303e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P1_manual","hook tau2",0.04,0.04,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P1_manual","hook mu",0.210894322441653,0.210894322441653,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P1_manual","hook sd",0.078216496284953,0.078216496284953,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P1_manual","hook lo",0.0575928067262339,0.057592806726234,"exact-1e-9",1.2490009027033e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P1_manual","hook hi",0.364195838157071,0.364195838157071,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P1_manual","hook pLess",0.00350583428638312,0.00350583428638311,"exact-1e-9",5.20417042793042e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P1_manual","hook pInside",0.0780912771309757,0.0780912771309756,"exact-1e-9",1.2490009027033e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P2_0","page k",10,10,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k10_P2_0","page mu",0.176459221216016,0.176459221216016,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P2_0","page lo",0.0952117384820506,0.0952117384820507,"exact-1e-9",6.93889390390723e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P2_0","page hi",0.257706703949982,0.257706703949982,"exact-1e-9",2.77555756156289e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P2_0","hook tau2PM",0.00329428149144384,0.00329428149144385,"exact-1e-9",6.50521303491303e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P2_0","hook tau2",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P2_0","hook mu",0.176459221216016,0.176459221216016,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P2_0","hook sd",0.0414535590321228,0.0414535590321228,"exact-1e-9",4.16333634234434e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P2_0","hook lo",0.0952117384820506,0.0952117384820507,"exact-1e-9",6.93889390390723e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P2_0","hook hi",0.257706703949982,0.257706703949982,"exact-1e-9",2.77555756156289e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P2_0","hook pLess",1.03690085374513e-05,1.03690085374373e-05,"exact-1e-9",1.40438062654763e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P2_0","hook pInside",0.0325584343548794,0.0325584343548794,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P2_PM","page k",10,10,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k10_P2_PM","page mu",0.183100656898875,0.183100656898875,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P2_PM","page lo",0.0924845310568166,0.0924845310568166,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P2_PM","page hi",0.273716782740934,0.273716782740934,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P2_PM","hook tau2PM",0.00329428149144384,0.00329428149144385,"exact-1e-9",6.50521303491303e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P2_PM","hook tau2",0.00329428149144384,0.00329428149144385,"exact-1e-9",6.50521303491303e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P2_PM","hook mu",0.183100656898875,0.183100656898875,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P2_PM","hook sd",0.0462335668189962,0.0462335668189962,"exact-1e-9",1.38777878078145e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P2_PM","hook lo",0.0924845310568166,0.0924845310568166,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P2_PM","hook hi",0.273716782740934,0.273716782740934,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P2_PM","hook pLess",3.74215192104994e-05,3.74215192105065e-05,"exact-1e-9",7.07441917546792e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P2_PM","hook pInside",0.0361353083528875,0.0361353083528875,"exact-1e-9",2.08166817117217e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P2_manual","page k",10,10,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k10_P2_manual","page mu",0.212192347273955,0.212192347273955,"exact-1e-9",3.88578058618805e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P2_manual","page lo",0.0584197806478038,0.0584197806478038,"exact-1e-9",4.16333634234434e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P2_manual","page hi",0.365964913900107,0.365964913900107,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P2_manual","hook tau2PM",0.00329428149144384,0.00329428149144385,"exact-1e-9",6.50521303491303e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P2_manual","hook tau2",0.04,0.04,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P2_manual","hook mu",0.212192347273955,0.212192347273955,"exact-1e-9",3.88578058618805e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P2_manual","hook sd",0.0784568327985055,0.0784568327985055,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P2_manual","hook lo",0.0584197806478038,0.0584197806478038,"exact-1e-9",4.16333634234434e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P2_manual","hook hi",0.365964913900107,0.365964913900107,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P2_manual","hook pLess",0.00341959685705179,0.0034195968570518,"exact-1e-9",7.37257477290143e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P2_manual","hook pInside",0.0763256194597295,0.0763256194597294,"exact-1e-9",6.93889390390723e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P3_0","page k",10,10,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k10_P3_0","page mu",0.181547945440883,0.181547945440883,"exact-1e-9",3.60822483003176e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P3_0","page lo",0.101991359725641,0.101991359725641,"exact-1e-9",4.85722573273506e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P3_0","page hi",0.261104531156125,0.261104531156125,"exact-1e-9",1.66533453693773e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P3_0","hook tau2PM",0.00329428149144384,0.00329428149144385,"exact-1e-9",6.50521303491303e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P3_0","hook tau2",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P3_0","hook mu",0.181547945440883,0.181547945440883,"exact-1e-9",3.60822483003176e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P3_0","hook sd",0.0405908406188962,0.0405908406188962,"exact-1e-9",3.46944695195361e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P3_0","hook lo",0.101991359725641,0.101991359725641,"exact-1e-9",4.85722573273506e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P3_0","hook hi",0.261104531156125,0.261104531156125,"exact-1e-9",1.66533453693773e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P3_0","hook pLess",0.675296682240912,0.675296682240912,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P3_0","hook pInside",0.00059590887401002,0.000595908874010013,"exact-1e-9",6.83047368665868e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P3_PM","page k",10,10,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k10_P3_PM","page mu",0.18903073582147,0.18903073582147,"exact-1e-9",4.16333634234434e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P3_PM","page lo",0.100742888546245,0.100742888546245,"exact-1e-9",1.38777878078145e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P3_PM","page hi",0.277318583096694,0.277318583096694,"exact-1e-9",1.66533453693773e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P3_PM","hook tau2PM",0.00329428149144384,0.00329428149144385,"exact-1e-9",6.50521303491303e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P3_PM","hook tau2",0.00329428149144384,0.00329428149144385,"exact-1e-9",6.50521303491303e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P3_PM","hook mu",0.18903073582147,0.18903073582147,"exact-1e-9",4.16333634234434e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P3_PM","hook sd",0.0450456477627282,0.0450456477627282,"exact-1e-9",2.08166817117217e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P3_PM","hook lo",0.100742888546245,0.100742888546245,"exact-1e-9",1.38777878078145e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P3_PM","hook hi",0.277318583096694,0.277318583096694,"exact-1e-9",1.66533453693773e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P3_PM","hook pLess",0.596196536896138,0.596196536896138,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P3_PM","hook pInside",0.00101278468238104,0.00101278468238103,"exact-1e-9",1.14925430283463e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P3_manual","page k",10,10,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k10_P3_manual","page mu",0.223902838707743,0.223902838707743,"exact-1e-9",1.38777878078145e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P3_manual","page lo",0.0807508571033947,0.0807508571033947,"exact-1e-9",4.16333634234434e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P3_manual","page hi",0.367054820312092,0.367054820312092,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P3_manual","hook tau2PM",0.00329428149144384,0.00329428149144385,"exact-1e-9",6.50521303491303e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P3_manual","hook tau2",0.04,0.04,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P3_manual","hook mu",0.223902838707743,0.223902838707743,"exact-1e-9",1.38777878078145e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P3_manual","hook sd",0.0730380673999691,0.0730380673999691,"exact-1e-9",1.38777878078145e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P3_manual","hook lo",0.0807508571033947,0.0807508571033947,"exact-1e-9",4.16333634234434e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P3_manual","hook hi",0.367054820312092,0.367054820312092,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P3_manual","hook pLess",0.371733546847526,0.371733546847526,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k10_P3_manual","hook pInside",0.00854474398849882,0.00854474398849881,"exact-1e-9",1.04083408558608e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P1_0","page k",4,4,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k4s_P1_0","page mu",1.12778973363909,1.12778973363909,"exact-1e-9",2.22044604925031e-16,1.12778973363909e-09,TRUE,NA
+"bayesian-ma","A_k4s_P1_0","page lo",0.638845700275693,0.638845700275693,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P1_0","page hi",1.61673376700249,1.61673376700249,"exact-1e-9",3.33066907387547e-15,1.61673376700249e-09,TRUE,NA
+"bayesian-ma","A_k4s_P1_0","hook tau2PM",0.55762758050546,0.55762758050546,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P1_0","hook tau2",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P1_0","hook mu",1.12778973363909,1.12778973363909,"exact-1e-9",2.22044604925031e-16,1.12778973363909e-09,TRUE,NA
+"bayesian-ma","A_k4s_P1_0","hook sd",0.249465825505022,0.249465825505022,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P1_0","hook lo",0.638845700275693,0.638845700275693,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P1_0","hook hi",1.61673376700249,1.61673376700249,"exact-1e-9",3.33066907387547e-15,1.61673376700249e-09,TRUE,NA
+"bayesian-ma","A_k4s_P1_0","hook pLess",3.08004851669293e-06,3.08004851667149e-06,"exact-1e-9",2.14396744444272e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P1_0","hook pInside",1.85177074540265e-05,1.85177074540363e-05,"exact-1e-9",9.79508900204873e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P1_PM","page k",4,4,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k4s_P1_PM","page mu",1.15949399578806,1.15949399578806,"exact-1e-9",1.99840144432528e-15,1.15949399578806e-09,TRUE,NA
+"bayesian-ma","A_k4s_P1_PM","page lo",0.33682015271386,0.33682015271386,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P1_PM","page hi",1.98216783886226,1.98216783886226,"exact-1e-9",3.77475828372553e-15,1.98216783886226e-09,TRUE,NA
+"bayesian-ma","A_k4s_P1_PM","hook tau2PM",0.55762758050546,0.55762758050546,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P1_PM","hook tau2",0.55762758050546,0.55762758050546,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P1_PM","hook mu",1.15949399578806,1.15949399578806,"exact-1e-9",1.99840144432528e-15,1.15949399578806e-09,TRUE,NA
+"bayesian-ma","A_k4s_P1_PM","hook sd",0.419739265396377,0.419739265396377,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P1_PM","hook lo",0.33682015271386,0.33682015271386,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P1_PM","hook hi",1.98216783886226,1.98216783886226,"exact-1e-9",3.77475828372553e-15,1.98216783886226e-09,TRUE,NA
+"bayesian-ma","A_k4s_P1_PM","hook pLess",0.00286877593667434,0.00286877593667434,"exact-1e-9",4.77048955893622e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P1_PM","hook pInside",0.00445157807057207,0.00445157807057211,"exact-1e-9",3.81639164714898e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P1_manual","page k",4,4,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k4s_P1_manual","page mu",1.15451809353618,1.15451809353618,"exact-1e-9",4.44089209850063e-15,1.15451809353618e-09,TRUE,NA
+"bayesian-ma","A_k4s_P1_manual","page lo",0.627582619286031,0.627582619286031,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P1_manual","page hi",1.68145356778632,1.68145356778632,"exact-1e-9",4.44089209850063e-16,1.68145356778632e-09,TRUE,NA
+"bayesian-ma","A_k4s_P1_manual","hook tau2PM",0.55762758050546,0.55762758050546,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P1_manual","hook tau2",0.04,0.04,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P1_manual","hook mu",1.15451809353618,1.15451809353618,"exact-1e-9",4.44089209850063e-15,1.15451809353618e-09,TRUE,NA
+"bayesian-ma","A_k4s_P1_manual","hook sd",0.268849569893398,0.268849569893398,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P1_manual","hook lo",0.627582619286031,0.627582619286031,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P1_manual","hook hi",1.68145356778632,1.68145356778632,"exact-1e-9",4.44089209850063e-16,1.68145356778632e-09,TRUE,NA
+"bayesian-ma","A_k4s_P1_manual","hook pLess",8.76265286676917e-06,8.76265286675333e-06,"exact-1e-9",1.58395161136554e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P1_manual","hook pInside",4.23136966479057e-05,4.23136966479364e-05,"exact-1e-9",3.07168027992299e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P2_0","page k",4,4,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k4s_P2_0","page mu",1.20262547898369,1.20262547898369,"exact-1e-9",1.77635683940025e-15,1.20262547898369e-09,TRUE,NA
+"bayesian-ma","A_k4s_P2_0","page lo",0.697719768444026,0.697719768444025,"exact-1e-9",7.7715611723761e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P2_0","page hi",1.70753118952336,1.70753118952336,"exact-1e-9",1.99840144432528e-15,1.70753118952336e-09,TRUE,NA
+"bayesian-ma","A_k4s_P2_0","hook tau2PM",0.55762758050546,0.55762758050546,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P2_0","hook tau2",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P2_0","hook mu",1.20262547898369,1.20262547898369,"exact-1e-9",1.77635683940025e-15,1.20262547898369e-09,TRUE,NA
+"bayesian-ma","A_k4s_P2_0","hook sd",0.257609687995442,0.257609687995442,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P2_0","hook lo",0.697719768444026,0.697719768444025,"exact-1e-9",7.7715611723761e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P2_0","hook hi",1.70753118952336,1.70753118952336,"exact-1e-9",1.99840144432528e-15,1.70753118952336e-09,TRUE,NA
+"bayesian-ma","A_k4s_P2_0","hook pLess",1.51776052296774e-06,1.51776052294708e-06,"exact-1e-9",2.06637922647423e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P2_0","hook pInside",9.12212571051604e-06,9.12212571051259e-06,"exact-1e-9",3.447424095325e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P2_PM","page k",4,4,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k4s_P2_PM","page mu",1.40743205869521,1.40743205869521,"exact-1e-9",3.10862446895044e-15,1.40743205869521e-09,TRUE,NA
+"bayesian-ma","A_k4s_P2_PM","page lo",0.501058647802755,0.501058647802755,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P2_PM","page hi",2.31380546958767,2.31380546958767,"exact-1e-9",1.33226762955019e-15,2.31380546958767e-09,TRUE,NA
+"bayesian-ma","A_k4s_P2_PM","hook tau2PM",0.55762758050546,0.55762758050546,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P2_PM","hook tau2",0.55762758050546,0.55762758050546,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P2_PM","hook mu",1.40743205869521,1.40743205869521,"exact-1e-9",3.10862446895044e-15,1.40743205869521e-09,TRUE,NA
+"bayesian-ma","A_k4s_P2_PM","hook sd",0.462443911236031,0.462443911236031,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P2_PM","hook lo",0.501058647802755,0.501058647802755,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P2_PM","hook hi",2.31380546958767,2.31380546958767,"exact-1e-9",1.33226762955019e-15,2.31380546958767e-09,TRUE,NA
+"bayesian-ma","A_k4s_P2_PM","hook pLess",0.00116935153749675,0.00116935153749673,"exact-1e-9",2.40692882291782e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P2_PM","hook pInside",0.00179004584253992,0.00179004584253992,"exact-1e-9",4.77048955893622e-18,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P2_manual","page k",4,4,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k4s_P2_manual","page mu",1.24445868593081,1.24445868593081,"exact-1e-9",3.77475828372553e-15,1.24445868593081e-09,TRUE,NA
+"bayesian-ma","A_k4s_P2_manual","page lo",0.697383134320121,0.697383134320121,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P2_manual","page hi",1.79153423754149,1.79153423754149,"exact-1e-9",1.77635683940025e-15,1.79153423754149e-09,TRUE,NA
+"bayesian-ma","A_k4s_P2_manual","hook tau2PM",0.55762758050546,0.55762758050546,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P2_manual","hook tau2",0.04,0.04,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P2_manual","hook mu",1.24445868593081,1.24445868593081,"exact-1e-9",3.77475828372553e-15,1.24445868593081e-09,TRUE,NA
+"bayesian-ma","A_k4s_P2_manual","hook sd",0.27912530838625,0.27912530838625,"exact-1e-9",1.66533453693773e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P2_manual","hook lo",0.697383134320121,0.697383134320121,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P2_manual","hook hi",1.79153423754149,1.79153423754149,"exact-1e-9",1.77635683940025e-15,1.79153423754149e-09,TRUE,NA
+"bayesian-ma","A_k4s_P2_manual","hook pLess",4.12824289419582e-06,4.12824289417501e-06,"exact-1e-9",2.08065173163546e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P2_manual","hook pInside",1.99133319796189e-05,1.99133319796329e-05,"exact-1e-9",1.3989596156852e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P3_0","page k",4,4,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k4s_P3_0","page mu",0.639453318430696,0.639453318430696,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P3_0","page lo",0.329821175302279,0.329821175302279,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P3_0","page hi",0.949085461559112,0.949085461559112,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P3_0","hook tau2PM",0.55762758050546,0.55762758050546,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P3_0","hook tau2",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P3_0","hook mu",0.639453318430696,0.639453318430696,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P3_0","hook sd",0.157978486120539,0.157978486120539,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P3_0","hook lo",0.329821175302279,0.329821175302279,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P3_0","hook hi",0.949085461559112,0.949085461559112,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P3_0","hook pLess",0.00270350939827199,0.00270350939827199,"exact-1e-9",4.33680868994202e-19,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P3_0","hook pInside",8.88965967727464e-05,8.88965967727855e-05,"exact-1e-9",3.91125933724146e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P3_PM","page k",4,4,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k4s_P3_PM","page mu",0.474500395885992,0.474500395885992,"exact-1e-9",4.9960036108132e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P3_PM","page lo",0.11471331797126,0.11471331797126,"exact-1e-9",1.66533453693773e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P3_PM","page hi",0.834287473800723,0.834287473800723,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P3_PM","hook tau2PM",0.55762758050546,0.55762758050546,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P3_PM","hook tau2",0.55762758050546,0.55762758050546,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P3_PM","hook mu",0.474500395885992,0.474500395885992,"exact-1e-9",4.9960036108132e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P3_PM","hook sd",0.183568208779695,0.183568208779695,"exact-1e-9",5.55111512312578e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P3_PM","hook lo",0.11471331797126,0.11471331797126,"exact-1e-9",1.66533453693773e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P3_PM","hook hi",0.834287473800723,0.834287473800723,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P3_PM","hook pLess",0.067410371192861,0.067410371192861,"exact-1e-9",4.16333634234434e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P3_PM","hook pInside",0.00823859485604397,0.00823859485604399,"exact-1e-9",2.08166817117217e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P3_manual","page k",4,4,"exact",0,0,TRUE,NA
+"bayesian-ma","A_k4s_P3_manual","page mu",0.62039895103392,0.620398951033919,"exact-1e-9",5.55111512312578e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P3_manual","page lo",0.301758557489395,0.301758557489395,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P3_manual","page hi",0.939039344578444,0.939039344578444,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P3_manual","hook tau2PM",0.55762758050546,0.55762758050546,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P3_manual","hook tau2",0.04,0.04,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P3_manual","hook mu",0.62039895103392,0.620398951033919,"exact-1e-9",5.55111512312578e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P3_manual","hook sd",0.162574616706184,0.162574616706184,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P3_manual","hook lo",0.301758557489395,0.301758557489395,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P3_manual","hook hi",0.939039344578444,0.939039344578444,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P3_manual","hook pLess",0.00485649356880861,0.00485649356880864,"exact-1e-9",2.94902990916057e-17,1e-09,TRUE,NA
+"bayesian-ma","A_k4s_P3_manual","hook pInside",0.000206643133768105,0.000206643133768128,"exact-1e-9",2.31477163825655e-17,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P1_0","page k",9,9,"exact",0,0,TRUE,NA
+"bayesian-ma","A_lin9_P1_0","page mu",-0.360057946307051,-0.360057946307051,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P1_0","page lo",-0.586776823685146,-0.586776823685146,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P1_0","page hi",-0.133339068928956,-0.133339068928956,"exact-1e-9",1.38777878078145e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P1_0","hook tau2PM",0.138591595483775,0.138591595483779,"exact-1e-9",3.91353616180368e-15,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P1_0","hook tau2",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P1_0","hook mu",-0.360057946307051,-0.360057946307051,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P1_0","hook sd",0.115675022177155,0.115675022177155,"exact-1e-9",3.19189119579733e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P1_0","hook lo",-0.586776823685146,-0.586776823685146,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P1_0","hook hi",-0.133339068928956,-0.133339068928956,"exact-1e-9",1.38777878078145e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P1_0","hook pLess",0.999072977889768,0.999072977889768,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P1_0","hook pInside",0.0122475750047853,0.0122475750047853,"exact-1e-9",4.85722573273506e-17,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P1_PM","page k",9,9,"exact",0,0,TRUE,NA
+"bayesian-ma","A_lin9_P1_PM","page mu",-0.411940678117272,-0.411940678117273,"exact-1e-9",6.66133814775094e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P1_PM","page lo",-0.766238268156363,-0.766238268156367,"exact-1e-9",3.66373598126302e-15,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P1_PM","page hi",-0.0576430880781814,-0.05764308807818,"exact-1e-9",1.36002320516582e-15,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P1_PM","hook tau2PM",0.138591595483775,0.138591595483779,"exact-1e-9",3.91353616180368e-15,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P1_PM","hook tau2",0.138591595483775,0.138591595483779,"exact-1e-9",3.91353616180368e-15,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P1_PM","hook mu",-0.411940678117272,-0.411940678117273,"exact-1e-9",6.66133814775094e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P1_PM","hook sd",0.180767398193918,0.18076739819392,"exact-1e-9",1.55431223447522e-15,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P1_PM","hook lo",-0.766238268156363,-0.766238268156367,"exact-1e-9",3.66373598126302e-15,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P1_PM","hook hi",-0.0576430880781814,-0.05764308807818,"exact-1e-9",1.36002320516582e-15,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P1_PM","hook pLess",0.988661826126902,0.988661826126902,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P1_PM","hook pInside",0.0398928931507442,0.0398928931507447,"exact-1e-9",5.20417042793042e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P1_manual","page k",9,9,"exact",0,0,TRUE,NA
+"bayesian-ma","A_lin9_P1_manual","page mu",-0.378020319489149,-0.378020319489149,"exact-1e-9",1.66533453693773e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P1_manual","page lo",-0.650798031739977,-0.650798031739977,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P1_manual","page hi",-0.105242607238322,-0.105242607238322,"exact-1e-9",3.7470027081099e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P1_manual","hook tau2PM",0.138591595483775,0.138591595483779,"exact-1e-9",3.91353616180368e-15,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P1_manual","hook tau2",0.04,0.04,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P1_manual","hook mu",-0.378020319489149,-0.378020319489149,"exact-1e-9",1.66533453693773e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P1_manual","hook sd",0.139174859539493,0.139174859539493,"exact-1e-9",2.4980018054066e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P1_manual","hook lo",-0.650798031739977,-0.650798031739977,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P1_manual","hook hi",-0.105242607238322,-0.105242607238322,"exact-1e-9",3.7470027081099e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P1_manual","hook pLess",0.996697738261517,0.996697738261517,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P1_manual","hook pInside",0.0225815876229567,0.0225815876229567,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P2_0","page k",9,9,"exact",0,0,TRUE,NA
+"bayesian-ma","A_lin9_P2_0","page mu",-0.3649406229087,-0.3649406229087,"exact-1e-9",3.88578058618805e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P2_0","page lo",-0.593191569312576,-0.593191569312576,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P2_0","page hi",-0.136689676504825,-0.136689676504825,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P2_0","hook tau2PM",0.138591595483775,0.138591595483779,"exact-1e-9",3.91353616180368e-15,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P2_0","hook tau2",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P2_0","hook mu",-0.3649406229087,-0.3649406229087,"exact-1e-9",3.88578058618805e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P2_0","hook sd",0.116456704411045,0.116456704411045,"exact-1e-9",1.80411241501588e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P2_0","hook lo",-0.593191569312576,-0.593191569312576,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P2_0","hook hi",-0.136689676504825,-0.136689676504825,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P2_0","hook pLess",0.999136920079497,0.999136920079497,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P2_0","hook pInside",0.0114198422938809,0.0114198422938809,"exact-1e-9",3.29597460435593e-17,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P2_PM","page k",9,9,"exact",0,0,TRUE,NA
+"bayesian-ma","A_lin9_P2_PM","page mu",-0.425854883671138,-0.425854883671139,"exact-1e-9",1.0547118733939e-15,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P2_PM","page lo",-0.786086373711575,-0.786086373711579,"exact-1e-9",4.10782519111308e-15,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P2_PM","page hi",-0.065623393630701,-0.0656233936306997,"exact-1e-9",1.26287869051112e-15,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P2_PM","hook tau2PM",0.138591595483775,0.138591595483779,"exact-1e-9",3.91353616180368e-15,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P2_PM","hook tau2",0.138591595483775,0.138591595483779,"exact-1e-9",3.91353616180368e-15,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P2_PM","hook mu",-0.425854883671138,-0.425854883671139,"exact-1e-9",1.0547118733939e-15,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P2_PM","hook sd",0.18379495382665,0.183794953826652,"exact-1e-9",1.60982338570648e-15,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P2_PM","hook lo",-0.786086373711575,-0.786086373711579,"exact-1e-9",4.10782519111308e-15,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P2_PM","hook hi",-0.065623393630701,-0.0656233936306997,"exact-1e-9",1.26287869051112e-15,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P2_PM","hook pLess",0.98974842688858,0.98974842688858,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P2_PM","hook pInside",0.0360095702836211,0.0360095702836214,"exact-1e-9",3.40005801291454e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P2_manual","page k",9,9,"exact",0,0,TRUE,NA
+"bayesian-ma","A_lin9_P2_manual","page mu",-0.385486304345051,-0.385486304345051,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P2_manual","page lo",-0.660944556048503,-0.660944556048503,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P2_manual","page hi",-0.110028052641599,-0.110028052641599,"exact-1e-9",2.35922392732846e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P2_manual","hook tau2PM",0.138591595483775,0.138591595483779,"exact-1e-9",3.91353616180368e-15,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P2_manual","hook tau2",0.04,0.04,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P2_manual","hook mu",-0.385486304345051,-0.385486304345051,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P2_manual","hook sd",0.14054250684004,0.14054250684004,"exact-1e-9",3.05311331771918e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P2_manual","hook lo",-0.660944556048503,-0.660944556048503,"exact-1e-9",2.22044604925031e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P2_manual","hook hi",-0.110028052641599,-0.110028052641599,"exact-1e-9",2.35922392732846e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P2_manual","hook pLess",0.996954528040902,0.996954528040902,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P2_manual","hook pInside",0.0208356659753646,0.0208356659753646,"exact-1e-9",3.12250225675825e-17,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P3_0","page k",9,9,"exact",0,0,TRUE,NA
+"bayesian-ma","A_lin9_P3_0","page mu",-0.196575074508727,-0.196575074508727,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P3_0","page lo",-0.393823590777349,-0.393823590777348,"exact-1e-9",5.55111512312578e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P3_0","page hi",0.000673441759894589,0.000673441759894589,"exact-1e-9",4.33680868994202e-19,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P3_0","hook tau2PM",0.138591595483775,0.138591595483779,"exact-1e-9",3.91353616180368e-15,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P3_0","hook tau2",0,0,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P3_0","hook mu",-0.196575074508727,-0.196575074508727,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P3_0","hook sd",0.100638847358672,0.100638847358672,"exact-1e-9",2.63677968348475e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P3_0","hook lo",-0.393823590777349,-0.393823590777348,"exact-1e-9",5.55111512312578e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P3_0","hook hi",0.000673441759894589,0.000673441759894589,"exact-1e-9",4.33680868994202e-19,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P3_0","hook pLess",0.999959356984781,0.999959356984781,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P3_0","hook pInside",0.0654937855330996,0.0654937855330997,"exact-1e-9",1.11022302462516e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P3_PM","page k",9,9,"exact",0,0,TRUE,NA
+"bayesian-ma","A_lin9_P3_PM","page mu",-0.0935209779524047,-0.0935209779524027,"exact-1e-9",1.95676808090184e-15,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P3_PM","page lo",-0.358762200190833,-0.358762200190832,"exact-1e-9",5.55111512312578e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P3_PM","page hi",0.171720244286023,0.171720244286026,"exact-1e-9",2.77555756156289e-15,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P3_PM","hook tau2PM",0.138591595483775,0.138591595483779,"exact-1e-9",3.91353616180368e-15,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P3_PM","hook tau2",0.138591595483775,0.138591595483779,"exact-1e-9",3.91353616180368e-15,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P3_PM","hook mu",-0.0935209779524047,-0.0935209779524027,"exact-1e-9",1.95676808090184e-15,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P3_PM","hook sd",0.135329640917189,0.135329640917189,"exact-1e-9",3.05311331771918e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P3_PM","hook lo",-0.358762200190833,-0.358762200190832,"exact-1e-9",5.55111512312578e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P3_PM","hook hi",0.171720244286023,0.171720244286026,"exact-1e-9",2.77555756156289e-15,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P3_PM","hook pLess",0.984956129651361,0.984956129651361,"exact-1e-9",4.44089209850063e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P3_PM","hook pInside",0.229428714336914,0.229428714336915,"exact-1e-9",1.41553435639707e-15,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P3_manual","page k",9,9,"exact",0,0,TRUE,NA
+"bayesian-ma","A_lin9_P3_manual","page mu",-0.158886308081214,-0.158886308081214,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P3_manual","page lo",-0.384263069114736,-0.384263069114736,"exact-1e-9",3.88578058618805e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P3_manual","page hi",0.0664904529523083,0.0664904529523083,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P3_manual","hook tau2PM",0.138591595483775,0.138591595483779,"exact-1e-9",3.91353616180368e-15,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P3_manual","hook tau2",0.04,0.04,"exact-1e-9",0,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P3_manual","hook mu",-0.158886308081214,-0.158886308081214,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P3_manual","hook sd",0.114990256357395,0.114990256357395,"exact-1e-9",8.32667268468867e-17,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P3_manual","hook lo",-0.384263069114736,-0.384263069114736,"exact-1e-9",3.88578058618805e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P3_manual","hook hi",0.0664904529523083,0.0664904529523083,"exact-1e-9",2.77555756156289e-17,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P3_manual","hook pLess",0.999098855549029,0.999098855549029,"exact-1e-9",3.33066907387547e-16,1e-09,TRUE,NA
+"bayesian-ma","A_lin9_P3_manual","hook pInside",0.137197843459833,0.137197843459833,"exact-1e-9",0,1e-09,TRUE,NA
+"bma-tau-priors","B_k1","refuses k < 2",NA,NA,"exact",NA,0,TRUE,NA
+"bma-tau-priors","B_k2","number of models",6,6,"exact",0,0,TRUE,NA
+"bma-tau-priors","B_k2","halfNormal(0.5) weight",0.248912991738551,0.248912991738557,"quad-1e-6",6.02295990859147e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k2","halfNormal(0.5) mean mu",0.3282818493506,0.328281849350596,"quad-1e-6",3.94129173741931e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k2","halfNormal(0.5) sd mu",0.353487815910901,0.353487815910888,"quad-1e-6",1.28230759344206e-14,1e-06,TRUE,NA
+"bma-tau-priors","B_k2","halfNormal(0.5) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k2","halfNormal(1.0) weight",0.208870799549753,0.208870799549751,"quad-1e-6",2.02615701994091e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k2","halfNormal(1.0) mean mu",0.335254588996536,0.335254588996534,"quad-1e-6",2.4980018054066e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k2","halfNormal(1.0) sd mu",0.576174932948897,0.576174932948883,"quad-1e-6",1.38777878078145e-14,1e-06,TRUE,NA
+"bma-tau-priors","B_k2","halfNormal(1.0) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k2","halfCauchy(0.5) weight",0.201567527238223,0.201567527238228,"quad-1e-6",5.24580379135386e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k2","halfCauchy(0.5) mean mu",0.329829092473798,0.329829092473794,"quad-1e-6",3.77475828372553e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k2","halfCauchy(0.5) sd mu (R: infinite)",Inf,Inf,"non-finite expected",NA,0,TRUE,NA
+"bma-tau-priors","B_k2","halfCauchy(0.5) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k2","halfCauchy(1.0) weight",0.164024856598222,0.164024856598221,"quad-1e-6",9.99200722162641e-16,1e-06,TRUE,NA
+"bma-tau-priors","B_k2","halfCauchy(1.0) mean mu",0.335513817704804,0.335513817704802,"quad-1e-6",2.16493489801906e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k2","halfCauchy(1.0) sd mu (R: infinite)",Inf,Inf,"non-finite expected",NA,0,TRUE,NA
+"bma-tau-priors","B_k2","halfCauchy(1.0) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k2","invGamma(0.1, 0.1) weight",0.0690980501507217,0.0690980501507177,"quad-1e-6",4.01068067645838e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k2","invGamma(0.1, 0.1) mean mu",0.343297707388391,0.343297707388394,"quad-1e-6",2.66453525910038e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k2","invGamma(0.1, 0.1) sd mu (R: infinite)",Inf,Inf,"non-finite expected",NA,0,TRUE,NA
+"bma-tau-priors","B_k2","invGamma(0.1, 0.1) tau2 mode",0.0914818858787955,0.0914818841942651,"quad-1e-6",1.68453037630023e-09,1e-06,TRUE,NA
+"bma-tau-priors","B_k2","uniform(5) weight",0.10752577472453,0.107525774724526,"quad-1e-6",3.62210261783957e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k2","uniform(5) mean mu",0.342241512404764,0.342241512404763,"quad-1e-6",1.4432899320127e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k2","uniform(5) sd mu",1.46459965064715,1.46459965064714,"quad-1e-6",1.22124532708767e-14,1.46459965064714e-06,TRUE,NA
+"bma-tau-priors","B_k2","uniform(5) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k2","BMA mean mu",0.333774937694643,0.333774937694641,"quad-1e-6",2.38697950294409e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k2","BMA sd mu (R: infinite)",Inf,Inf,"non-finite expected",NA,0,TRUE,NA
+"bma-tau-priors","B_k2","BMA 95% CrI lower",-1.19639788889897,-1.19639788889891,"quad-1e-6",5.79536418854332e-14,1.19639788889891e-06,TRUE,NA
+"bma-tau-priors","B_k2","BMA 95% CrI upper",1.89419110435544,1.89419110435536,"quad-1e-6",8.03801469828613e-14,1.89419110435536e-06,TRUE,NA
+"bma-tau-priors","B_k2h","number of models",6,6,"exact",0,0,TRUE,NA
+"bma-tau-priors","B_k2h","halfNormal(0.5) weight",0.29180964940912,0.291809649409135,"quad-1e-6",1.48214773787458e-14,1e-06,TRUE,NA
+"bma-tau-priors","B_k2h","halfNormal(0.5) mean mu",0.221552569384333,0.221552569384332,"quad-1e-6",6.66133814775094e-16,1e-06,TRUE,NA
+"bma-tau-priors","B_k2h","halfNormal(0.5) sd mu",0.278042570748776,0.278042570748744,"quad-1e-6",3.23630011678233e-14,1e-06,TRUE,NA
+"bma-tau-priors","B_k2h","halfNormal(0.5) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k2h","halfNormal(1.0) weight",0.198058133585416,0.198058133585411,"quad-1e-6",4.82947015711943e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k2h","halfNormal(1.0) mean mu",0.222307858155439,0.222307858155438,"quad-1e-6",1.02695629777827e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k2h","halfNormal(1.0) sd mu",0.458153785013292,0.458153785013247,"quad-1e-6",4.50195436485501e-14,1e-06,TRUE,NA
+"bma-tau-priors","B_k2h","halfNormal(1.0) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k2h","halfCauchy(0.5) weight",0.228985748912551,0.228985748912564,"quad-1e-6",1.26842980563424e-14,1e-06,TRUE,NA
+"bma-tau-priors","B_k2h","halfCauchy(0.5) mean mu",0.221614059603422,0.221614059603422,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k2h","halfCauchy(0.5) sd mu (R: infinite)",Inf,Inf,"non-finite expected",NA,0,TRUE,NA
+"bma-tau-priors","B_k2h","halfCauchy(0.5) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k2h","halfCauchy(1.0) weight",0.15507615205057,0.155076152050567,"quad-1e-6",2.55351295663786e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k2h","halfCauchy(1.0) mean mu",0.22230103115654,0.222301031156539,"quad-1e-6",1.33226762955019e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k2h","halfCauchy(1.0) sd mu (R: infinite)",Inf,Inf,"non-finite expected",NA,0,TRUE,NA
+"bma-tau-priors","B_k2h","halfCauchy(1.0) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k2h","invGamma(0.1, 0.1) weight",0.0458160810576157,0.0458160810576051,"quad-1e-6",1.05748743095546e-14,1e-06,TRUE,NA
+"bma-tau-priors","B_k2h","invGamma(0.1, 0.1) mean mu",0.22415016677335,0.22415016677335,"quad-1e-6",1.94289029309402e-16,1e-06,TRUE,NA
+"bma-tau-priors","B_k2h","invGamma(0.1, 0.1) sd mu (R: infinite)",Inf,Inf,"non-finite expected",NA,0,TRUE,NA
+"bma-tau-priors","B_k2h","invGamma(0.1, 0.1) tau2 mode",0.0694199253499777,0.069419924616838,"quad-1e-6",7.33139743358535e-10,1e-06,TRUE,NA
+"bma-tau-priors","B_k2h","uniform(5) weight",0.0802542349847275,0.0802542349847191,"quad-1e-6",8.40993941153556e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k2h","uniform(5) mean mu",0.223281077673996,0.223281077673995,"quad-1e-6",8.32667268468867e-16,1e-06,TRUE,NA
+"bma-tau-priors","B_k2h","uniform(5) sd mu",1.25080936323647,1.25080936323639,"quad-1e-6",7.90478793533111e-14,1.25080936323639e-06,TRUE,NA
+"bma-tau-priors","B_k2h","uniform(5) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k2h","BMA mean mu",0.222090041267098,0.222090041267097,"quad-1e-6",8.60422844084496e-16,1e-06,TRUE,NA
+"bma-tau-priors","B_k2h","BMA sd mu (R: infinite)",Inf,Inf,"non-finite expected",NA,0,TRUE,NA
+"bma-tau-priors","B_k2h","BMA 95% CrI lower",-0.829739001811937,-0.829739001811778,"quad-1e-6",1.58650870218935e-13,1e-06,TRUE,NA
+"bma-tau-priors","B_k2h","BMA 95% CrI upper",1.27927462836588,1.2792746283657,"quad-1e-6",1.79412040779425e-13,1.2792746283657e-06,TRUE,NA
+"bma-tau-priors","B_k3","number of models",6,6,"exact",0,0,TRUE,NA
+"bma-tau-priors","B_k3","halfNormal(0.5) weight",0.323488653748406,0.323488653748413,"quad-1e-6",7.49400541621981e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k3","halfNormal(0.5) mean mu",0.216796947370276,0.216796947370272,"quad-1e-6",4.02455846426619e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k3","halfNormal(0.5) sd mu",0.184779834824435,0.184779834824414,"quad-1e-6",2.12607709215717e-14,1e-06,TRUE,NA
+"bma-tau-priors","B_k3","halfNormal(0.5) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k3","halfNormal(1.0) weight",0.193210677279196,0.193210677279192,"quad-1e-6",4.38538094726937e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k3","halfNormal(1.0) mean mu",0.218817613161548,0.218817613161544,"quad-1e-6",3.7470027081099e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k3","halfNormal(1.0) sd mu",0.26012956181738,0.260129561817353,"quad-1e-6",2.72559752545476e-14,1e-06,TRUE,NA
+"bma-tau-priors","B_k3","halfNormal(1.0) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k3","halfCauchy(0.5) weight",0.245091346207872,0.245091346207882,"quad-1e-6",9.85322934354826e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k3","halfCauchy(0.5) mean mu",0.216531133779174,0.216531133779171,"quad-1e-6",3.38618022510673e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k3","halfCauchy(0.5) sd mu",0.222799888634599,0.222799888634571,"quad-1e-6",2.80331313717852e-14,1e-06,TRUE,NA
+"bma-tau-priors","B_k3","halfCauchy(0.5) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k3","halfCauchy(1.0) weight",0.148639630970658,0.148639630970656,"quad-1e-6",2.08166817117217e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k3","halfCauchy(1.0) mean mu",0.218491820845302,0.218491820845299,"quad-1e-6",3.19189119579733e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k3","halfCauchy(1.0) sd mu",0.303421561963119,0.303421561963087,"quad-1e-6",3.24740234702858e-14,1e-06,TRUE,NA
+"bma-tau-priors","B_k3","halfCauchy(1.0) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k3","invGamma(0.1, 0.1) weight",0.032686819602505,0.0326868196024969,"quad-1e-6",8.0629947163402e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k3","invGamma(0.1, 0.1) mean mu",0.227615029093175,0.227615029093175,"quad-1e-6",3.33066907387547e-16,1e-06,TRUE,NA
+"bma-tau-priors","B_k3","invGamma(0.1, 0.1) sd mu",0.686834685371296,0.686834685371311,"quad-1e-6",1.53210777398272e-14,1e-06,TRUE,NA
+"bma-tau-priors","B_k3","invGamma(0.1, 0.1) tau2 mode",0.0624390311134677,0.0624390311031975,"quad-1e-6",1.02702152338097e-11,1e-06,TRUE,NA
+"bma-tau-priors","B_k3","uniform(5) weight",0.0568828721913629,0.0568828721913598,"quad-1e-6",3.13638004456607e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k3","uniform(5) mean mu",0.220723597000692,0.220723597000688,"quad-1e-6",3.63598040564739e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k3","uniform(5) sd mu",0.513845981728785,0.513845981728738,"quad-1e-6",4.70734562441066e-14,1e-06,TRUE,NA
+"bma-tau-priors","B_k3","uniform(5) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k3","BMA mean mu",0.217951106128138,0.217951106128134,"quad-1e-6",3.63598040564739e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k3","BMA sd mu",0.283572619836585,0.283572619836554,"quad-1e-6",3.08086889333481e-14,1e-06,TRUE,NA
+"bma-tau-priors","B_k3","BMA 95% CrI lower",-0.247527095018863,-0.247527095018801,"quad-1e-6",6.178391132039e-14,1e-06,TRUE,NA
+"bma-tau-priors","B_k3","BMA 95% CrI upper",0.707065066622282,0.707065066622231,"quad-1e-6",5.09592368302947e-14,1e-06,TRUE,NA
+"bma-tau-priors","B_k5","number of models",6,6,"exact",0,0,TRUE,NA
+"bma-tau-priors","B_k5","halfNormal(0.5) weight",0.34323622494023,0.343236224940232,"quad-1e-6",1.55431223447522e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k5","halfNormal(0.5) mean mu",0.285164909042645,0.28516490904264,"quad-1e-6",4.82947015711943e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k5","halfNormal(0.5) sd mu",0.108382266511106,0.1083822665111,"quad-1e-6",5.53723733531797e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k5","halfNormal(0.5) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k5","halfNormal(1.0) weight",0.18499927897788,0.184999278977879,"quad-1e-6",9.15933995315754e-16,1e-06,TRUE,NA
+"bma-tau-priors","B_k5","halfNormal(1.0) mean mu",0.286382770024031,0.286382770024026,"quad-1e-6",4.94049245958195e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k5","halfNormal(1.0) sd mu",0.120547944659054,0.120547944659047,"quad-1e-6",6.52256026967279e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k5","halfNormal(1.0) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k5","halfCauchy(0.5) weight",0.259641112479356,0.259641112479359,"quad-1e-6",3.05311331771918e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k5","halfCauchy(0.5) mean mu",0.284528832119124,0.28452883211912,"quad-1e-6",4.32986979603811e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k5","halfCauchy(0.5) sd mu",0.107532015001957,0.10753201500195,"quad-1e-6",7.2025718722557e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k5","halfCauchy(0.5) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k5","halfCauchy(1.0) weight",0.144379905820743,0.144379905820743,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k5","halfCauchy(1.0) mean mu",0.28605042146511,0.286050421465106,"quad-1e-6",4.10782519111308e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k5","halfCauchy(1.0) sd mu",0.118658183342824,0.118658183342818,"quad-1e-6",5.5649929109336e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k5","halfCauchy(1.0) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k5","invGamma(0.1, 0.1) weight",0.0198494233157687,0.019849423315766,"quad-1e-6",2.7373936450914e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k5","invGamma(0.1, 0.1) mean mu",0.30228580077292,0.30228580077292,"quad-1e-6",1.11022302462516e-16,1e-06,TRUE,NA
+"bma-tau-priors","B_k5","invGamma(0.1, 0.1) sd mu",0.18247343732957,0.18247343732957,"quad-1e-6",2.77555756156289e-17,1e-06,TRUE,NA
+"bma-tau-priors","B_k5","invGamma(0.1, 0.1) tau2 mode",0.0498537318973463,0.0498537323589018,"quad-1e-6",4.61555516029222e-10,1e-06,TRUE,NA
+"bma-tau-priors","B_k5","uniform(5) weight",0.0478940544660221,0.0478940544660216,"quad-1e-6",4.85722573273506e-16,1e-06,TRUE,NA
+"bma-tau-priors","B_k5","uniform(5) mean mu",0.286953300665325,0.28695330066532,"quad-1e-6",4.77395900588817e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k5","uniform(5) sd mu",0.134597995957432,0.134597995957425,"quad-1e-6",7.27196081129478e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k5","uniform(5) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k5","BMA mean mu",0.285778404079491,0.285778404079486,"quad-1e-6",4.82947015711943e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k5","BMA sd mu",0.115282504821504,0.115282504821498,"quad-1e-6",6.00908212078366e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k5","BMA 95% CrI lower",0.0727912366070424,0.0727912366070544,"quad-1e-6",1.20320420293751e-14,1e-06,TRUE,NA
+"bma-tau-priors","B_k5","BMA 95% CrI upper",0.52898780209153,0.52898780209152,"quad-1e-6",1.04360964314765e-14,1e-06,TRUE,NA
+"bma-tau-priors","B_k5z","number of models",6,6,"exact",0,0,TRUE,NA
+"bma-tau-priors","B_k5z","halfNormal(0.5) weight",0.352456504865856,0.352456504865858,"quad-1e-6",1.60982338570648e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k5z","halfNormal(0.5) mean mu",0.2,0.2,"quad-1e-6",3.60822483003176e-16,1e-06,TRUE,NA
+"bma-tau-priors","B_k5z","halfNormal(0.5) sd mu",0.0705318969448611,0.070531896944843,"quad-1e-6",1.80966353013901e-14,1e-06,TRUE,NA
+"bma-tau-priors","B_k5z","halfNormal(0.5) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k5z","halfNormal(1.0) weight",0.17939513281245,0.179395132812448,"quad-1e-6",2.24820162486594e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k5z","halfNormal(1.0) mean mu",0.2,0.2,"quad-1e-6",1.66533453693773e-16,1e-06,TRUE,NA
+"bma-tau-priors","B_k5z","halfNormal(1.0) sd mu",0.0735758809848069,0.0735758809847875,"quad-1e-6",1.94289029309402e-14,1e-06,TRUE,NA
+"bma-tau-priors","B_k5z","halfNormal(1.0) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k5z","halfCauchy(0.5) weight",0.276682761813286,0.276682761813292,"quad-1e-6",6.10622663543836e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k5z","halfCauchy(0.5) mean mu",0.2,0.2,"quad-1e-6",2.4980018054066e-16,1e-06,TRUE,NA
+"bma-tau-priors","B_k5z","halfCauchy(0.5) sd mu",0.0697942305808913,0.0697942305808747,"quad-1e-6",1.66533453693773e-14,1e-06,TRUE,NA
+"bma-tau-priors","B_k5z","halfCauchy(0.5) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k5z","halfCauchy(1.0) weight",0.142339644939736,0.142339644939735,"quad-1e-6",7.7715611723761e-16,1e-06,TRUE,NA
+"bma-tau-priors","B_k5z","halfCauchy(1.0) mean mu",0.2,0.2,"quad-1e-6",1.66533453693773e-16,1e-06,TRUE,NA
+"bma-tau-priors","B_k5z","halfCauchy(1.0) sd mu",0.0729399689903539,0.0729399689903352,"quad-1e-6",1.86933801771261e-14,1e-06,TRUE,NA
+"bma-tau-priors","B_k5z","halfCauchy(1.0) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k5z","invGamma(0.1, 0.1) weight",0.00384266387323096,0.00384266387322713,"quad-1e-6",3.82593262626685e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k5z","invGamma(0.1, 0.1) mean mu",0.2,0.2,"quad-1e-6",2.4980018054066e-16,1e-06,TRUE,NA
+"bma-tau-priors","B_k5z","invGamma(0.1, 0.1) sd mu",0.163328971606433,0.163328971606434,"quad-1e-6",5.82867087928207e-16,1e-06,TRUE,NA
+"bma-tau-priors","B_k5z","invGamma(0.1, 0.1) tau2 mode",0.0399513892786102,0.0399513886801071,"quad-1e-6",5.98503052673394e-10,1e-06,TRUE,NA
+"bma-tau-priors","B_k5z","uniform(5) weight",0.0452832916954408,0.0452832916954399,"quad-1e-6",8.88178419700125e-16,1e-06,TRUE,NA
+"bma-tau-priors","B_k5z","uniform(5) mean mu",0.2,0.2,"quad-1e-6",8.32667268468867e-17,1e-06,TRUE,NA
+"bma-tau-priors","B_k5z","uniform(5) sd mu",0.0767172595077793,0.076717259507758,"quad-1e-6",2.12746487093796e-14,1e-06,TRUE,NA
+"bma-tau-priors","B_k5z","uniform(5) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k5z","BMA mean mu",0.2,0.2,"quad-1e-6",2.77555756156289e-17,1e-06,TRUE,NA
+"bma-tau-priors","B_k5z","BMA sd mu",0.0721014167317141,0.0721014167316957,"quad-1e-6",1.84297022087776e-14,1e-06,TRUE,NA
+"bma-tau-priors","B_k5z","BMA 95% CrI lower",0.0619866618940828,0.0619866618941204,"quad-1e-6",3.75810493835615e-14,1e-06,TRUE,NA
+"bma-tau-priors","B_k5z","BMA 95% CrI upper",0.338013338105916,0.338013338105879,"quad-1e-6",3.73590047786365e-14,1e-06,TRUE,NA
+"bma-tau-priors","B_k6","number of models",6,6,"exact",0,0,TRUE,NA
+"bma-tau-priors","B_k6","halfNormal(0.5) weight",0.345080751087494,0.345080751087496,"quad-1e-6",1.55431223447522e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k6","halfNormal(0.5) mean mu",0.239879404581723,0.239879404581717,"quad-1e-6",6.10622663543836e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k6","halfNormal(0.5) sd mu",0.0962278197374235,0.096227819737418,"quad-1e-6",5.55111512312578e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k6","halfNormal(0.5) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k6","halfNormal(1.0) weight",0.183980267887518,0.183980267887517,"quad-1e-6",7.7715611723761e-16,1e-06,TRUE,NA
+"bma-tau-priors","B_k6","halfNormal(1.0) mean mu",0.241145247012147,0.241145247012141,"quad-1e-6",6.07847105982273e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k6","halfNormal(1.0) sd mu",0.102868659948323,0.102868659948317,"quad-1e-6",5.5649929109336e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k6","halfNormal(1.0) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k6","halfCauchy(0.5) weight",0.261458210921401,0.261458210921405,"quad-1e-6",3.5527136788005e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k6","halfCauchy(0.5) mean mu",0.239088708098894,0.239088708098888,"quad-1e-6",6.49480469405717e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k6","halfCauchy(0.5) sd mu",0.0947413393057142,0.0947413393057095,"quad-1e-6",4.73232564246473e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k6","halfCauchy(0.5) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k6","halfCauchy(1.0) weight",0.143953922268632,0.143953922268632,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k6","halfCauchy(1.0) mean mu",0.240782086941988,0.240782086941981,"quad-1e-6",6.57807142090405e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k6","halfCauchy(1.0) sd mu",0.101374088118346,0.10137408811834,"quad-1e-6",6.17561557447743e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k6","halfCauchy(1.0) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k6","invGamma(0.1, 0.1) weight",0.0182496905672982,0.0182496905672951,"quad-1e-6",3.10515502199848e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k6","invGamma(0.1, 0.1) mean mu",0.261716017660848,0.261716017660847,"quad-1e-6",8.32667268468867e-16,1e-06,TRUE,NA
+"bma-tau-priors","B_k6","invGamma(0.1, 0.1) sd mu",0.150660571967809,0.15066057196781,"quad-1e-6",1.11022302462516e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k6","invGamma(0.1, 0.1) tau2 mode",0.0489635742314932,0.048963574296414,"quad-1e-6",6.49207840264232e-11,1e-06,TRUE,NA
+"bma-tau-priors","B_k6","uniform(5) weight",0.0472771572676562,0.0472771572676557,"quad-1e-6",5.13478148889135e-16,1e-06,TRUE,NA
+"bma-tau-priors","B_k6","uniform(5) mean mu",0.241664201389025,0.241664201389019,"quad-1e-6",5.57887069874141e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k6","uniform(5) sd mu",0.107651484822068,0.107651484822062,"quad-1e-6",5.71764857681956e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k6","uniform(5) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k6","BMA mean mu",0.240518396740798,0.240518396740792,"quad-1e-6",5.88418203051333e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k6","BMA sd mu",0.0996975376039959,0.0996975376039902,"quad-1e-6",5.67601521339611e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k6","BMA 95% CrI lower",0.0598651595929841,0.059865159592994,"quad-1e-6",9.88098491916389e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k6","BMA 95% CrI upper",0.456723645634132,0.456723645634122,"quad-1e-6",1.00475183728577e-14,1e-06,TRUE,NA
+"bma-tau-priors","B_k10","number of models",6,6,"exact",0,0,TRUE,NA
+"bma-tau-priors","B_k10","halfNormal(0.5) weight",0.352711060614755,0.352711060614757,"quad-1e-6",1.55431223447522e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k10","halfNormal(0.5) mean mu",0.190334726059983,0.190334726059974,"quad-1e-6",9.10382880192628e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k10","halfNormal(0.5) sd mu",0.0572443493971388,0.0572443493971326,"quad-1e-6",6.22418783180478e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k10","halfNormal(0.5) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k10","halfNormal(1.0) weight",0.179725975860903,0.179725975860901,"quad-1e-6",2.08166817117217e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k10","halfNormal(1.0) mean mu",0.19064098598615,0.190640985986141,"quad-1e-6",8.71525074330748e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k10","halfNormal(1.0) sd mu",0.0578252300156687,0.0578252300156629,"quad-1e-6",5.79397640976254e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k10","halfNormal(1.0) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k10","halfCauchy(0.5) weight",0.275590677381803,0.275590677381808,"quad-1e-6",4.49640324973188e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k10","halfCauchy(0.5) mean mu",0.190033406770067,0.190033406770058,"quad-1e-6",8.52096171399808e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k10","halfCauchy(0.5) sd mu",0.0567641143241188,0.0567641143241113,"quad-1e-6",7.45237205279636e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k10","halfCauchy(0.5) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k10","halfCauchy(1.0) weight",0.142522112937831,0.14252211293783,"quad-1e-6",8.04911692853238e-16,1e-06,TRUE,NA
+"bma-tau-priors","B_k10","halfCauchy(1.0) mean mu",0.190543539647341,0.190543539647333,"quad-1e-6",8.21565038222616e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k10","halfCauchy(1.0) sd mu",0.0576451837480035,0.0576451837479951,"quad-1e-6",8.36136715420821e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k10","halfCauchy(1.0) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k10","invGamma(0.1, 0.1) weight",0.00410517460049827,0.00410517460049577,"quad-1e-6",2.50060389062057e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k10","invGamma(0.1, 0.1) mean mu",0.215458502638597,0.215458502638597,"quad-1e-6",4.16333634234434e-16,1e-06,TRUE,NA
+"bma-tau-priors","B_k10","invGamma(0.1, 0.1) sd mu",0.0920671974912274,0.0920671974912284,"quad-1e-6",9.71445146547012e-16,1e-06,TRUE,NA
+"bma-tau-priors","B_k10","invGamma(0.1, 0.1) tau2 mode",0.0364214018412375,0.0364214023630369,"quad-1e-6",5.21799423114366e-10,1e-06,TRUE,NA
+"bma-tau-priors","B_k10","uniform(5) weight",0.0453449986042089,0.0453449986042083,"quad-1e-6",5.89805981832114e-16,1e-06,TRUE,NA
+"bma-tau-priors","B_k10","uniform(5) mean mu",0.190748259010615,0.190748259010584,"quad-1e-6",3.0891955660195e-14,1e-06,TRUE,NA
+"bma-tau-priors","B_k10","uniform(5) sd mu",0.0580391716532627,0.0580391716532888,"quad-1e-6",2.60971799725951e-14,1e-06,TRUE,NA
+"bma-tau-priors","B_k10","uniform(5) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k10","BMA mean mu",0.190458377831093,0.190458377831083,"quad-1e-6",9.88098491916389e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k10","BMA sd mu",0.0575198632039066,0.0575198632039012,"quad-1e-6",5.43315392675936e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k10","BMA 95% CrI lower",0.0843776463524773,0.0843776463524847,"quad-1e-6",7.42461647718073e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k10","BMA 95% CrI upper",0.312507546012159,0.312507546012136,"quad-1e-6",2.33701946683595e-14,1e-06,TRUE,NA
+"bma-tau-priors","B_k4s","number of models",6,6,"exact",0,0,TRUE,NA
+"bma-tau-priors","B_k4s","halfNormal(0.5) weight",0.207800844723392,0.207800844723396,"quad-1e-6",3.91353616180368e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k4s","halfNormal(0.5) mean mu",1.34659698268635,1.34659698268634,"quad-1e-6",1.08801856413265e-14,1.34659698268634e-06,TRUE,NA
+"bma-tau-priors","B_k4s","halfNormal(0.5) sd mu",0.413518058025866,0.413518058025863,"quad-1e-6",3.21964677141295e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k4s","halfNormal(0.5) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k4s","halfNormal(1.0) weight",0.236580249719796,0.236580249719794,"quad-1e-6",1.97064586870965e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k4s","halfNormal(1.0) mean mu",1.39205445713929,1.39205445713928,"quad-1e-6",6.43929354282591e-15,1.39205445713928e-06,TRUE,NA
+"bma-tau-priors","B_k4s","halfNormal(1.0) sd mu",0.545083482708535,0.545083482708536,"quad-1e-6",6.66133814775094e-16,1e-06,TRUE,NA
+"bma-tau-priors","B_k4s","halfNormal(1.0) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k4s","halfCauchy(0.5) weight",0.181224981899799,0.181224981899802,"quad-1e-6",2.72004641033163e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k4s","halfCauchy(0.5) mean mu",1.36748755814256,1.36748755814256,"quad-1e-6",2.88657986402541e-15,1.36748755814256e-06,TRUE,NA
+"bma-tau-priors","B_k4s","halfCauchy(0.5) sd mu",0.53679395991368,0.536793959913678,"quad-1e-6",2.44249065417534e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k4s","halfCauchy(0.5) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k4s","halfCauchy(1.0) weight",0.175188083667691,0.17518808366769,"quad-1e-6",7.21644966006352e-16,1e-06,TRUE,NA
+"bma-tau-priors","B_k4s","halfCauchy(1.0) mean mu",1.39386215739522,1.39386215739521,"quad-1e-6",6.21724893790088e-15,1.39386215739521e-06,TRUE,NA
+"bma-tau-priors","B_k4s","halfCauchy(1.0) sd mu",0.62517428472577,0.625174284725768,"quad-1e-6",2.1094237467878e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k4s","halfCauchy(1.0) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k4s","invGamma(0.1, 0.1) weight",0.0809747435051318,0.0809747435051295,"quad-1e-6",2.34534613952064e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k4s","invGamma(0.1, 0.1) mean mu",1.4088426241564,1.4088426241564,"quad-1e-6",1.11022302462516e-15,1.4088426241564e-06,TRUE,NA
+"bma-tau-priors","B_k4s","invGamma(0.1, 0.1) sd mu",0.713630685390181,0.713630685390179,"quad-1e-6",1.55431223447522e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k4s","invGamma(0.1, 0.1) tau2 mode",0.194036175410083,0.194036161052335,"quad-1e-6",1.43577476574563e-08,1e-06,TRUE,NA
+"bma-tau-priors","B_k4s","uniform(5) weight",0.11823109648419,0.118231096484188,"quad-1e-6",2.02615701994091e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k4s","uniform(5) mean mu",1.42817092740416,1.42817092740416,"quad-1e-6",2.66453525910038e-15,1.42817092740416e-06,TRUE,NA
+"bma-tau-priors","B_k4s","uniform(5) sd mu",0.875472160746757,0.875472160746756,"quad-1e-6",1.33226762955019e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k4s","uniform(5) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_k4s","BMA mean mu",1.38410241466533,1.38410241466532,"quad-1e-6",8.21565038222616e-15,1.38410241466532e-06,TRUE,NA
+"bma-tau-priors","B_k4s","BMA sd mu",0.599187103868384,0.599187103868382,"quad-1e-6",2.33146835171283e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_k4s","BMA 95% CrI lower",0.287379720141586,0.287379720141597,"quad-1e-6",1.07136521876328e-14,1e-06,TRUE,NA
+"bma-tau-priors","B_k4s","BMA 95% CrI upper",2.61671178773025,2.61671178773025,"quad-1e-6",2.22044604925031e-15,2.61671178773025e-06,TRUE,NA
+"bma-tau-priors","B_lin9","number of models",6,6,"exact",0,0,TRUE,NA
+"bma-tau-priors","B_lin9","halfNormal(0.5) weight",0.337543994696172,0.337543994696177,"quad-1e-6",5.21804821573824e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_lin9","halfNormal(0.5) mean mu",-0.390365098475458,-0.39036509847545,"quad-1e-6",8.27116153345742e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_lin9","halfNormal(0.5) sd mu",0.153202970394556,0.153202970394547,"quad-1e-6",9.43689570931383e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_lin9","halfNormal(0.5) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_lin9","halfNormal(1.0) weight",0.187891984741631,0.187891984741628,"quad-1e-6",3.46944695195361e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_lin9","halfNormal(1.0) mean mu",-0.397601132639129,-0.397601132639119,"quad-1e-6",1.01030295240889e-14,1e-06,TRUE,NA
+"bma-tau-priors","B_lin9","halfNormal(1.0) sd mu",0.166666856654043,0.166666856654032,"quad-1e-6",1.08246744900953e-14,1e-06,TRUE,NA
+"bma-tau-priors","B_lin9","halfNormal(1.0) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_lin9","halfCauchy(0.5) weight",0.25397846084925,0.253978460849258,"quad-1e-6",8.32667268468867e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_lin9","halfCauchy(0.5) mean mu",-0.389332758128506,-0.389332758128498,"quad-1e-6",7.93809462606987e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_lin9","halfCauchy(0.5) sd mu",0.152839223529598,0.152839223529587,"quad-1e-6",1.0769163338864e-14,1e-06,TRUE,NA
+"bma-tau-priors","B_lin9","halfCauchy(0.5) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_lin9","halfCauchy(1.0) weight",0.145443055410386,0.145443055410385,"quad-1e-6",1.0547118733939e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_lin9","halfCauchy(1.0) mean mu",-0.395941760068308,-0.395941760068298,"quad-1e-6",9.93649607039515e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_lin9","halfCauchy(1.0) sd mu",0.164133304277342,0.164133304277331,"quad-1e-6",1.0991207943789e-14,1e-06,TRUE,NA
+"bma-tau-priors","B_lin9","halfCauchy(1.0) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_lin9","invGamma(0.1, 0.1) weight",0.0257137663269273,0.0257137663269191,"quad-1e-6",8.17748646575467e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_lin9","invGamma(0.1, 0.1) mean mu",-0.434904225667948,-0.434904225667948,"quad-1e-6",1.66533453693773e-16,1e-06,TRUE,NA
+"bma-tau-priors","B_lin9","invGamma(0.1, 0.1) sd mu",0.208160010401588,0.208160010401588,"quad-1e-6",4.16333634234434e-16,1e-06,TRUE,NA
+"bma-tau-priors","B_lin9","invGamma(0.1, 0.1) tau2 mode",0.0615405784929906,0.0615405772396309,"quad-1e-6",1.25335974238139e-09,1e-06,TRUE,NA
+"bma-tau-priors","B_lin9","uniform(5) weight",0.0494287379756339,0.0494287379756323,"quad-1e-6",1.60288449180257e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_lin9","uniform(5) mean mu",-0.402181810845647,-0.402181810845637,"quad-1e-6",1.04360964314765e-14,1e-06,TRUE,NA
+"bma-tau-priors","B_lin9","uniform(5) sd mu",0.177204714689696,0.177204714689683,"quad-1e-6",1.28785870856518e-14,1e-06,TRUE,NA
+"bma-tau-priors","B_lin9","uniform(5) tau2 mode",0,0,"quad-1e-6",0,1e-06,TRUE,NA
+"bma-tau-priors","B_lin9","BMA mean mu",-0.394002939673303,-0.394002939673294,"quad-1e-6",9.49240686054509e-15,1e-06,TRUE,NA
+"bma-tau-priors","B_lin9","BMA sd mu",0.160369916066632,0.160369916066621,"quad-1e-6",1.09356967925578e-14,1e-06,TRUE,NA
+"bma-tau-priors","B_lin9","BMA 95% CrI lower",-0.735138853548517,-0.735138853548482,"quad-1e-6",3.50830475781549e-14,1e-06,TRUE,NA
+"bma-tau-priors","B_lin9","BMA 95% CrI upper",-0.103380575315822,-0.103380575315832,"quad-1e-6",1.04638520070921e-14,1e-06,TRUE,NA
+"bayesian-mcmc","C_k1_refusal","refuses k < 3",NA,NA,"exact",NA,0,TRUE,NA
+"bayesian-mcmc","C_k2_refusal","refuses k < 3",NA,NA,"exact",NA,0,TRUE,NA
+"bayesian-mcmc","C_k2h_refusal","refuses k < 3",NA,NA,"exact",NA,0,TRUE,NA
+"bayesian-mcmc","C_k3_0.5","k on every replicate",50,50,"exact",0,0,TRUE,NA
+"bayesian-mcmc","C_k3_0.5","mu_mean",0.21668497335344,0.216796939491571,"monte-carlo",0.000111966138130526,0.000971069190923052,TRUE,0.00024669170281602
+"bayesian-mcmc","C_k3_0.5","mu_sd",0.185677644272799,0.18477981976056,"monte-carlo",0.000897824512238521,0.00280414213082154,TRUE,0.000712848023582418
+"bayesian-mcmc","C_k3_0.5","mu_lo",-0.154313627348156,-0.153552360174919,"monte-carlo",0.000761267173237101,0.00659861292793414,TRUE,0.00167779410267052
+"bayesian-mcmc","C_k3_0.5","mu_hi",0.610992845683453,0.608922667596528,"monte-carlo",0.00207017808692467,0.00694985016718215,TRUE,0.00176711485778083
+"bayesian-mcmc","C_k3_0.5","tau_mean",0.222325828537468,0.221287821246755,"monte-carlo",0.00103800729071274,0.00423692556564486,TRUE,0.00107720944090238
+"bayesian-mcmc","C_k3_0.5","tau_lo",0.0093883747857812,0.00864829493814657,"monte-carlo",0.000740079847634629,0.00168405635433805,TRUE,0.000428006622488345
+"bayesian-mcmc","C_k3_0.5","tau_hi",0.728037941150068,0.723707520192334,"monte-carlo",0.00433042095773362,0.0152447109358009,TRUE,0.00387652452337928
+"bayesian-mcmc","C_k3_0.5","pred_lo",-0.505367115559597,-0.501417334803433,"monte-carlo",0.00394978075616359,0.0123484725127289,TRUE,0.00314000181444864
+"bayesian-mcmc","C_k3_0.5","pred_hi",0.961518295674423,0.957722865759389,"monte-carlo",0.00379542991503445,0.0140806991923974,TRUE,0.00358051260818299
+"bayesian-mcmc","C_k3_1","k on every replicate",50,50,"exact",0,0,TRUE,NA
+"bayesian-mcmc","C_k3_1","mu_mean",0.218586868019094,0.218817597267574,"monte-carlo",0.000230729248480444,0.00112007848128968,TRUE,0.000284585242699472
+"bayesian-mcmc","C_k3_1","mu_sd",0.260849848849143,0.260129487435292,"monte-carlo",0.000720361413851067,0.00448279807993179,TRUE,0.00113973560892487
+"bayesian-mcmc","C_k3_1","mu_lo",-0.301642623496433,-0.298666981275867,"monte-carlo",0.00297564222056573,0.0106553097810913,TRUE,0.00270942510783778
+"bayesian-mcmc","C_k3_1","mu_hi",0.761580854373793,0.759760903996606,"monte-carlo",0.00181995037718718,0.0109040484992022,TRUE,0.00277268016067442
+"bayesian-mcmc","C_k3_1","tau_mean",0.304311510386632,0.30223058098734,"monte-carlo",0.00208092939929194,0.00590839140445246,TRUE,0.00150226855816174
+"bayesian-mcmc","C_k3_1","tau_lo",0.0114035315168597,0.0103277025483205,"monte-carlo",0.00107582896853918,0.00209357059535624,TRUE,0.000532147405836035
+"bayesian-mcmc","C_k3_1","tau_hi",1.16484582219924,1.161456356884,"monte-carlo",0.00338946531523598,0.0254399080433762,TRUE,0.00646915474873051
+"bayesian-mcmc","C_k3_1","pred_lo",-0.812407747558381,-0.805867251420465,"monte-carlo",0.00654049613791607,0.0196970240675787,TRUE,0.00500876201553516
+"bayesian-mcmc","C_k3_1","pred_hi",1.27274730525068,1.26727051074474,"monte-carlo",0.00547679450593708,0.022499593608538,TRUE,0.00572139645993427
+"bayesian-mcmc","C_k3_2","k on every replicate",50,50,"exact",0,0,TRUE,NA
+"bayesian-mcmc","C_k3_2","mu_mean",0.219649979067429,0.219935580161317,"monte-carlo",0.000285601093887644,0.00123197375347584,TRUE,0.000313040568866877
+"bayesian-mcmc","C_k3_2","mu_sd",0.367045040118608,0.367324644915274,"monte-carlo",0.000279604796666055,0.00978458128193434,TRUE,0.00248799606117041
+"bayesian-mcmc","C_k3_2","mu_lo",-0.478175383144871,-0.476499544239282,"monte-carlo",0.00167583890558864,0.0156507190175026,TRUE,0.003979773679181
+"bayesian-mcmc","C_k3_2","mu_hi",0.940459497291344,0.940248741856884,"monte-carlo",0.000210755434460252,0.0203170907131584,TRUE,0.0051664469498561
+"bayesian-mcmc","C_k3_2","tau_mean",0.393242194413348,0.391902850831758,"monte-carlo",0.0013393435815901,0.00837940277446576,TRUE,0.00213065466530766
+"bayesian-mcmc","C_k3_2","tau_lo",0.0122252164132984,0.0113516977208652,"monte-carlo",0.000873518692433222,0.00200749381995733,TRUE,0.000510257806109789
+"bayesian-mcmc","C_k3_2","tau_hi",1.7849393483794,1.7903643208294,"monte-carlo",0.00542497244999596,0.0497259009721966,TRUE,0.012645000616087
+"bayesian-mcmc","C_k3_2","pred_lo",-1.1726814201131,-1.16966962693077,"monte-carlo",0.00301179318232814,0.0360964742157388,TRUE,0.00917915157543591
+"bayesian-mcmc","C_k3_2","pred_hi",1.63831329242448,1.63352472491773,"monte-carlo",0.00478856750675449,0.0368472676743961,TRUE,0.00936996279726142
+"bayesian-mcmc","C_k5_0.5","k on every replicate",50,50,"exact",0,0,TRUE,NA
+"bayesian-mcmc","C_k5_0.5","mu_mean",0.285347746399119,0.285164905477824,"monte-carlo",0.000182840921295169,0.000888265157230014,TRUE,0.000225634371789628
+"bayesian-mcmc","C_k5_0.5","mu_sd",0.108575568309205,0.108382263725221,"monte-carlo",0.000193304583984089,0.00117215342237788,TRUE,0.000297828067037464
+"bayesian-mcmc","C_k5_0.5","mu_lo",0.0812140527576477,0.0817020596905078,"monte-carlo",0.000488006932860066,0.00237145385432604,TRUE,0.000602814008776075
+"bayesian-mcmc","C_k5_0.5","mu_hi",0.518591038713245,0.51771612895429,"monte-carlo",0.0008749097589551,0.00327363112730243,TRUE,0.000832240579370166
+"bayesian-mcmc","C_k5_0.5","tau_mean",0.173157484347328,0.172609743177482,"monte-carlo",0.000547741169845684,0.00235858541510501,TRUE,0.000599541523458817
+"bayesian-mcmc","C_k5_0.5","tau_lo",0.01680280722607,0.0157485370258672,"monte-carlo",0.00105427020020276,0.00310730097068692,TRUE,0.000789942287713162
+"bayesian-mcmc","C_k5_0.5","tau_hi",0.484079515966792,0.483321449420267,"monte-carlo",0.00075806654652455,0.00789531609595111,TRUE,0.00200754987221584
+"bayesian-mcmc","C_k5_0.5","pred_lo",-0.189699442048559,-0.18907167579179,"monte-carlo",0.000627766256768525,0.00632447532203228,TRUE,0.00160808003130466
+"bayesian-mcmc","C_k5_0.5","pred_hi",0.791266044721525,0.791389688220352,"monte-carlo",0.000123643498827208,0.00678705395319487,TRUE,0.00172571525905498
+"bayesian-mcmc","C_k5_1","k on every replicate",50,50,"exact",0,0,TRUE,NA
+"bayesian-mcmc","C_k5_1","mu_mean",0.286521337127875,0.286382765558454,"monte-carlo",0.000138571569421042,0.000794334577843139,TRUE,0.000201747524550005
+"bayesian-mcmc","C_k5_1","mu_sd",0.120574634894831,0.120547938727763,"monte-carlo",2.66961670684907e-05,0.00198961776597119,TRUE,0.000505711868316141
+"bayesian-mcmc","C_k5_1","mu_lo",0.0634834576017229,0.0636928930963705,"monte-carlo",0.000209435494647608,0.00359421851627633,TRUE,0.000913766979370622
+"bayesian-mcmc","C_k5_1","mu_hi",0.540203128742811,0.540275472799563,"monte-carlo",7.23440567518274e-05,0.00432582985958345,TRUE,0.00109981808765107
+"bayesian-mcmc","C_k5_1","tau_mean",0.190168799542012,0.189522997326676,"monte-carlo",0.000645802215335806,0.00300085087447084,TRUE,0.000762871687238277
+"bayesian-mcmc","C_k5_1","tau_lo",0.0177033273132415,0.0168984689316662,"monte-carlo",0.000804858381575263,0.00367114167201703,TRUE,0.000933328784294658
+"bayesian-mcmc","C_k5_1","tau_hi",0.578902811821336,0.576671572395327,"monte-carlo",0.00223123942600856,0.0147837875720745,TRUE,0.00375931023544054
+"bayesian-mcmc","C_k5_1","pred_lo",-0.242733260349131,-0.241148097333513,"monte-carlo",0.00158516301561767,0.00972472251013125,TRUE,0.00247277378374654
+"bayesian-mcmc","C_k5_1","pred_hi",0.849387130986894,0.847492530313587,"monte-carlo",0.00189460067330727,0.00999608162496306,TRUE,0.00254178127593255
+"bayesian-mcmc","C_k5_2","k on every replicate",50,50,"exact",0,0,TRUE,NA
+"bayesian-mcmc","C_k5_2","mu_mean",0.286898244092814,0.286789935479582,"monte-carlo",0.000108308613232133,0.000764854459973197,TRUE,0.000194250636137713
+"bayesian-mcmc","C_k5_2","mu_sd",0.128451599720367,0.128418509565224,"monte-carlo",3.30901551428009e-05,0.00256498154123932,TRUE,0.000652028719513621
+"bayesian-mcmc","C_k5_2","mu_lo",0.0545592663674726,0.0551656817786122,"monte-carlo",0.000606415411139566,0.00378657659988741,TRUE,0.000962684256241658
+"bayesian-mcmc","C_k5_2","mu_hi",0.550765942149442,0.550535995156548,"monte-carlo",0.000229946992893915,0.00477665420095327,TRUE,0.00121446416185286
+"bayesian-mcmc","C_k5_2","tau_mean",0.198680653065336,0.197569994718527,"monte-carlo",0.00111065834680935,0.00333873728422342,TRUE,0.000848797283639231
+"bayesian-mcmc","C_k5_2","tau_lo",0.0190043460797464,0.0172711000741205,"monte-carlo",0.00173324600562588,0.00380047069439092,TRUE,0.000966217568982882
+"bayesian-mcmc","C_k5_2","tau_hi",0.627452937387166,0.626201390292723,"monte-carlo",0.00125154709444308,0.0171299050410914,TRUE,0.0043559354234722
+"bayesian-mcmc","C_k5_2","pred_lo",-0.269966625171513,-0.265104960001989,"monte-carlo",0.00486166516952402,0.0101832932356858,TRUE,0.00258938978826163
+"bayesian-mcmc","C_k5_2","pred_hi",0.876960666459643,0.872986402607212,"monte-carlo",0.00397426385243138,0.0117356505429856,TRUE,0.0029841592244008
+"bayesian-mcmc","C_k5z_0.5","k on every replicate",50,50,"exact",0,0,TRUE,NA
+"bayesian-mcmc","C_k5z_0.5","mu_mean",0.199873738967402,0.19999999900505,"monte-carlo",0.000126260037647596,0.000925522986734943,TRUE,0.000235109157186177
+"bayesian-mcmc","C_k5z_0.5","mu_sd",0.0702591337987413,0.0705318963481005,"monte-carlo",0.000272762549359234,0.000922095925747403,TRUE,0.000234237644598641
+"bayesian-mcmc","C_k5z_0.5","mu_lo",0.0634956439479241,0.0635436991290134,"monte-carlo",4.80551810893015e-05,0.00215330769414847,TRUE,0.000547338741423471
+"bayesian-mcmc","C_k5z_0.5","mu_hi",0.336149772747521,0.3364562977458,"monte-carlo",0.000306524998278823,0.00213655173526405,TRUE,0.000543077647402353
+"bayesian-mcmc","C_k5z_0.5","tau_mean",0.0734825626348311,0.0735211477586087,"monte-carlo",3.8585123777593e-05,0.00179423322569395,TRUE,0.000456024953819811
+"bayesian-mcmc","C_k5z_0.5","tau_lo",0.00253898112069298,0.00233345729573153,"monte-carlo",0.000205523824961454,0.000554113693890121,TRUE,0.000140658584226119
+"bayesian-mcmc","C_k5z_0.5","tau_hi",0.271847525293216,0.270710979169615,"monte-carlo",0.00113654612360087,0.00653082026844501,TRUE,0.00166055421219231
+"bayesian-mcmc","C_k5z_0.5","pred_lo",-0.0492797870858523,-0.0496237363108079,"monte-carlo",0.000343949224955606,0.00510228794523037,TRUE,0.00129727386617264
+"bayesian-mcmc","C_k5z_0.5","pred_hi",0.450902137877506,0.449623732382926,"monte-carlo",0.00127840549458014,0.00496828628885901,TRUE,0.00126319681569033
+"bayesian-mcmc","C_k5z_1","k on every replicate",50,50,"exact",0,0,TRUE,NA
+"bayesian-mcmc","C_k5z_1","mu_mean",0.19984678521267,0.199999998917318,"monte-carlo",0.000153213704648492,0.000930339774131635,TRUE,0.000236334081651475
+"bayesian-mcmc","C_k5z_1","mu_sd",0.0731760879968859,0.073575879752157,"monte-carlo",0.000399791755271106,0.00118193837504775,TRUE,0.00030031641184698
+"bayesian-mcmc","C_k5z_1","mu_lo",0.0605790210019621,0.060167943876214,"monte-carlo",0.000411077125748061,0.0019256150363875,TRUE,0.000489435769153718
+"bayesian-mcmc","C_k5z_1","mu_hi",0.339098164308566,0.339832052563808,"monte-carlo",0.000733888255241955,0.00240561552441582,TRUE,0.000611501430914971
+"bayesian-mcmc","C_k5z_1","tau_mean",0.076935950631818,0.0772174680736487,"monte-carlo",0.000281517441830706,0.00199352401073388,TRUE,0.000506705238872736
+"bayesian-mcmc","C_k5z_1","tau_lo",0.00261650001791998,0.00237540652171433,"monte-carlo",0.000241093496205652,0.000563675327760663,TRUE,0.000143090138349575
+"bayesian-mcmc","C_k5z_1","tau_hi",0.296155118946113,0.293996369512516,"monte-carlo",0.0021587494335974,0.00707044012776466,TRUE,0.00179778127106039
+"bayesian-mcmc","C_k5z_1","pred_lo",-0.0608730133791365,-0.0609281272682705,"monte-carlo",5.51138891339703e-05,0.00541072148801559,TRUE,0.00137570950415313
+"bayesian-mcmc","C_k5z_1","pred_hi",0.462097416509295,0.460928122805037,"monte-carlo",0.00116929370425811,0.00556075585059843,TRUE,0.00141386372318493
+"bayesian-mcmc","C_k5z_2","k on every replicate",50,50,"exact",0,0,TRUE,NA
+"bayesian-mcmc","C_k5z_2","mu_mean",0.199744975021164,0.199999998863668,"monte-carlo",0.000255023842503976,0.00095310579472454,TRUE,0.000242123553617968
+"bayesian-mcmc","C_k5z_2","mu_sd",0.0750850656103335,0.075376784691883,"monte-carlo",0.000291719081549499,0.00143874225458875,TRUE,0.00036562246107162
+"bayesian-mcmc","C_k5z_2","mu_lo",0.0593237994035872,0.0589357410487733,"monte-carlo",0.000388058354813918,0.00201951394715928,TRUE,0.000513314562963074
+"bayesian-mcmc","C_k5z_2","mu_hi",0.34071901731236,0.341064255189294,"monte-carlo",0.000345237876933913,0.00241811360860387,TRUE,0.000614679733760931
+"bayesian-mcmc","C_k5z_2","tau_mean",0.0785367260024611,0.0787046792753731,"monte-carlo",0.000167953272911997,0.00191305698588238,TRUE,0.00048624221668123
+"bayesian-mcmc","C_k5z_2","tau_lo",0.00269549565159198,0.00238763725845037,"monte-carlo",0.000307858393141613,0.000586661553549958,TRUE,0.000148935609202927
+"bayesian-mcmc","C_k5z_2","tau_hi",0.303521877963181,0.302770684586148,"monte-carlo",0.000751193377033221,0.00782695397696956,TRUE,0.00199016516636447
+"bayesian-mcmc","C_k5z_2","pred_lo",-0.0641288159263434,-0.0649319487204116,"monte-carlo",0.000803132794068198,0.00561469410744491,TRUE,0.00142758039468928
+"bayesian-mcmc","C_k5z_2","pred_hi",0.466415427973453,0.46493194401375,"monte-carlo",0.00148348395970271,0.00544764531022967,TRUE,0.00138509935042564
+"bayesian-mcmc","C_k6_0.5","k on every replicate",50,50,"exact",0,0,TRUE,NA
+"bayesian-mcmc","C_k6_0.5","mu_mean",0.23971759923177,0.239879402166159,"monte-carlo",0.000161802934389332,0.000894100749060374,TRUE,0.000227118381486092
+"bayesian-mcmc","C_k6_0.5","mu_sd",0.0959189822522211,0.0962278179797037,"monte-carlo",0.000308835727482637,0.00106290373694708,TRUE,0.000270045522056941
+"bayesian-mcmc","C_k6_0.5","mu_lo",0.0645978900943921,0.0644036304391572,"monte-carlo",0.000194259655234938,0.00193160053059682,TRUE,0.000490957899505357
+"bayesian-mcmc","C_k6_0.5","mu_hi",0.448818303359681,0.449781937210716,"monte-carlo",0.00096363385103504,0.00278839538818905,TRUE,0.000708843576487136
+"bayesian-mcmc","C_k6_0.5","tau_mean",0.164513156653774,0.164975620844446,"monte-carlo",0.000462464190671835,0.00288560396886036,TRUE,0.000733564029954291
+"bayesian-mcmc","C_k6_0.5","tau_lo",0.0145986565585185,0.0133132943826472,"monte-carlo",0.00128536217587133,0.0038032697848267,TRUE,0.000966929386647434
+"bayesian-mcmc","C_k6_0.5","tau_hi",0.438136847961497,0.439254172323342,"monte-carlo",0.00111732436184508,0.00741858187371844,TRUE,0.00188631483230972
+"bayesian-mcmc","C_k6_0.5","pred_lo",-0.197403899156787,-0.198369515422485,"monte-carlo",0.000965616265697494,0.00555089938714815,TRUE,0.00141135719295487
+"bayesian-mcmc","C_k6_0.5","pred_hi",0.715178541615629,0.717686556069493,"monte-carlo",0.00250801445386428,0.00760205251054753,TRUE,0.00193297200299364
+"bayesian-mcmc","C_k6_1","k on every replicate",50,50,"exact",0,0,TRUE,NA
+"bayesian-mcmc","C_k6_1","mu_mean",0.240926617957523,0.241145244213882,"monte-carlo",0.000218626256358934,0.000861627248865489,TRUE,0.000218860266359428
+"bayesian-mcmc","C_k6_1","mu_sd",0.102579776476737,0.102868657150773,"monte-carlo",0.000288880674035763,0.00126169626868782,TRUE,0.000320599099699757
+"bayesian-mcmc","C_k6_1","mu_lo",0.0555191406589464,0.0552272781427176,"monte-carlo",0.000291862516228848,0.00223281277428754,TRUE,0.000567557137993069
+"bayesian-mcmc","C_k6_1","mu_hi",0.46313737468342,0.463587282583602,"monte-carlo",0.000449907900181901,0.00314095561929807,TRUE,0.000798500772665828
+"bayesian-mcmc","C_k6_1","tau_mean",0.176149934950456,0.176320901673832,"monte-carlo",0.000170966723376215,0.0031709507980127,TRUE,0.000806128642700895
+"bayesian-mcmc","C_k6_1","tau_lo",0.0151462089869843,0.014167029596403,"monte-carlo",0.000979179390581278,0.00381108013303132,TRUE,0.000968915583215899
+"bayesian-mcmc","C_k6_1","tau_hi",0.490271178992179,0.494283779939854,"monte-carlo",0.00401260094767536,0.00938721373395046,TRUE,0.00238694422077262
+"bayesian-mcmc","C_k6_1","pred_lo",-0.229011735534938,-0.230458656943902,"monte-carlo",0.00144692140896371,0.00689759689527396,TRUE,0.00175382668334404
+"bayesian-mcmc","C_k6_1","pred_hi",0.752501913056201,0.753761010374351,"monte-carlo",0.00125909731814966,0.00857170276641123,TRUE,0.00217955716928203
+"bayesian-mcmc","C_k6_2","k on every replicate",50,50,"exact",0,0,TRUE,NA
+"bayesian-mcmc","C_k6_2","mu_mean",0.241358483544452,0.241525678575436,"monte-carlo",0.000167195030983835,0.000859689604031104,TRUE,0.000218367517070903
+"bayesian-mcmc","C_k6_2","mu_sd",0.105917314364642,0.105965360017124,"monte-carlo",4.80456524820511e-05,0.00179657243874511,TRUE,0.000456619823192262
+"bayesian-mcmc","C_k6_2","mu_lo",0.0515120176294812,0.05171207339729,"monte-carlo",0.000200055767808793,0.00281286596768648,TRUE,0.000715066523243513
+"bayesian-mcmc","C_k6_2","mu_hi",0.468495920485179,0.468618136496234,"monte-carlo",0.000122216011055332,0.00350909456384818,TRUE,0.000892119685578156
+"bayesian-mcmc","C_k6_2","tau_mean",0.180859345283582,0.180560781899826,"monte-carlo",0.000298563383756223,0.00337015851194536,TRUE,0.000856787802505129
+"bayesian-mcmc","C_k6_2","tau_lo",0.0155582120355752,0.0144202790758213,"monte-carlo",0.00113793295975394,0.00388162972915535,TRUE,0.000986856571512063
+"bayesian-mcmc","C_k6_2","tau_hi",0.516767692398005,0.516756842201786,"monte-carlo",1.08501962190477e-05,0.0123398284094604,TRUE,0.00313780359129653
+"bayesian-mcmc","C_k6_2","pred_lo",-0.243159399889941,-0.242322657856407,"monte-carlo",0.000836742033534371,0.00806039116206098,TRUE,0.00204952899033664
+"bayesian-mcmc","C_k6_2","pred_hi",0.76640946751506,0.766933132018998,"monte-carlo",0.000523664503937926,0.00924513952621799,TRUE,0.0023508142946192
+"bayesian-mcmc","C_k10_0.5","k on every replicate",50,50,"exact",0,0,TRUE,NA
+"bayesian-mcmc","C_k10_0.5","mu_mean",0.189962026211341,0.190334725403241,"monte-carlo",0.000372699191900194,0.00117463960942271,TRUE,0.00029846031236733
+"bayesian-mcmc","C_k10_0.5","mu_sd",0.0571256150000698,0.0572443491311536,"monte-carlo",0.000118734131083792,0.000586188042145795,TRUE,0.00014881519373598
+"bayesian-mcmc","C_k10_0.5","mu_lo",0.0847583081771618,0.0846168574133055,"monte-carlo",0.000141450763856299,0.00183324216213429,TRUE,0.000465945051319611
+"bayesian-mcmc","C_k10_0.5","mu_hi",0.31118913188253,0.311674821407919,"monte-carlo",0.000485689525388577,0.00204552848450982,TRUE,0.000519930143147482
+"bayesian-mcmc","C_k10_0.5","tau_mean",0.0885474263060642,0.0889795097405588,"monte-carlo",0.000432083434494593,0.00263247449688559,TRUE,0.000669192394344507
+"bayesian-mcmc","C_k10_0.5","tau_lo",0.0043704716818683,0.00379940228783062,"monte-carlo",0.000571069394037675,0.00115217866418789,TRUE,0.00029274842204169
+"bayesian-mcmc","C_k10_0.5","tau_hi",0.249137266020117,0.248853938588393,"monte-carlo",0.000283327431724295,0.00416121607627733,TRUE,0.00105795627522495
+"bayesian-mcmc","C_k10_0.5","pred_lo",-0.0562069182380809,-0.0568552387322963,"monte-carlo",0.000648320494215412,0.00456918394973226,TRUE,0.0011617038123476
+"bayesian-mcmc","C_k10_0.5","pred_hi",0.466150977656402,0.466773813967817,"monte-carlo",0.000622836311415187,0.0056294953471398,TRUE,0.00143134439735866
+"bayesian-mcmc","C_k10_1","k on every replicate",50,50,"exact",0,0,TRUE,NA
+"bayesian-mcmc","C_k10_1","mu_mean",0.190100470423852,0.190640985313348,"monte-carlo",0.000540514889496052,0.00120276575064868,TRUE,0.000305612880181669
+"bayesian-mcmc","C_k10_1","mu_sd",0.0576806338779907,0.0578252297314805,"monte-carlo",0.000144595853489811,0.00065393397807836,TRUE,0.00016604320226408
+"bayesian-mcmc","C_k10_1","mu_lo",0.0840423084915968,0.0841081812821847,"monte-carlo",6.58727905879231e-05,0.0018502363765902,TRUE,0.000470266734495797
+"bayesian-mcmc","C_k10_1","mu_hi",0.312440355891917,0.313412134013017,"monte-carlo",0.00097177812109972,0.00195945046648728,TRUE,0.000498040227418066
+"bayesian-mcmc","C_k10_1","tau_mean",0.0899930539766663,0.0907885631506217,"monte-carlo",0.000795509173955433,0.00259926794161698,TRUE,0.000660747860964291
+"bayesian-mcmc","C_k10_1","tau_lo",0.0043785198778543,0.00387197862069403,"monte-carlo",0.000506541257160272,0.00109675105189917,TRUE,0.000278653002677305
+"bayesian-mcmc","C_k10_1","tau_hi",0.255624518432538,0.2555628469885,"monte-carlo",6.16714440379029e-05,0.0043626357446792,TRUE,0.00110917794213658
+"bayesian-mcmc","C_k10_1","pred_lo",-0.0599240328038207,-0.0612755797254144,"monte-carlo",0.00135154692159371,0.00520086300946551,TRUE,0.00132234182078754
+"bayesian-mcmc","C_k10_1","pred_hi",0.470683703294869,0.472417685227911,"monte-carlo",0.00173398193304219,0.00545552530030611,TRUE,0.0013871032571452
+"bayesian-mcmc","C_k10_2","k on every replicate",50,50,"exact",0,0,TRUE,NA
+"bayesian-mcmc","C_k10_2","mu_mean",0.190219045174587,0.190721172161094,"monte-carlo",0.000502126986506674,0.00125385721909293,TRUE,0.000318605604275803
+"bayesian-mcmc","C_k10_2","mu_sd",0.0578183557956801,0.0579844873596686,"monte-carlo",0.000166131563988474,0.000613307896585149,TRUE,0.000155711859596897
+"bayesian-mcmc","C_k10_2","mu_lo",0.0839733409629069,0.0839692435359582,"monte-carlo",4.09742694866544e-06,0.0018073955686659,TRUE,0.000459372179802432
+"bayesian-mcmc","C_k10_2","mu_hi",0.312712801890104,0.313876809793783,"monte-carlo",0.00116400790367915,0.00189514960669138,TRUE,0.000481688312787634
+"bayesian-mcmc","C_k10_2","tau_mean",0.0903355574601268,0.0912709153833767,"monte-carlo",0.000935357923249933,0.00251540992190517,TRUE,0.000639422497916938
+"bayesian-mcmc","C_k10_2","tau_lo",0.00433136626529223,0.00389088945362018,"monte-carlo",0.000440476811672054,0.00111499294567192,TRUE,0.000283291974700636
+"bayesian-mcmc","C_k10_2","tau_hi",0.256537990090262,0.257391235525366,"monte-carlo",0.000853245435104066,0.00460518975726975,TRUE,0.00117086020454705
+"bayesian-mcmc","C_k10_2","pred_lo",-0.0610036367637254,-0.0624587622368217,"monte-carlo",0.00145512547309629,0.00481045428167091,TRUE,0.00122305963065608
+"bayesian-mcmc","C_k10_2","pred_hi",0.472422184637649,0.47392395674813,"monte-carlo",0.00150177211048103,0.0054214938042401,TRUE,0.00137844893867756
+"bayesian-mcmc","C_k4s_0.5","k on every replicate",50,50,"exact",0,0,TRUE,NA
+"bayesian-mcmc","C_k4s_0.5","mu_mean",1.34697888944713,1.34659674409461,"monte-carlo",0.000382145352516794,0.00370200100508107,TRUE,0.000941088270886725
+"bayesian-mcmc","C_k4s_0.5","mu_sd",0.413344612800142,0.413517979321687,"monte-carlo",0.000173366521545315,0.0029068296264188,TRUE,0.000738961782666649
+"bayesian-mcmc","C_k4s_0.5","mu_lo",0.566458194626887,0.566811214476179,"monte-carlo",0.000353019849292036,0.0070662494840583,TRUE,0.00179671557694136
+"bayesian-mcmc","C_k4s_0.5","mu_hi",2.21372264870994,2.21672643337131,"monte-carlo",0.00300378466136753,0.00826787379708498,TRUE,0.00210198307165294
+"bayesian-mcmc","C_k4s_0.5","tau_mean",0.54172194665225,0.541916521909555,"monte-carlo",0.000194575257305041,0.00545420377091446,TRUE,0.00138676718798746
+"bayesian-mcmc","C_k4s_0.5","tau_lo",0.0483357309642995,0.0481577931168208,"monte-carlo",0.00017793784747866,0.00858677602243048,TRUE,0.00218339034657409
+"bayesian-mcmc","C_k4s_0.5","tau_hi",1.15968114889741,1.16008949310857,"monte-carlo",0.000408344211158873,0.0101180266728399,TRUE,0.00257275158098106
+"bayesian-mcmc","C_k4s_0.5","pred_lo",-0.116885504857786,-0.122076728747536,"monte-carlo",0.00519122388974981,0.0135018199100766,TRUE,0.00343330175228027
+"bayesian-mcmc","C_k4s_0.5","pred_hi",2.93912638720837,2.9395523932352,"monte-carlo",0.000426006026828851,0.0180558719012901,TRUE,0.00459091852791873
+"bayesian-mcmc","C_k4s_1","k on every replicate",50,50,"exact",0,0,TRUE,NA
+"bayesian-mcmc","C_k4s_1","mu_mean",1.39191013644234,1.39205402597614,"monte-carlo",0.00014388953379707,0.00351084290883578,TRUE,0.000892464594714502
+"bayesian-mcmc","C_k4s_1","mu_sd",0.545513473824659,0.545083277950371,"monte-carlo",0.00043019587428772,0.00411966512686722,TRUE,0.00104738973568374
+"bayesian-mcmc","C_k4s_1","mu_lo",0.344301946763624,0.3434140223635,"monte-carlo",0.000887924400123641,0.0101484152175098,TRUE,0.00258052019650963
+"bayesian-mcmc","C_k4s_1","mu_hi",2.54670087555138,2.54671583581655,"monte-carlo",1.49602651715597e-05,0.0125948481494475,TRUE,0.00320226259332536
+"bayesian-mcmc","C_k4s_1","tau_mean",0.821552586217775,0.821752821108286,"monte-carlo",0.000200234890511242,0.00780005246270354,TRUE,0.00198332402510907
+"bayesian-mcmc","C_k4s_1","tau_lo",0.108259872143688,0.105147236221517,"monte-carlo",0.00311263592217145,0.0135828912802309,TRUE,0.00345391846141826
+"bayesian-mcmc","C_k4s_1","tau_hi",1.86130621690419,1.86250959922392,"monte-carlo",0.00120338231973416,0.0212036109129085,TRUE,0.00539167253761807
+"bayesian-mcmc","C_k4s_1","pred_lo",-0.79883895601918,-0.799273539130296,"monte-carlo",0.000434583111116327,0.0237265258372949,TRUE,0.00603347722386539
+"bayesian-mcmc","C_k4s_1","pred_hi",3.70476720886644,3.70250427017602,"monte-carlo",0.0022629386904196,0.0287648954940613,TRUE,0.00731406351223308
+"bayesian-mcmc","C_k4s_2","k on every replicate",50,50,"exact",0,0,TRUE,NA
+"bayesian-mcmc","C_k4s_2","mu_mean",1.41408652926936,1.41473803194751,"monte-carlo",0.00065150267814551,0.00418322859049768,TRUE,0.00106344865889697
+"bayesian-mcmc","C_k4s_2","mu_sd",0.700264262437908,0.700195159636224,"monte-carlo",6.9102801683818e-05,0.00690092631513499,TRUE,0.00175467336548031
+"bayesian-mcmc","C_k4s_2","mu_lo",0.042874959622626,0.0435049328019855,"monte-carlo",0.000629973179359464,0.0182180325674459,TRUE,0.00463264973918194
+"bayesian-mcmc","C_k4s_2","mu_hi",2.89276564385353,2.89653900800434,"monte-carlo",0.00377336415081286,0.0175346666162988,TRUE,0.00445838529273411
+"bayesian-mcmc","C_k4s_2","tau_mean",1.08809474318977,1.08803286525581,"monte-carlo",6.1877933960508e-05,0.0118458348654373,TRUE,0.00301215706353016
+"bayesian-mcmc","C_k4s_2","tau_lo",0.151895904826044,0.152591540542944,"monte-carlo",0.000695635716899567,0.0209037540332683,TRUE,0.00531563731150433
+"bayesian-mcmc","C_k4s_2","tau_hi",2.80812529279727,2.8106104514368,"monte-carlo",0.00248515863953047,0.0371021880691267,TRUE,0.00943449053359416
+"bayesian-mcmc","C_k4s_2","pred_lo",-1.56200086052012,-1.56570030463942,"monte-carlo",0.0036994441192999,0.0405519043304035,TRUE,0.010312081014455
+"bayesian-mcmc","C_k4s_2","pred_hi",4.5151024524149,4.51120347763405,"monte-carlo",0.00389897478085111,0.0409889474840862,TRUE,0.010422473437588
+"bayesian-mcmc","C_lin9_0.5","k on every replicate",50,50,"exact",0,0,TRUE,NA
+"bayesian-mcmc","C_lin9_0.5","mu_mean",-0.389660437417983,-0.390365088576515,"monte-carlo",0.000704651158531688,0.00320852919606109,TRUE,0.000815684949704969
+"bayesian-mcmc","C_lin9_0.5","mu_sd",0.15252483308045,0.15320296532805,"monte-carlo",0.0006781322475998,0.00237290829598181,TRUE,0.000603183877948363
+"bayesian-mcmc","C_lin9_0.5","mu_lo",-0.712399758772696,-0.712752335248364,"monte-carlo",0.000352576475667665,0.00654951296140007,TRUE,0.00166530782389181
+"bayesian-mcmc","C_lin9_0.5","mu_hi",-0.110047834946841,-0.10713545599363,"monte-carlo",0.00291237895321088,0.00585433567079432,TRUE,0.00148852201192785
+"bayesian-mcmc","C_lin9_0.5","tau_mean",0.188412967008358,0.190101998649399,"monte-carlo",0.00168903164104059,0.00627858504358546,TRUE,0.0015964099864886
+"bayesian-mcmc","C_lin9_0.5","tau_lo",0.00776202324344462,0.00706338047364162,"monte-carlo",0.000698642769802996,0.00252136525676156,TRUE,0.000640936958648513
+"bayesian-mcmc","C_lin9_0.5","tau_hi",0.580779992676244,0.58727305614276,"monte-carlo",0.00649306346651568,0.0131892709613619,TRUE,0.00335381955338845
+"bayesian-mcmc","C_lin9_0.5","pred_lo",-1.02451860590874,-1.03073649477269,"monte-carlo",0.00621788886395325,0.0153211970267448,TRUE,0.00389596736493629
+"bayesian-mcmc","C_lin9_0.5","pred_hi",0.170437639468511,0.172167775324713,"monte-carlo",0.0017301358562023,0.0111174403138507,TRUE,0.0028269463827287
+"bayesian-mcmc","C_lin9_1","k on every replicate",50,50,"exact",0,0,TRUE,NA
+"bayesian-mcmc","C_lin9_1","mu_mean",-0.397831007627694,-0.397601120062651,"monte-carlo",0.00022988756504283,0.00265829377847825,TRUE,0.000675758320364194
+"bayesian-mcmc","C_lin9_1","mu_sd",0.166048360492266,0.16666684720116,"monte-carlo",0.00061848670889425,0.00273439260776019,TRUE,0.000695110496429084
+"bayesian-mcmc","C_lin9_1","mu_lo",-0.757985685445176,-0.758022468887915,"monte-carlo",3.67834427387193e-05,0.00823997017526504,TRUE,0.00209519650866611
+"bayesian-mcmc","C_lin9_1","mu_hi",-0.101496415859307,-0.0995952026121697,"monte-carlo",0.00190121324713693,0.00540610951142564,TRUE,0.00137453666373209
+"bayesian-mcmc","C_lin9_1","tau_mean",0.220270824267371,0.22111550913786,"monte-carlo",0.000844684870489026,0.00704681472376829,TRUE,0.0017917732551414
+"bayesian-mcmc","C_lin9_1","tau_lo",0.00795898008189586,0.00786365852124041,"monte-carlo",9.53215606554533e-05,0.00227907480964947,TRUE,0.00057932172178354
+"bayesian-mcmc","C_lin9_1","tau_hi",0.719997772585337,0.728647501234905,"monte-carlo",0.0086497286495677,0.0175595147914497,TRUE,0.00446518655921997
+"bayesian-mcmc","C_lin9_1","pred_lo",-1.14480714701182,-1.14933832244902,"monte-carlo",0.00453117543720016,0.0192514881903816,TRUE,0.0048954228375
+"bayesian-mcmc","C_lin9_1","pred_hi",0.246364089312734,0.246151548905657,"monte-carlo",0.000212540407076744,0.0146875759681627,TRUE,0.0037348433163571
+"bayesian-mcmc","C_lin9_2","k on every replicate",50,50,"exact",0,0,TRUE,NA
+"bayesian-mcmc","C_lin9_2","mu_mean",-0.400085670910334,-0.400792300565661,"monte-carlo",0.000706629655326585,0.00284853464610415,TRUE,0.000724137182427813
+"bayesian-mcmc","C_lin9_2","mu_sd",0.17315060234191,0.173685677227905,"monte-carlo",0.000535074885995385,0.0032064567954276,TRUE,0.00081515793158505
+"bayesian-mcmc","C_lin9_2","mu_lo",-0.77929241204748,-0.780031625141874,"monte-carlo",0.000739213094393842,0.0103226244975458,TRUE,0.00262482217449281
+"bayesian-mcmc","C_lin9_2","mu_hi",-0.0980233796640541,-0.0961679131325521,"monte-carlo",0.00185546653150197,0.00569972296927649,TRUE,0.00144920350663842
+"bayesian-mcmc","C_lin9_2","tau_mean",0.232097499053112,0.23465513205692,"monte-carlo",0.00255763300380815,0.00804547913719411,TRUE,0.00204573681464313
+"bayesian-mcmc","C_lin9_2","tau_lo",0.0082558353371674,0.00814476285509075,"monte-carlo",0.000111072482076648,0.00222371319997765,TRUE,0.000565243087096068
+"bayesian-mcmc","C_lin9_2","tau_hi",0.791248099243524,0.800204688104751,"monte-carlo",0.00895658886122652,0.0252273425575278,TRUE,0.00641513972360596
+"bayesian-mcmc","C_lin9_2","pred_lo",-1.19488446757199,-1.20322815638173,"monte-carlo",0.00834368880973901,0.0238508510708171,TRUE,0.00606504184744806
+"bayesian-mcmc","C_lin9_2","pred_hi",0.276912277037537,0.278877148682383,"monte-carlo",0.0019648716448461,0.0167822367790657,TRUE,0.00426752227070256

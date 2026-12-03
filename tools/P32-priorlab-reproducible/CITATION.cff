@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "Please cite this validation archive."
+title: "Structured expert elicitation of Bayesian priors in the browser: validation of PriorLab against the R package SHELF"
+type: software
+authors:
+  - family-names: Ahmad
+    given-names: Mahmood
+    orcid: "https://orcid.org/0000-0001-9107-3704"
+version: 1.0.0
+license: MIT
+references:
+  - type: software
+    title: PriorLab
+    authors:
+      - family-names: Ahmad
+        given-names: Mahmood
+    url: https://github.com/mahmood726-cyber/priorlab
+    notes: "isDerivedFrom; app/priorlab.html at master commit 845b010e59c98ea05b434164b9387ea1af13c49b (original) and the head of branch f1000/p32-priorlab (fixed; not yet merged upstream at archive build time)"
+  - type: software
+    title: SHELF
+    authors:
+      - family-names: Oakley
+        given-names: Jeremy
+    version: "1.13.0"
+    doi: 10.32614/CRAN.package.SHELF
+    notes: "reference implementation used as the validation oracle"
+  - type: software
+    title: allmeta
+    authors:
+      - family-names: Ahmad
+        given-names: Mahmood
+    version: "v1.10.0"
+    url: "https://github.com/mahmood726-cyber/allmeta/releases/tag/v1.10.0"
+    notes: "isPartOf series; allmeta release v1.10.0; DOI 10.5281/zenodo.24515927"

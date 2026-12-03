@@ -1,0 +1,11 @@
+{
+  "title": "Robust Bayesian model-averaged meta-analysis in the browser: validation archive (robma-reproducible)",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Pre-registered validation of the allmeta robma web page (four-model effect x heterogeneity Bayesian model averaging) against R closed forms and integrate(), BayesTools 0.3.0 and metaBMA 0.6.9. Validated source: <ALLMETA_RELEASE> (<ALLMETA_RELEASE_DOI>).",
+  "creators": [ {"name": "Ahmad, Mahmood"} ],
+  "related_identifiers": [
+    {"identifier": "<ALLMETA_RELEASE_DOI>", "relation": "isSupplementTo", "scheme": "doi"}
+  ]
+}

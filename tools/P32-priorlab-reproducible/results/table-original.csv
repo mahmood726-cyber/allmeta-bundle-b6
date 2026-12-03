@@ -1,0 +1,23 @@
+"quantity","checks","passed","max_difference","tolerance"
+"Refusal of infeasible input",199,55,NA,0
+"Roulette values",51,0,NA,1e-09
+"Roulette probabilities",51,0,NA,1e-09
+"Families fitted",1647,581,NA,0
+"Best-fitting family",183,24,NA,0
+"Fitted parameters",2428,6,0.768613061588213,1e-06
+"Sum of squares",1214,0,NA,1e-06
+"Fitted quantiles (SHELF parameters)",10926,17,1.18790463845698,1e-09
+"Fitted probabilities (SHELF parameters)",7437,238,8.84990665704742e+29,1e-09
+"Densities (SHELF parameters)",7437,1397,2.77101410960142e-14,1e-09
+"feedback() table, 3 significant digits",18352,337,8.85e+29,0
+"Fitted quantiles (app's own fit)",10926,4,10.4415619957542,1e-06
+"Fitted probabilities (app's own fit)",7437,41,0.442862118093578,1e-06
+"Densities (app's own fit)",7437,45,0.552336734834749,1e-06
+"Exported R code (density)",1647,486,2.59392194211713e-16,1e-09
+"Pool: family used per expert",650,14,NA,0
+"Pooled CDF (SHELF fits)",4526,0,NA,1e-09
+"Pooled quantiles (SHELF fits)",3238,0,NA,1e-09
+"Pooled density (SHELF fits)",130000,120568,2.61400892329548e-14,1e-09
+"Pooled CDF (app's own fits)",4526,0,NA,1e-06
+"Pooled quantiles (app's own fits)",3238,0,NA,1e-06
+"Pooled density (app's own fits)",130000,2459,0.902707150919625,1e-06

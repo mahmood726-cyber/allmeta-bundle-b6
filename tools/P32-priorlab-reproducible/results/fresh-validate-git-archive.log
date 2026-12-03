@@ -1,0 +1,36 @@
+start 2026-10-22T04:43:58; R processes before: 2
+Warning messages:
+1: package 'jsonlite' was built under R version 4.6.1 
+2: package 'SHELF' was built under R version 4.6.1 
+.libPaths():
+[1] "<LANE_RLIB>"
+[2] "<R_HOME>/library"   
+R version 4.6.0 (2026-04-24 ucrt) 
+       R    SHELF jsonlite 
+ "4.6.0" "1.13.0"  "2.0.0" 
+Version check PASS
+Input SHA-256 checks PASS: 50 files
+Warning messages:
+1: package 'SHELF' was built under R version 4.6.1 
+2: package 'jsonlite' was built under R version 4.6.1 
+Warning messages:
+1: In regularize.values(x, y, ties, missing(ties), na.rm = na.rm) :
+  collapsing to unique 'x' values
+2: In regularize.values(x, y, ties, missing(ties), na.rm = na.rm) :
+  collapsing to unique 'x' values
+3: In regularize.values(x, y, ties, missing(ties), na.rm = na.rm) :
+  collapsing to unique 'x' values
+4: In regularize.values(x, y, ties, missing(ties), na.rm = na.rm) :
+  collapsing to unique 'x' values
+corpus: 197 single/roulette/probe configurations, 652 pools (incl. probes), 0 excluded
+Fresh SHELF 1.13.0 refit finished in 226.3 seconds
+Fresh corpus inputs equal data/corpus.json (max relative difference 0)
+Fresh reference equals data/reference.json (max relative difference 0)
+Runtime: 256.5 seconds
+Original page (priorlab master 845b010): 126272/353550 checks pass - matches expected/paper_values.json
+Fixed page (priorlab branch f1000/p32-priorlab): 352108/353550 checks pass - matches expected/paper_values.json
+  fixed page, closed-form and exact checks: 186344/186344; iterative (app's own Nelder-Mead fit) checks: 165764/167206
+  all 1442 failures are iterative checks in 11 configurations (symmetric beta objectives; analysis/tie_diagnostic.R)
+  11 feedback() table cells excluded under PREREG amendment 1 (listed in excluded-fixed.csv)
+VALIDATION PASS: original 126272/353550, fixed 352108/353550 checks pass; every count equals expected/paper_values.json
+exit code: 0; end 2026-10-22T04:48:15

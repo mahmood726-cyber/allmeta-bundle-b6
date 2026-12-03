@@ -1,0 +1,11 @@
+FAIL E03: 30 precise studies - tau integrals find the peak (H0RE, H1RE, inclusion BFs)
+     log marginal H1FE: got -18.467528666564267, R -18.4675566179863
+PASS S03: k = 30 typical SMD standard errors - finishes and matches R
+FAIL E08: H0FE likelihood below the double range is reported on the log scale
+     logMarginal exported
+FAIL quadrature helper: off-centre narrow peak (normal, mean 0.3, SD 0.01, on [-9, 9]) integrates to 1
+     got 3.536750723708514e-194
+FAIL R script: call is valid for RoBMA >= 4 (yi, sei, measure) and carries the page priors
+     The input did not match the regular expression /RoBMA\(yi = y, sei = se, measure = "[A-Z]+"/. Input:
+1/5 passed
+test exit 1 

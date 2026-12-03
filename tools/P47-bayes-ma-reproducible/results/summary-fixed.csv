@@ -1,0 +1,8 @@
+"app","type","checks","passed"
+"bayesian-ma","exact",90,90
+"bayesian-mcmc","exact",24,24
+"bma-tau-priors","exact",10,10
+"bayesian-ma","exact-1e-9",990,990
+"bayesian-mcmc","monte-carlo",189,189
+"bma-tau-priors","non-finite expected",8,8
+"bma-tau-priors","quad-1e-6",244,244

@@ -1,0 +1,42 @@
+{
+  "upload_type": "software",
+  "title": "Bayesian meta-analysis tools in the browser: few-study priors, model averaging, MAP priors, elicitation, reverse-Bayes: validation archive",
+  "description": "Validation archive for bundle B6 of the allmeta paper series (Bayesian meta-analysis tools in the browser). It contains, unchanged, the per-paper validation archives of papers P26, P32, P36, P47 and P56, each at a pinned commit, with SOURCES.json (provenance, commits, verifier results), MANIFEST.sha256 and verify_bundle.py. Each tools/ folder keeps its own licence.",
+  "creators": [
+    {
+      "name": "Woo, Andrew"
+    },
+    {
+      "name": "Ali, Syed Muhammad"
+    },
+    {
+      "name": "Mirera, Idah Mokeira"
+    },
+    {
+      "name": "Bandla, Amogh"
+    },
+    {
+      "name": "McRobb, Jonathon"
+    },
+    {
+      "name": "Kindiki, Agnes"
+    },
+    {
+      "name": "Muhumuza, Christine"
+    },
+    {
+      "name": "Ahmad, Mahmood",
+      "orcid": "0000-0001-9107-3704"
+    }
+  ],
+  "license": "MIT",
+  "version": "1.0.0",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24515927",
+      "relation": "references",
+      "resource_type": "software",
+      "scheme": "doi"
+    }
+  ]
+}

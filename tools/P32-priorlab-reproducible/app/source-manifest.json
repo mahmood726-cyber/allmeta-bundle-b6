@@ -1,0 +1,25 @@
+{
+  "repository": "https://github.com/mahmood726-cyber/priorlab",
+  "original": {
+    "path": "app/priorlab.html",
+    "commit": "845b010e59c98ea05b434164b9387ea1af13c49b",
+    "branch": "master",
+    "git_blob": "607cc01b665889ab30ca2641c69ec12ae9e8b662",
+    "sha256": "dc06bf4d2d7e179d2d304f9f4d0f969bfe5bd45d9fdb71a846e35fc56a4aeff2"
+  },
+  "fixed": {
+    "path": "app/priorlab.html",
+    "commit": "9c8601447229d158c099ae1e078fff8fc8a0fe44",
+    "branch": "f1000/p32-priorlab",
+    "git_blob": "e34e2021f619e326648b20b81374a18c4adb0d35",
+    "sha256": "5c59ecbd6a170b8c428fbf09137fb587626e19517a0c96988db1f553ac19270e",
+    "commits_on_branch": [
+      "b5f6385416e46605fa334d84c7292abce1350afe test: failing SHELF 1.13.0 parity test for the browser page",
+      "36535f0a8ade3753faf5196bb2b1fe78188aa9d3 fix(app): fit priors as SHELF fitdist does; SHELF feedback and linear pool; work offline",
+      "bbb28f080854f55dba7b27d29bba9f91bf9bb32e perf(app): one log per lgamma shift",
+      "4da15715ee4e9054905773b8acd42d39672478b8 test: pooled density must be Inf, not NaN, where an expert density is infinite",
+      "9c8601447229d158c099ae1e078fff8fc8a0fe44 fix(app): compensated sum returns Inf/NaN unchanged"
+    ],
+    "merged_upstream": false
+  }
+}

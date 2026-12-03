@@ -1,0 +1,69 @@
+{
+  "G_MYPAN_pC": {
+    "elicited_values": [0.3, 0.5, 0.78, 0.91],
+    "elicited_probs": [0.05, 0.25, 0.75, 0.95],
+    "limits": [0, 1],
+    "shelf_best": "beta",
+    "app_best": "beta",
+    "ranking_by_ssq": ["beta", "mirrorgamma", "normal", "t", "mirrorlognormal", "gamma", "mirrorlogt", "lognormal", "logt"],
+    "ssq_shelf": {
+      "normal": 0.001388732454,
+      "t": 0.003464532524,
+      "gamma": 0.003725179298,
+      "lognormal": 0.005125976698,
+      "logt": 0.005694344569,
+      "beta": 8.011526099e-06,
+      "mirrorgamma": 0.001330077137,
+      "mirrorlognormal": 0.003596875741,
+      "mirrorlogt": 0.004226722934
+    },
+    "beta_shelf": [3.522772352, 2.048785856],
+    "beta_app": [3.522772352, 2.048785856],
+    "beta_param_max_reldiff": 8.670290427e-16,
+    "beta_mean_shelf": 0.6322777615,
+    "beta_sd_shelf": 0.18809607,
+    "beta_mean_app": 0.6322777615,
+    "beta_sd_app": 0.18809607,
+    "feedback_levels": [0.01, 0.05, 0.1, 0.25, 0.5, 0.75, 0.9, 0.95, 0.99],
+    "beta_q_shelf": [0.1814708843, 0.2960770874, 0.3687447391, 0.5009920454, 0.649078721, 0.779506812, 0.8702089459, 0.9106994022, 0.9610093813],
+    "beta_q_app_own_fit": [0.1814708843, 0.2960770874, 0.3687447391, 0.5009920454, 0.649078721, 0.779506812, 0.8702089459, 0.9106994022, 0.9610093813],
+    "original_page_representable": false,
+    "original_page_note": "judgements at 0.05/0.25/0.75/0.95 cannot be entered: the original page has five fixed probabilities including the median"
+  },
+  "G_MYPAN_pM": {
+    "elicited_values": [0.21, 0.41, 0.74, 0.9],
+    "elicited_probs": [0.05, 0.25, 0.75, 0.95],
+    "limits": [0, 1],
+    "shelf_best": "beta",
+    "app_best": "beta",
+    "ranking_by_ssq": ["beta", "normal", "mirrorgamma", "gamma", "t", "mirrorlognormal", "lognormal", "mirrorlogt", "logt"],
+    "ssq_shelf": {
+      "normal": 0.001170538422,
+      "t": 0.00373130702,
+      "gamma": 0.003597895797,
+      "lognormal": 0.005458668819,
+      "logt": 0.006049385743,
+      "beta": 3.329886884e-05,
+      "mirrorgamma": 0.002481039079,
+      "mirrorlognormal": 0.004948732578,
+      "mirrorlogt": 0.005490968165
+    },
+    "beta_shelf": [2.488748288, 1.873383678],
+    "beta_app": [2.488748288, 1.873383678],
+    "beta_param_max_reldiff": 0,
+    "beta_mean_shelf": 0.5705348457,
+    "beta_sd_shelf": 0.2137648548,
+    "beta_mean_app": 0.5705348457,
+    "beta_sd_app": 0.2137648548,
+    "feedback_levels": [0.01, 0.05, 0.1, 0.25, 0.5, 0.75, 0.9, 0.95, 0.99],
+    "beta_q_shelf": [0.1027542326, 0.2017192752, 0.2722447552, 0.4122044017, 0.5821938139, 0.7394334806, 0.8503708014, 0.8994501814, 0.9587589395],
+    "beta_q_app_own_fit": [0.1027542326, 0.2017192752, 0.2722447552, 0.4122044017, 0.5821938139, 0.7394334806, 0.8503708014, 0.8994501814, 0.9587589395],
+    "original_page_representable": false,
+    "original_page_note": "judgements at 0.05/0.25/0.75/0.95 cannot be entered: the original page has five fixed probabilities including the median"
+  },
+  "published_check": {
+    "beta_from_published_mean_sd": [3.437950139, 2.019113573],
+    "its_quantiles_05_25_75_95": [0.2906188033, 0.497010743, 0.7789529053, 0.9113482233],
+    "reported": [0.3, 0.5, 0.78, 0.91]
+  }
+}

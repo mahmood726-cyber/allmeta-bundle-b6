@@ -1,0 +1,2638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PriorLab - Interactive Bayesian Prior Elicitation Studio</title>
+<style>
+/* ===== CSS Variables ===== */
+:root {
+  --primary: #0f766e;
+  --primary-light: #14b8a6;
+  --primary-dark: #0d5d57;
+  --surface: #ffffff;
+  --surface-alt: #f0fdfa;
+  --text: #1e293b;
+  --text-secondary: #64748b;
+  --border: #e2e8f0;
+  --danger: #ef4444;
+  --warning: #f59e0b;
+  --success: #22c55e;
+  --radius: 8px;
+  --shadow: 0 1px 3px rgba(0,0,0,0.1);
+  --shadow-lg: 0 4px 12px rgba(0,0,0,0.15);
+  --font: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --mono: 'Cascadia Code', 'Fira Code', monospace;
+}
+body.dark-mode {
+  --surface: #1e293b;
+  --surface-alt: #0f172a;
+  --text: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --border: #334155;
+  --shadow: 0 1px 3px rgba(0,0,0,0.3);
+  --shadow-lg: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+/* ===== Reset ===== */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: var(--font);
+  background: var(--surface-alt);
+  color: var(--text);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+/* ===== Header ===== */
+.app-header {
+  background: linear-gradient(135deg, var(--primary-dark), var(--primary), var(--primary-light));
+  color: white;
+  padding: 1.5rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: var(--shadow-lg);
+}
+.app-header h1 { font-size: 1.5rem; font-weight: 700; letter-spacing: -0.02em; }
+.app-header .subtitle { font-size: 0.85rem; opacity: 0.9; margin-top: 0.2rem; }
+.header-controls { display: flex; gap: 0.75rem; align-items: center; }
+.header-controls button, .header-controls select {
+  background: rgba(255,255,255,0.2);
+  color: white;
+  border: 1px solid rgba(255,255,255,0.3);
+  padding: 0.4rem 0.8rem;
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: background 0.2s;
+}
+.header-controls button:hover, .header-controls select:hover { background: rgba(255,255,255,0.3); }
+.header-controls select option { color: var(--text); background: var(--surface); }
+
+/* ===== Layout ===== */
+.app-container { max-width: 1200px; margin: 0 auto; padding: 1.5rem; }
+
+/* ===== Tabs ===== */
+.tab-bar {
+  display: flex;
+  gap: 0;
+  background: var(--surface);
+  border-radius: var(--radius) var(--radius) 0 0;
+  border: 1px solid var(--border);
+  border-bottom: none;
+  overflow-x: auto;
+}
+.tab-btn {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  border-bottom: 3px solid transparent;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+.tab-btn:hover { color: var(--primary); background: var(--surface-alt); }
+.tab-btn.active { color: var(--primary); border-bottom-color: var(--primary); background: var(--surface); font-weight: 600; }
+.tab-content {
+  display: none;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: none;
+  border-radius: 0 0 var(--radius) var(--radius);
+  padding: 1.5rem;
+}
+.tab-content.active { display: block; }
+
+/* ===== Cards ===== */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+  box-shadow: var(--shadow);
+}
+.card h3 { font-size: 1rem; color: var(--primary); margin-bottom: 0.75rem; }
+
+/* ===== Forms ===== */
+.form-group { margin-bottom: 1rem; }
+.form-group label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 0.3rem;
+}
+.form-group input, .form-group select, .form-group textarea {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 0.9rem;
+  background: var(--surface);
+  color: var(--text);
+  transition: border-color 0.2s;
+}
+.form-group input:focus, .form-group select:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 3px rgba(15,118,110,0.1); }
+.form-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 0.75rem; }
+
+/* ===== Buttons ===== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: var(--radius);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.btn-primary { background: var(--primary); color: white; }
+.btn-primary:hover { background: var(--primary-dark); }
+.btn-secondary { background: var(--surface-alt); color: var(--text); border: 1px solid var(--border); }
+.btn-secondary:hover { background: var(--border); }
+.btn-danger { background: var(--danger); color: white; }
+.btn-danger:hover { background: #dc2626; }
+.btn-sm { padding: 0.3rem 0.6rem; font-size: 0.8rem; }
+
+/* ===== Table ===== */
+.fit-table { width: 100%; border-collapse: collapse; margin-top: 0.75rem; font-size: 0.85rem; }
+.fit-table th, .fit-table td { padding: 0.5rem 0.75rem; text-align: left; border-bottom: 1px solid var(--border); }
+.fit-table th { background: var(--surface-alt); font-weight: 600; color: var(--text-secondary); }
+.fit-table tr.best-fit { background: #f0fdfa; font-weight: 600; }
+body.dark-mode .fit-table tr.best-fit { background: #134e4a; }
+
+/* ===== Roulette Grid ===== */
+.roulette-container { margin: 1rem 0; }
+.roulette-grid {
+  display: grid;
+  gap: 2px;
+  margin-bottom: 0.5rem;
+}
+.roulette-bin {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.5rem;
+  text-align: center;
+  cursor: pointer;
+  min-height: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+  user-select: none;
+}
+.roulette-bin:hover { background: #ccfbf1; }
+body.dark-mode .roulette-bin:hover { background: #134e4a; }
+.roulette-bin .bin-label { font-size: 0.7rem; color: var(--text-secondary); }
+.roulette-bin .chip-count { font-size: 1.1rem; font-weight: 700; color: var(--primary); }
+.roulette-bin .chip-dots { display: flex; flex-wrap: wrap; gap: 2px; justify-content: center; margin-top: 4px; }
+.chip-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--primary); }
+
+/* ===== Expert Cards ===== */
+.expert-card {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+}
+.expert-card .expert-header {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-bottom: 0.75rem;
+}
+.expert-card .expert-name { font-weight: 600; color: var(--primary); }
+.weight-slider { width: 100%; margin-top: 0.25rem; }
+
+/* ===== Code Block ===== */
+.code-block {
+  background: #1e293b;
+  color: #e2e8f0;
+  padding: 1rem;
+  border-radius: var(--radius);
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  line-height: 1.5;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  position: relative;
+}
+.code-block .copy-btn {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  background: rgba(255,255,255,0.1);
+  color: white;
+  border: 1px solid rgba(255,255,255,0.2);
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.75rem;
+}
+
+/* ===== Status Badge ===== */
+.badge {
+  display: inline-block;
+  padding: 0.15rem 0.5rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+.badge-pass { background: #dcfce7; color: #16a34a; }
+.badge-warn { background: #fef3c7; color: #d97706; }
+.badge-reject { background: #fee2e2; color: #dc2626; }
+body.dark-mode .badge-pass { background: #166534; color: #86efac; }
+body.dark-mode .badge-warn { background: #854d0e; color: #fde68a; }
+body.dark-mode .badge-reject { background: #991b1b; color: #fca5a5; }
+
+/* ===== Utility ===== */
+.mt-1 { margin-top: 0.5rem; }
+.mt-2 { margin-top: 1rem; }
+.mt-3 { margin-top: 1.5rem; }
+.mb-1 { margin-bottom: 0.5rem; }
+.flex-between { display: flex; justify-content: space-between; align-items: center; }
+.text-sm { font-size: 0.85rem; }
+.text-muted { color: var(--text-secondary); }
+.gap-1 { gap: 0.5rem; }
+.d-flex { display: flex; }
+
+/* ===== Plotly Dark Mode ===== */
+body.dark-mode .js-plotly-plot .plotly .modebar-btn path { fill: var(--text-secondary); }
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .app-header { flex-direction: column; text-align: center; gap: 0.75rem; }
+  .form-row { grid-template-columns: 1fr 1fr; }
+  .tab-btn { font-size: 0.8rem; padding: 0.5rem; }
+}
+
+/* ===== Accessibility ===== */
+:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0; }
+</style>
+</head>
+<body>
+
+<!-- ===== Header ===== -->
+<header class="app-header" role="banner">
+  <div>
+    <h1>PriorLab</h1>
+    <div class="subtitle">Interactive Bayesian Prior Elicitation Studio (SHELF Methods)</div>
+  </div>
+  <div class="header-controls">
+    <select id="exampleSelect" aria-label="Load example" onchange="loadExample(this.value)">
+      <option value="">Load Example...</option>
+      <option value="treatment_effect">Treatment Effect (Log OR)</option>
+      <option value="heterogeneity">Heterogeneity (Tau-squared)</option>
+      <option value="baseline_risk">Baseline Event Rate</option>
+    </select>
+    <button onclick="toggleDarkMode()" aria-label="Toggle dark mode" id="darkModeBtn">Dark Mode</button>
+  </div>
+</header>
+
+<!-- ===== Main Content ===== -->
+<main class="app-container" role="main">
+
+  <!-- Tab Bar -->
+  <nav class="tab-bar" role="tablist" aria-label="PriorLab sections">
+    <button class="tab-btn active" role="tab" aria-selected="true" aria-controls="tab-elicitation" id="tabBtn-elicitation" onclick="switchTab('elicitation')">Elicitation</button>
+    <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-fit" id="tabBtn-fit" onclick="switchTab('fit')">Distribution Fit</button>
+    <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-preview" id="tabBtn-preview" onclick="switchTab('preview')">Prior-Posterior Preview</button>
+    <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-multi" id="tabBtn-multi" onclick="switchTab('multi')">Multi-Expert</button>
+    <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-export" id="tabBtn-export" onclick="switchTab('export')">Export</button>
+    <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-advanced" id="tabBtn-advanced" onclick="switchTab('advanced')">Advanced</button>
+  </nav>
+
+  <!-- ===== Tab 1: Elicitation ===== -->
+  <div class="tab-content active" id="tab-elicitation" role="tabpanel" aria-labelledby="tabBtn-elicitation">
+    <div class="card">
+      <h3>Parameter Definition</h3>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="paramName">Parameter Name</label>
+          <input type="text" id="paramName" value="theta" onchange="onParamChange()">
+        </div>
+        <div class="form-group">
+          <label for="paramDesc">Description</label>
+          <input type="text" id="paramDesc" value="" placeholder="e.g., Log odds ratio for treatment effect" onchange="onParamChange()">
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Elicitation Method</h3>
+      <div class="form-group">
+        <label for="elicitMethod">Method</label>
+        <select id="elicitMethod" onchange="toggleElicitMethod()">
+          <option value="quantile">Quantile Elicitation</option>
+          <option value="roulette">Roulette (SHELF)</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Quantile Input -->
+    <div class="card" id="quantileSection">
+      <h3>Quantile Elicitation</h3>
+      <p class="text-sm text-muted mb-1">Enter judgements P(X &le; value) = probability, in increasing order (as in SHELF). Leave a row blank to omit it. At least one probability must be below 0.4 and one above 0.6.</p>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="pLower">Probability 1</label>
+          <input type="number" id="pLower" step="any" min="0" max="1" value="0.05" oninput="onQuantileChange()">
+          <label for="qLower">Value 1</label>
+          <input type="number" id="qLower" step="any" value="-0.8" oninput="onQuantileChange()">
+        </div>
+        <div class="form-group">
+          <label for="pQ1">Probability 2</label>
+          <input type="number" id="pQ1" step="any" min="0" max="1" value="0.25" oninput="onQuantileChange()">
+          <label for="qQ1">Value 2</label>
+          <input type="number" id="qQ1" step="any" value="-0.4" oninput="onQuantileChange()">
+        </div>
+        <div class="form-group">
+          <label for="pMedian">Probability 3</label>
+          <input type="number" id="pMedian" step="any" min="0" max="1" value="0.5" oninput="onQuantileChange()">
+          <label for="qMedian">Value 3</label>
+          <input type="number" id="qMedian" step="any" value="-0.2" oninput="onQuantileChange()">
+        </div>
+        <div class="form-group">
+          <label for="pQ3">Probability 4</label>
+          <input type="number" id="pQ3" step="any" min="0" max="1" value="0.75" oninput="onQuantileChange()">
+          <label for="qQ3">Value 4</label>
+          <input type="number" id="qQ3" step="any" value="0.0" oninput="onQuantileChange()">
+        </div>
+        <div class="form-group">
+          <label for="pUpper">Probability 5</label>
+          <input type="number" id="pUpper" step="any" min="0" max="1" value="0.95" oninput="onQuantileChange()">
+          <label for="qUpper">Value 5</label>
+          <input type="number" id="qUpper" step="any" value="0.3" oninput="onQuantileChange()">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="limLower">Lower limit (blank = none)</label>
+          <input type="text" id="limLower" value="" placeholder="-Inf" oninput="onQuantileChange()">
+        </div>
+        <div class="form-group">
+          <label for="limUpper">Upper limit (blank = none)</label>
+          <input type="text" id="limUpper" value="" placeholder="Inf" oninput="onQuantileChange()">
+        </div>
+        <div class="form-group">
+          <label for="tDf">Student-t degrees of freedom</label>
+          <input type="number" id="tDf" step="any" value="3" oninput="onQuantileChange()">
+        </div>
+      </div>
+      <div id="quantileValidation" class="text-sm mt-1" role="status" aria-live="polite"></div>
+    </div>
+
+    <!-- Roulette Section -->
+    <div class="card" id="rouletteSection" style="display:none;">
+      <h3>Roulette Method (SHELF)</h3>
+      <p class="text-sm text-muted mb-1">Click bins to place chips. Right-click or Shift+click to remove. The range limits are used as the lower and upper parameter limits; as in SHELF, P(X &le; right edge of a bin) = share of chips up to that bin.</p>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="rouletteMin">Range Min</label>
+          <input type="number" id="rouletteMin" step="any" value="-1.0" onchange="rebuildRoulette()">
+        </div>
+        <div class="form-group">
+          <label for="rouletteMax">Range Max</label>
+          <input type="number" id="rouletteMax" step="any" value="1.0" onchange="rebuildRoulette()">
+        </div>
+        <div class="form-group">
+          <label for="rouletteBins">Number of Bins</label>
+          <input type="number" id="rouletteBins" min="3" max="30" value="10" onchange="rebuildRoulette()">
+        </div>
+        <div class="form-group">
+          <label for="rouletteTotalChips">Total Chips</label>
+          <input type="number" id="rouletteTotalChips" min="1" max="100" value="20" readonly>
+        </div>
+      </div>
+      <div class="roulette-container">
+        <div class="roulette-grid" id="rouletteGrid" role="application" aria-label="Roulette chip placement grid"></div>
+      </div>
+      <div class="flex-between mt-1">
+        <span class="text-sm text-muted" id="rouletteChipInfo">Chips placed: 0 / 20</span>
+        <button class="btn btn-secondary btn-sm" onclick="clearRoulette()">Clear All</button>
+      </div>
+    </div>
+
+    <!-- Live Density Preview -->
+    <div class="card">
+      <h3>Live Density Preview</h3>
+      <div id="elicitChart" style="width:100%;height:350px;" role="img" aria-label="Live density preview chart"></div>
+    </div>
+  </div>
+
+  <!-- ===== Tab 2: Distribution Fit ===== -->
+  <div class="tab-content" id="tab-fit" role="tabpanel" aria-labelledby="tabBtn-fit">
+    <div class="card">
+      <h3>Fitted Distributions</h3>
+      <p class="text-sm text-muted mb-1">Each family is fitted as in SHELF's fitdist(): its parameters minimise the sum of squared differences between the fitted and elicited probabilities (Nelder&ndash;Mead, SHELF's starting values). Gamma, log-normal and log Student-t need a lower limit; beta needs both limits; mirror families need an upper limit.</p>
+      <button class="btn btn-primary" onclick="runFitting()">Fit All Distributions</button>
+      <table class="fit-table mt-2" id="fitTable">
+        <thead>
+          <tr>
+            <th>Family</th>
+            <th>Parameters</th>
+            <th>Sum of squares</th>
+            <th>Best?</th>
+          </tr>
+        </thead>
+        <tbody id="fitTableBody"></tbody>
+      </table>
+    </div>
+    <div class="card">
+      <h3>Feedback</h3>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="fbQuantiles">Fitted quantiles at probabilities</label>
+          <input type="text" id="fbQuantiles" value="0.05, 0.95" oninput="renderFeedback()">
+        </div>
+        <div class="form-group">
+          <label for="fbValues">Fitted probabilities P(X &le; x) at values (blank = elicited values)</label>
+          <input type="text" id="fbValues" value="" oninput="renderFeedback()">
+        </div>
+      </div>
+      <div id="feedbackTables" class="text-sm"></div>
+    </div>
+    <div class="card">
+      <h3>Distribution Comparison</h3>
+      <div id="fitChart" style="width:100%;height:400px;" role="img" aria-label="Distribution comparison chart"></div>
+    </div>
+  </div>
+
+  <!-- ===== Tab 3: Prior-Posterior Preview ===== -->
+  <div class="tab-content" id="tab-preview" role="tabpanel" aria-labelledby="tabBtn-preview">
+    <div class="card">
+      <h3>Hypothetical Data</h3>
+      <p class="text-sm text-muted mb-1">Enter hypothetical observed data to preview how the prior would update.</p>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="dataTheta">Observed Effect (theta)</label>
+          <input type="number" id="dataTheta" step="any" value="0.5" oninput="updatePosteriorPreview()">
+        </div>
+        <div class="form-group">
+          <label for="dataSE">Standard Error</label>
+          <input type="number" id="dataSE" step="any" value="0.2" min="0.001" oninput="updatePosteriorPreview()">
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Prior-Posterior Overlay</h3>
+      <div id="posteriorChart" style="width:100%;height:400px;" role="img" aria-label="Prior-posterior overlay chart"></div>
+      <div id="posteriorSummary" class="mt-1 text-sm"></div>
+    </div>
+  </div>
+
+  <!-- ===== Tab 4: Multi-Expert ===== -->
+  <div class="tab-content" id="tab-multi" role="tabpanel" aria-labelledby="tabBtn-multi">
+    <div class="card">
+      <h3>Expert Management</h3>
+      <div class="flex-between">
+        <div class="form-group" style="flex:1;margin-right:1rem;">
+          <label for="newExpertName">Expert Name</label>
+          <input type="text" id="newExpertName" value="" placeholder="e.g., Clinical trialist">
+        </div>
+        <button class="btn btn-primary mt-2" onclick="addExpert()">Add Current as Expert</button>
+      </div>
+    </div>
+    <div id="expertList"></div>
+    <div class="card" id="aggregationCard" style="display:none;">
+      <h3>Aggregation Settings</h3>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="aggMethod">Pooling Method</label>
+          <select id="aggMethod" onchange="updateAggregation()">
+            <option value="linear">Linear Pool (arithmetic mean)</option>
+            <option value="log">Logarithmic Pool (geometric mean; not a SHELF method)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="aggDist">Distribution used for each expert</label>
+          <select id="aggDist" onchange="updateAggregation()">
+            <option value="best">Best fitting (SHELF default)</option>
+            <option value="normal">Normal</option>
+            <option value="t">Student-t</option>
+            <option value="gamma">Gamma</option>
+            <option value="lognormal">Log-normal</option>
+            <option value="logt">Log Student-t</option>
+            <option value="beta">Beta</option>
+            <option value="mirrorgamma">Mirror gamma</option>
+            <option value="mirrorlognormal">Mirror log-normal</option>
+            <option value="mirrorlogt">Mirror log Student-t</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="poolQuantiles">Pooled quantiles at probabilities</label>
+          <input type="text" id="poolQuantiles" value="0.05, 0.25, 0.5, 0.75, 0.95" oninput="updateAggregation()">
+        </div>
+      </div>
+      <button class="btn btn-primary mt-1" onclick="updateAggregation()">Aggregate Priors</button>
+      <div id="aggSummary" class="text-sm mt-1" role="status" aria-live="polite"></div>
+    </div>
+    <div class="card" id="expertComparisonCard" style="display:none;">
+      <h3>Expert Comparison</h3>
+      <div id="expertChart" style="width:100%;height:400px;" role="img" aria-label="Expert comparison chart"></div>
+    </div>
+  </div>
+
+  <!-- ===== Tab 5: Export ===== -->
+  <div class="tab-content" id="tab-export" role="tabpanel" aria-labelledby="tabBtn-export">
+    <div class="card">
+      <h3>Export Prior Specification</h3>
+      <div class="flex-between mb-1">
+        <span class="text-sm text-muted">Best-fit distribution from your elicitation</span>
+        <span id="certBadge"></span>
+      </div>
+      <div id="exportSummary" class="text-sm mb-1"></div>
+    </div>
+    <div class="card">
+      <h3>JSON Export</h3>
+      <div class="code-block" id="jsonExport"><button class="copy-btn" onclick="copyToClipboard('jsonExport')">Copy</button>Run fitting first...</div>
+    </div>
+    <div class="card">
+      <h3>R Code</h3>
+      <div class="code-block" id="rExport"><button class="copy-btn" onclick="copyToClipboard('rExport')">Copy</button>Run fitting first...</div>
+    </div>
+    <div class="card">
+      <h3>Python Code</h3>
+      <div class="code-block" id="pythonExport"><button class="copy-btn" onclick="copyToClipboard('pythonExport')">Copy</button>Run fitting first...</div>
+    </div>
+    <div class="card">
+      <h3>TruthCert JSON</h3>
+      <div class="code-block" id="truthcertExport"><button class="copy-btn" onclick="copyToClipboard('truthcertExport')">Copy</button>Run fitting first...</div>
+      <div class="mt-1">
+        <button class="btn btn-primary" onclick="downloadJSON()">Download JSON</button>
+        <button class="btn btn-secondary" onclick="downloadTruthCert()">Download TruthCert</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Tab 6: Advanced ===== -->
+  <div class="tab-content" id="tab-advanced" role="tabpanel" aria-labelledby="tabBtn-advanced">
+    <div class="card">
+      <h3>Advanced Bayesian Methods</h3>
+      <p class="text-sm text-muted mb-1">Post-elicitation diagnostics powered by 15 advanced modules. Requires 2+ experts (use Multi-Expert tab to add experts first).</p>
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:0.5rem; margin-bottom:1rem;">
+        <button class="btn btn-primary" onclick="runAdvancedDivergence()">Compute Divergences</button>
+        <button class="btn btn-primary" onclick="runAdvancedSensitivity()">Run Sensitivity</button>
+        <button class="btn btn-primary" onclick="runAdvancedScoring()">Score Experts</button>
+        <button class="btn btn-primary" onclick="runAdvancedGeometry()">Geodesic Path</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Divergence Heatmap (Hellinger Distance)</h3>
+      <p class="text-sm text-muted mb-1">Pairwise expert disagreement: 0 = identical, 1 = maximally different.</p>
+      <div id="advDivergenceChart" style="width:100%;height:400px;" role="img" aria-label="Divergence heatmap"></div>
+    </div>
+
+    <div class="card">
+      <h3>Global Sensitivity Sweep</h3>
+      <p class="text-sm text-muted mb-1">Posterior mean as prior mu varies over +/- 2 SD, with 95% CI band.</p>
+      <div id="advSensitivityChart" style="width:100%;height:400px;" role="img" aria-label="Sensitivity sweep chart"></div>
+      <div id="advSensitivitySummary" class="mt-1 text-sm"></div>
+    </div>
+
+    <div class="card">
+      <h3>Expert Scoring (CRPS, Log Score, Skill Score)</h3>
+      <p class="text-sm text-muted mb-1">Proper scoring rules evaluated at elicited quantiles. Lower CRPS = better calibration.</p>
+      <div id="advScoringChart" style="width:100%;height:400px;" role="img" aria-label="Expert scoring bar chart"></div>
+    </div>
+
+    <div class="card">
+      <h3>Information Geometry (Geodesic Path)</h3>
+      <p class="text-sm text-muted mb-1">Fisher-Rao geodesic between first two experts in (mu, sigma) space.</p>
+      <div id="advGeometryChart" style="width:100%;height:400px;" role="img" aria-label="Geodesic path chart"></div>
+      <div id="advGeometrySummary" class="mt-1 text-sm"></div>
+    </div>
+  </div>
+</main>
+
+<script>
+/* Minimal built-in SVG charting (replaces the Plotly CDN script so the page works offline).
+   Supports what the page draws: scatter (lines / markers / text), grouped bars and a heatmap. Same call: Plotly.newPlot(id, traces, layout). */
+var Plotly = (function () {
+  var NS = 'http://www.w3.org/2000/svg';
+  function el(tag, attrs, parent) {
+    var e = document.createElementNS(NS, tag);
+    for (var k in attrs) if (attrs[k] !== undefined && attrs[k] !== null) e.setAttribute(k, attrs[k]);
+    if (parent) parent.appendChild(e);
+    return e;
+  }
+  function nice(lo, hi, n) {
+    if (!(hi > lo)) { hi = lo + 1; lo = lo - 1; }
+    var raw = (hi - lo) / n, mag = Math.pow(10, Math.floor(Math.log(raw) / Math.LN10)), r = raw / mag;
+    var step = (r < 1.5 ? 1 : r < 3 ? 2 : r < 7 ? 5 : 10) * mag, out = [];
+    for (var v = Math.ceil(lo / step) * step; v <= hi + step * 1e-9; v += step) out.push(Math.abs(v) < step * 1e-9 ? 0 : v);
+    return out;
+  }
+  function fmt(v) { var a = Math.abs(v); return (a !== 0 && (a < 1e-3 || a >= 1e5)) ? v.toExponential(1) : String(+v.toPrecision(4)); }
+  function txt(parent, x, y, s, attrs) { var t = el('text', Object.assign({ x: x, y: y }, attrs || {}), parent); t.textContent = s; return t; }
+  function newPlot(id, traces, layout) {
+    var host = typeof id === 'string' ? document.getElementById(id) : id;
+    if (!host) return;
+    layout = layout || {}; traces = traces || [];
+    var fg = (layout.font && layout.font.color) || '#1e293b', bg = layout.paper_bgcolor || '#ffffff', gridC = (layout.xaxis && layout.xaxis.gridcolor) || '#e2e8f0';
+    var W = host.clientWidth || 640, H = host.clientHeight || 400, m = { t: 36, r: 16, b: 48, l: 64 };
+    host.innerHTML = '';
+    var svg = el('svg', { width: '100%', height: H, viewBox: '0 0 ' + W + ' ' + H, role: 'img', 'font-family': 'Segoe UI, system-ui, sans-serif', 'font-size': 11 }, host);
+    el('rect', { x: 0, y: 0, width: W, height: H, fill: bg }, svg);
+    var title = layout.title && (layout.title.text || layout.title);
+    if (title) txt(svg, W / 2, 20, title, { 'text-anchor': 'middle', fill: fg, 'font-size': 14 });
+    var pw = W - m.l - m.r, ph = H - m.t - m.b;
+    var heat = traces.filter(function (t) { return t.type === 'heatmap'; })[0];
+    if (heat) {
+      var nr = heat.z.length, nc = nr ? heat.z[0].length : 0, cw = pw / Math.max(nc, 1), ch = ph / Math.max(nr, 1);
+      var zs = [].concat.apply([], heat.z).filter(isFinite), zmin = Math.min.apply(null, zs.concat([0])), zmax = Math.max.apply(null, zs.concat([1]));
+      for (var r = 0; r < nr; r++) for (var c = 0; c < nc; c++) {
+        var z = heat.z[r][c], f = zmax > zmin ? (z - zmin) / (zmax - zmin) : 0;
+        var col = 'rgb(' + Math.round(255 - 200 * f) + ',' + Math.round(255 - 140 * f) + ',' + Math.round(255 - 60 * f) + ')';
+        el('rect', { x: m.l + c * cw, y: m.t + r * ch, width: cw, height: ch, fill: col, stroke: bg }, svg);
+        txt(svg, m.l + (c + .5) * cw, m.t + (r + .5) * ch + 4, fmt(z), { 'text-anchor': 'middle', fill: f > .6 ? '#fff' : '#111' });
+      }
+      (heat.x || []).forEach(function (s, c) { txt(svg, m.l + (c + .5) * cw, H - m.b + 16, String(s), { 'text-anchor': 'middle', fill: fg }); });
+      (heat.y || []).forEach(function (s, r) { txt(svg, m.l - 6, m.t + (r + .5) * ch + 4, String(s), { 'text-anchor': 'end', fill: fg }); });
+      return Promise.resolve(host);
+    }
+    var bars = traces.filter(function (t) { return t.type === 'bar'; });
+    var cats = [];
+    bars.forEach(function (t) { (t.x || []).forEach(function (c) { if (cats.indexOf(c) < 0) cats.push(c); }); });
+    var xs = [], ys = [];
+    traces.forEach(function (t) {
+      (t.y || []).forEach(function (v, i) { if (isFinite(v)) { ys.push(v); if (t.type !== 'bar' && isFinite(t.x[i])) xs.push(t.x[i]); } });
+    });
+    if (!ys.length) { txt(svg, W / 2, H / 2, 'No data', { 'text-anchor': 'middle', fill: fg }); return Promise.resolve(host); }
+    var ylo = Math.min.apply(null, ys.concat(bars.length ? [0] : [])), yhi = Math.max.apply(null, ys);
+    if (!bars.length && ylo > 0 && ylo < yhi * 0.25) ylo = 0;
+    var yt = nice(ylo, yhi, 5); ylo = Math.min(ylo, yt[0]); yhi = Math.max(yhi, yt[yt.length - 1]);
+    var sy = function (v) { return m.t + ph - (v - ylo) / ((yhi - ylo) || 1) * ph; };
+    var xlo = xs.length ? Math.min.apply(null, xs) : 0, xhi = xs.length ? Math.max.apply(null, xs) : 1;
+    var sx = function (v) { return m.l + (v - xlo) / ((xhi - xlo) || 1) * pw; };
+    yt.forEach(function (v) { if (v < ylo || v > yhi) return; el('line', { x1: m.l, x2: m.l + pw, y1: sy(v), y2: sy(v), stroke: gridC }, svg); txt(svg, m.l - 6, sy(v) + 4, fmt(v), { 'text-anchor': 'end', fill: fg }); });
+    if (!bars.length) nice(xlo, xhi, 6).forEach(function (v) { if (v < xlo || v > xhi) return; el('line', { x1: sx(v), x2: sx(v), y1: m.t, y2: m.t + ph, stroke: gridC }, svg); txt(svg, sx(v), m.t + ph + 16, fmt(v), { 'text-anchor': 'middle', fill: fg }); });
+    el('rect', { x: m.l, y: m.t, width: pw, height: ph, fill: 'none', stroke: fg, 'stroke-opacity': 0.4 }, svg);
+    var xlab = layout.xaxis && (layout.xaxis.title && (layout.xaxis.title.text || layout.xaxis.title));
+    var ylab = layout.yaxis && (layout.yaxis.title && (layout.yaxis.title.text || layout.yaxis.title));
+    if (xlab) txt(svg, m.l + pw / 2, H - 10, xlab, { 'text-anchor': 'middle', fill: fg });
+    if (ylab) txt(svg, 14, m.t + ph / 2, ylab, { 'text-anchor': 'middle', fill: fg, transform: 'rotate(-90 14 ' + (m.t + ph / 2) + ')' });
+    var palette = ['#0f766e', '#ef4444', '#3b82f6', '#f59e0b', '#8b5cf6', '#ec4899', '#06b6d4'], legend = [];
+    if (bars.length) {
+      var gw = pw / cats.length, bw = gw * 0.8 / bars.length;
+      bars.forEach(function (t, k) {
+        var col = (t.marker && t.marker.color) || palette[k % palette.length];
+        t.x.forEach(function (c, i) {
+          var x0 = m.l + cats.indexOf(c) * gw + gw * 0.1 + k * bw, y0 = sy(Math.max(0, t.y[i])), y1 = sy(Math.min(0, t.y[i]));
+          el('rect', { x: x0, y: y0, width: bw, height: Math.max(0, y1 - y0), fill: col }, svg);
+        });
+        legend.push({ name: t.name, color: col, dash: null });
+      });
+      cats.forEach(function (c, i) { txt(svg, m.l + (i + .5) * gw, m.t + ph + 16, String(c), { 'text-anchor': 'middle', fill: fg }); });
+    }
+    traces.forEach(function (t, k) {
+      if (t.type === 'bar') return;
+      var col = (t.line && t.line.color) || (t.marker && t.marker.color) || palette[k % palette.length];
+      var mode = t.mode || 'lines', pts = [];
+      for (var i = 0; i < (t.x || []).length; i++) if (isFinite(t.x[i]) && isFinite(t.y[i])) pts.push([sx(t.x[i]), sy(t.y[i])]);
+      var dash = t.line && t.line.dash === 'dash' ? '6,4' : t.line && t.line.dash === 'dot' ? '2,3' : null;
+      if (mode.indexOf('lines') >= 0 && pts.length > 1) el('polyline', { points: pts.map(function (p) { return p[0].toFixed(1) + ',' + p[1].toFixed(1); }).join(' '), fill: 'none', stroke: col, 'stroke-width': (t.line && t.line.width) || 2, 'stroke-dasharray': dash }, svg);
+      if (mode.indexOf('markers') >= 0) pts.forEach(function (p) { el('circle', { cx: p[0], cy: p[1], r: 4, fill: col }, svg); });
+      if (mode.indexOf('text') >= 0 && t.text) pts.forEach(function (p, i) { txt(svg, p[0], p[1] - 8, String(t.text[i]), { 'text-anchor': 'middle', fill: fg, 'font-size': 10 }); });
+      if (t.name && t.showlegend !== false) legend.push({ name: t.name, color: col, dash: dash });
+    });
+    if (layout.showlegend !== false) legend.forEach(function (g, i) {
+      var y = m.t + 12 + i * 15, x = m.l + pw - 190;
+      el('line', { x1: x, x2: x + 18, y1: y - 4, y2: y - 4, stroke: g.color, 'stroke-width': 3, 'stroke-dasharray': g.dash }, svg);
+      txt(svg, x + 24, y, g.name, { fill: fg });
+    });
+    return Promise.resolve(host);
+  }
+  return { newPlot: newPlot, react: newPlot, purge: function (id) { var h = document.getElementById(id); if (h) h.innerHTML = ''; } };
+})();
+</script>
+<script>
+/* ===========================================================================
+   PriorLab JavaScript Engine
+   All Python engine logic ported to JavaScript
+   =========================================================================== */
+
+// ===== State =====
+var appState = {
+  quantiles: null,
+  rouletteChips: [],
+  rouletteBinEdges: [],
+  fittedDistributions: [],
+  bestFit: null,
+  experts: [],
+  aggregated: null,
+  darkMode: false
+};
+
+// ===== Built-in Examples =====
+var EXAMPLES = {
+  treatment_effect: {
+    name: "Treatment Effect (Log Odds Ratio)",
+    parameter: "theta",
+    description: "Plausible effect of a new drug on mortality (log OR scale)",
+    experts: [
+      { id: "E1", label: "Clinical trialist", quantiles: { lower: -0.8, q1: -0.4, median: -0.2, q3: 0.0, upper: 0.3 }},
+      { id: "E2", label: "Epidemiologist", quantiles: { lower: -0.6, q1: -0.3, median: -0.15, q3: 0.05, upper: 0.4 }},
+      { id: "E3", label: "Cardiologist", quantiles: { lower: -1.0, q1: -0.5, median: -0.3, q3: -0.1, upper: 0.2 }}
+    ]
+  },
+  heterogeneity: {
+    name: "Between-Study Heterogeneity (Tau-squared)",
+    parameter: "tau2", lower: 0,
+    description: "Expected between-study variance in treatment effect",
+    experts: [
+      { id: "E1", label: "Statistician", quantiles: { lower: 0.001, q1: 0.02, median: 0.08, q3: 0.20, upper: 0.50 }}
+    ]
+  },
+  baseline_risk: {
+    name: "Baseline Event Rate",
+    parameter: "p0", lower: 0, upper: 1,
+    description: "Control group event rate for cardiovascular mortality",
+    experts: [
+      { id: "E1", label: "HF specialist", quantiles: { lower: 0.02, q1: 0.05, median: 0.10, q3: 0.20, upper: 0.40 }},
+      { id: "E2", label: "Trialist", quantiles: { lower: 0.03, q1: 0.06, median: 0.12, q3: 0.18, upper: 0.35 }}
+    ]
+  }
+};
+
+// ===== xoshiro128** PRNG =====
+function xoshiro128ss(seed) {
+  var s = [seed >>> 0, (seed * 2654435761) >>> 0, (seed * 2246822519) >>> 0, (seed * 3266489917) >>> 0];
+  function rotl(x, k) { return ((x << k) | (x >>> (32 - k))) >>> 0; }
+  return function() {
+    var result = (rotl((s[1] * 5) >>> 0, 7) * 9) >>> 0;
+    var t = (s[1] << 9) >>> 0;
+    s[2] ^= s[0]; s[3] ^= s[1]; s[1] ^= s[2]; s[0] ^= s[3];
+    s[2] ^= t; s[3] = rotl(s[3], 11);
+    return result / 4294967296;
+  };
+}
+var prng = xoshiro128ss(42);
+
+// ===== Math Utilities =====
+function linspace(a, b, n) {
+  var arr = new Array(n);
+  var step = (b - a) / (n - 1);
+  for (var i = 0; i < n; i++) arr[i] = a + i * step;
+  return arr;
+}
+
+function trapezoid(y, x) {
+  var sum = 0;
+  for (var i = 1; i < x.length; i++) {
+    sum += 0.5 * (y[i] + y[i - 1]) * (x[i] - x[i - 1]);
+  }
+  return sum;
+}
+
+// Standard normal PDF
+function normalPDF(x, mu, sigma) {
+  var z = (x - mu) / sigma;
+  return Math.exp(-0.5 * z * z) / (sigma * Math.sqrt(2 * Math.PI));
+}
+
+// ===== SHELF-compatible engine =====
+// Ports of: SHELF 1.13.0 fitdist() (least-squares fit of each family's CDF to the elicited probabilities, Nelder-Mead from
+// SHELF's starting values), expertquantiles()/expertprobs()/expertdensity() (feedback), plinearpool()/qlinearpool() (linear
+// pool); R's optim() Nelder-Mead (nmmin, src/appl/optim.c); R nmath pnorm (Cody) and qnorm (AS 241).
+// Families: normal, t, gamma, lognormal, logt, beta, mirrorgamma, mirrorlognormal, mirrorlogt (SHELF's skew-normal and
+// histogram fits are not offered).
+var SHELF_FAMILIES = ['normal', 't', 'gamma', 'lognormal', 'logt', 'beta', 'mirrorgamma', 'mirrorlognormal', 'mirrorlogt'];
+var SHELF_LABELS = { normal: 'Normal', t: 'Student-t', gamma: 'Gamma', lognormal: 'Log-normal', logt: 'Log Student-t',
+  beta: 'Beta', mirrorgamma: 'Mirror gamma', mirrorlognormal: 'Mirror log-normal', mirrorlogt: 'Mirror log Student-t' };
+var SHELF_PARAM_NAMES = { normal: ['mean', 'sd'], t: ['location', 'scale'], gamma: ['shape', 'rate'],
+  lognormal: ['mean.log.X', 'sd.log.X'], logt: ['location.log.X', 'scale.log.X'], beta: ['shape1', 'shape2'],
+  mirrorgamma: ['shape', 'rate'], mirrorlognormal: ['mean.log.X', 'sd.log.X'], mirrorlogt: ['location.log.X', 'scale.log.X'] };
+
+var M_SQRT_32 = 5.656854249492380195206754896838;
+var M_1_SQRT_2PI = 0.398942280401432677939946059934;
+var M_LN_SQRT_PI = 0.572364942924700087071713675677;
+
+// Compensated (Neumaier) summation: R's sum() accumulates in extended precision.
+function rSum(a) {
+  var s = 0, c = 0, plain = 0;
+  for (var k = 0; k < a.length; k++) plain += a[k];
+  if (!isFinite(plain)) return plain;             // Inf / NaN: compensation would turn Inf + finite into NaN
+  for (var i = 0; i < a.length; i++) {
+    var x = a[i], t = s + x;
+    if (Math.abs(s) >= Math.abs(x)) c += (s - t) + x; else c += (x - t) + s;
+    s = t;
+  }
+  return s + c;
+}
+
+// --- R nmath pnorm_both, lower tail, not log ---
+var PN_A = [2.2352520354606839287, 161.02823106855587881, 1067.6894854603709582, 18154.981253343561249, 0.065682337918207449113];
+var PN_B = [47.20258190468824187, 976.09855173777669322, 10260.932208618978205, 45507.789335026729956];
+var PN_C = [0.39894151208813466764, 8.8831497943883759412, 93.506656132177855979, 597.27027639480026226, 2494.5375852903726711,
+  6848.1904505362823326, 11602.651437647350124, 9842.7148383839780218, 1.0765576773720192317e-8];
+var PN_D = [22.266688044328115691, 235.38790178262499861, 1519.377599407554805, 6485.558298266760755, 18615.571640885098091,
+  34900.952721145977266, 38912.003286093271411, 19685.429676859990727];
+var PN_P = [0.21589853405795699, 0.1274011611602473639, 0.022235277870649807, 0.001421619193227893466, 2.9112874951168792e-5,
+  0.02307344176494017303];
+var PN_Q = [1.28426009614491121, 0.468238212480865118, 0.0659881378689285515, 0.00378239633202758244, 7.29751555083966205e-5];
+function pnormStd(x) {
+  if (isNaN(x)) return x;
+  var xden, xnum, temp, del, xsq, y, i, cum, ccum;
+  var eps = 2.220446049250313e-16 * 0.5;
+  y = Math.abs(x);
+  if (y <= 0.67448975) {
+    if (y > eps) {
+      xsq = x * x; xnum = PN_A[4] * xsq; xden = xsq;
+      for (i = 0; i < 3; ++i) { xnum = (xnum + PN_A[i]) * xsq; xden = (xden + PN_B[i]) * xsq; }
+    } else { xnum = xden = 0.0; }
+    temp = x * (xnum + PN_A[3]) / (xden + PN_B[3]);
+    return 0.5 + temp;
+  } else if (y <= M_SQRT_32) {
+    xnum = PN_C[8] * y; xden = y;
+    for (i = 0; i < 7; ++i) { xnum = (xnum + PN_C[i]) * y; xden = (xden + PN_D[i]) * y; }
+    temp = (xnum + PN_C[7]) / (xden + PN_D[7]);
+    xsq = Math.trunc(y * 16) / 16; del = (y - xsq) * (y + xsq);
+    cum = Math.exp(-xsq * (xsq / 2)) * Math.exp(-(del / 2)) * temp; ccum = 1.0 - cum;
+    return x > 0 ? ccum : cum;
+  } else if (-38.4674 < x && x < 8.2924) {
+    xsq = 1.0 / (x * x); xnum = PN_P[5] * xsq; xden = xsq;
+    for (i = 0; i < 4; ++i) { xnum = (xnum + PN_P[i]) * xsq; xden = (xden + PN_Q[i]) * xsq; }
+    temp = xsq * (xnum + PN_P[4]) / (xden + PN_Q[4]);
+    temp = (M_1_SQRT_2PI - temp) / y;
+    xsq = Math.trunc(x * 16) / 16; del = (x - xsq) * (x + xsq);
+    cum = Math.exp(-xsq * (xsq / 2)) * Math.exp(-(del / 2)) * temp; ccum = 1.0 - cum;
+    return x > 0 ? ccum : cum;
+  }
+  return x > 0 ? 1 : 0;
+}
+function rPnorm(x, mu, sigma) {
+  if (isNaN(x) || isNaN(mu) || isNaN(sigma)) return x + mu + sigma;
+  if (!isFinite(x) && mu === x) return NaN;
+  if (sigma <= 0) { if (sigma < 0) return NaN; return (x < mu) ? 0 : 1; }
+  var p = (x - mu) / sigma;
+  if (!isFinite(p)) return (x < mu) ? 0 : 1;
+  return pnormStd(p);
+}
+// --- R nmath qnorm (AS 241), lower tail, not log ---
+function rQnorm(p, mu, sigma) {
+  if (isNaN(p) || isNaN(mu) || isNaN(sigma)) return p + mu + sigma;
+  if (p < 0 || p > 1) return NaN;
+  if (p === 0) return -Infinity;
+  if (p === 1) return Infinity;
+  if (sigma < 0) return NaN;
+  if (sigma === 0) return mu;
+  var q = p - 0.5, r, val;
+  if (Math.abs(q) <= .425) {
+    r = .180625 - q * q;
+    val = q * (((((((r * 2509.0809287301226727 + 33430.575583588128105) * r + 67265.770927008700853) * r +
+      45921.953931549871457) * r + 13731.693765509461125) * r + 1971.5909503065514427) * r + 133.14166789178437745) * r +
+      3.387132872796366608) / (((((((r * 5226.495278852854561 + 28729.085735721942674) * r + 39307.89580009271061) * r +
+      21213.794301586595867) * r + 5394.1960214247511077) * r + 687.1870074920579083) * r + 42.313330701600911252) * r + 1.);
+  } else {
+    var lp = Math.log((q > 0) ? (0.5 - p + 0.5) : p);
+    r = Math.sqrt(-lp);
+    if (r <= 5.) {
+      r += -1.6;
+      val = (((((((r * 7.7454501427834140764e-4 + .0227238449892691845833) * r + .24178072517745061177) * r +
+        1.27045825245236838258) * r + 3.64784832476320460504) * r + 5.7694972214606914055) * r + 4.6303378461565452959) * r +
+        1.42343711074968357734) / (((((((r * 1.05075007164441684324e-9 + 5.475938084995344946e-4) * r +
+        .0151986665636164571966) * r + .14810397642748007459) * r + .68976733498510000455) * r + 1.6763848301838038494) * r +
+        2.05319162663775882187) * r + 1.);
+    } else {
+      r += -5.;
+      val = (((((((r * 2.01033439929228813265e-7 + 2.71155556874348757815e-5) * r + .0012426609473880784386) * r +
+        .026532189526576123093) * r + .29656057182850489123) * r + 1.7848265399172913358) * r + 5.4637849111641143699) * r +
+        6.6579046435011037772) / (((((((r * 2.04426310338993978564e-15 + 1.4215117583164458887e-7) * r +
+        1.8463183175100546818e-5) * r + 7.868691311456132591e-4) * r + .0148753612908506148525) * r +
+        .13692988092273580531) * r + .59983220655588793769) * r + 1.);
+    }
+    if (q < 0.0) val = -val;
+  }
+  return mu + sigma * val;
+}
+
+// --- log-gamma (Stirling series for x >= 15, upward recurrence below) ---
+function lgammaPos(x) {
+  if (!(x > 0)) return x === 0 ? Infinity : NaN;
+  var prod = 1;
+  while (x < 15) { prod *= x; x += 1; }
+  var shift = prod === 1 ? 0 : Math.log(prod);
+  var z = 1 / (x * x);
+  var series = (1 / 12 + z * (-1 / 360 + z * (1 / 1260 + z * (-1 / 1680 + z * (1 / 1188 + z * (-691 / 360360 + z * (1 / 156 + z * (-3617 / 122400)))))))) / x;
+  return (x - 0.5) * Math.log(x) - x + 0.918938533204672741780329736406 + series - shift;
+}
+function lbeta(a, b) { return lgammaPos(a) + lgammaPos(b) - lgammaPos(a + b); }
+
+// --- regularized incomplete gamma P(a, y) ---
+function pgammaStd(y, a) {
+  if (isNaN(y) || isNaN(a)) return NaN;
+  if (y <= 0) return 0;
+  if (y === Infinity) return 1;
+  var lpre = -y + a * Math.log(y) - lgammaPos(a);
+  if (y < a + 1) {
+    var sum = 1 / a, term = 1 / a;
+    for (var n = 1; n < 100000; n++) { term *= y / (a + n); sum += term; if (Math.abs(term) < Math.abs(sum) * 1e-17) break; }
+    return Math.min(1, sum * Math.exp(lpre));
+  }
+  var FPMIN = 1e-300, b = y + 1 - a, c = 1 / FPMIN, d = 1 / b, h = d;
+  for (var i = 1; i < 100000; i++) {
+    var an = -i * (i - a); b += 2;
+    d = an * d + b; if (Math.abs(d) < FPMIN) d = FPMIN;
+    c = b + an / c; if (Math.abs(c) < FPMIN) c = FPMIN;
+    d = 1 / d; var del = d * c; h *= del;
+    if (Math.abs(del - 1) < 1e-16) break;
+  }
+  return Math.max(0, 1 - Math.exp(lpre) * h);
+}
+function rPgamma(x, shape, rate) {          // R: pgamma(q, shape, rate) -> x / scale with scale = 1/rate
+  if (isNaN(x) || isNaN(shape) || isNaN(rate)) return NaN;
+  if (shape < 0 || rate <= 0) return NaN;
+  var scale = 1 / rate;
+  return pgammaStd(x / scale, shape);
+}
+// --- regularized incomplete beta I_x(a, b), with y = 1 - x supplied exactly ---
+function betacf(a, b, x) {
+  var FPMIN = 1e-300, qab = a + b, qap = a + 1, qam = a - 1, c = 1, d = 1 - qab * x / qap;
+  if (Math.abs(d) < FPMIN) d = FPMIN; d = 1 / d; var h = d;
+  for (var m = 1; m < 100000; m++) {
+    var m2 = 2 * m, aa = m * (b - m) * x / ((qam + m2) * (a + m2));
+    d = 1 + aa * d; if (Math.abs(d) < FPMIN) d = FPMIN; c = 1 + aa / c; if (Math.abs(c) < FPMIN) c = FPMIN;
+    d = 1 / d; h *= d * c;
+    aa = -(a + m) * (qab + m) * x / ((a + m2) * (qap + m2));
+    d = 1 + aa * d; if (Math.abs(d) < FPMIN) d = FPMIN; c = 1 + aa / c; if (Math.abs(c) < FPMIN) c = FPMIN;
+    d = 1 / d; var del = d * c; h *= del;
+    if (Math.abs(del - 1) < 1e-16) break;
+  }
+  return h;
+}
+function ibeta(x, y, a, b) {
+  if (x <= 0) return 0;
+  if (y <= 0) return 1;
+  var lbt = a * Math.log(x) + b * Math.log(y) - lbeta(a, b);
+  if (x < (a + 1) / (a + b + 2)) return Math.exp(lbt) * betacf(a, b, x) / a;
+  return 1 - Math.exp(lbt) * betacf(b, a, y) / b;
+}
+function rPbeta(x, a, b) {
+  if (isNaN(x) || isNaN(a) || isNaN(b)) return NaN;
+  if (a < 0 || b < 0) return NaN;
+  if (x <= 0) return 0;
+  if (x >= 1) return 1;
+  return ibeta(x, 0.5 - x + 0.5, a, b);
+}
+function rPt(x, n) {
+  if (isNaN(x) || isNaN(n)) return NaN;
+  if (n <= 0) return NaN;
+  if (!isFinite(x)) return x < 0 ? 0 : 1;
+  var x2 = x * x, den = n + x2;
+  var val = ibeta(n / den, x2 / den, n / 2, 0.5);     // P(|T| > |x|)
+  val /= 2;
+  return x > 0 ? (0.5 - val + 0.5) : val;
+}
+function rPlnorm(x, ml, sl) { if (isNaN(x) || isNaN(ml) || isNaN(sl)) return NaN; return x > 0 ? rPnorm(Math.log(x), ml, sl) : 0; }
+
+// --- densities ---
+function rDnorm(x, mu, sigma) {
+  if (isNaN(x) || isNaN(mu) || isNaN(sigma)) return NaN;
+  if (sigma <= 0) return sigma < 0 ? NaN : (x === mu ? Infinity : 0);
+  var z = (x - mu) / sigma;
+  if (!isFinite(z)) return 0;
+  return M_1_SQRT_2PI * Math.exp(-0.5 * z * z) / sigma;
+}
+function rDt(x, n) {
+  if (isNaN(x) || isNaN(n) || n <= 0) return NaN;
+  if (!isFinite(x)) return 0;
+  return Math.exp(lgammaPos((n + 1) / 2) - lgammaPos(n / 2) - 0.5 * Math.log(n) - M_LN_SQRT_PI - (n + 1) / 2 * Math.log1p(x * x / n));
+}
+function rDgamma(x, shape, rate) {
+  if (isNaN(x) || isNaN(shape) || isNaN(rate)) return NaN;
+  if (x < 0) return 0;
+  if (x === 0) { if (shape < 1) return Infinity; if (shape > 1) return 0; return rate; }
+  if (!isFinite(x)) return 0;
+  return Math.exp((shape - 1) * Math.log(x) - rate * x + shape * Math.log(rate) - lgammaPos(shape));
+}
+function rDlnorm(x, ml, sl) {
+  if (isNaN(x) || isNaN(ml) || isNaN(sl)) return NaN;
+  if (x <= 0) return 0;
+  var y = (Math.log(x) - ml) / sl;
+  return M_1_SQRT_2PI * Math.exp(-0.5 * y * y) / (x * sl);
+}
+function rDbeta(x, a, b) {
+  if (isNaN(x) || isNaN(a) || isNaN(b)) return NaN;
+  if (x < 0 || x > 1) return 0;
+  if (x === 0) { if (a < 1) return Infinity; if (a > 1) return 0; return Math.exp(-lbeta(a, b)); }
+  if (x === 1) { if (b < 1) return Infinity; if (b > 1) return 0; return Math.exp(-lbeta(a, b)); }
+  return Math.exp((a - 1) * Math.log(x) + (b - 1) * Math.log1p(-x) - lbeta(a, b));
+}
+
+// --- quantiles: safeguarded Newton on the CDF (to ~1e-15 relative) ---
+function invertCdf(F, f, p, x0, lo, hi) {
+  if (isNaN(p) || p < 0 || p > 1) return NaN;
+  var step = Math.max(1, Math.abs(x0)), k;
+  if (lo === -Infinity) { lo = x0 - step; for (k = 0; F(lo) > p && k < 2000; k++) { step *= 2; lo = x0 - step; } }
+  if (hi === Infinity) { step = Math.max(1, Math.abs(x0)); hi = x0 + step; for (k = 0; F(hi) < p && k < 2000; k++) { step *= 2; hi = x0 + step; } }
+  var x = (x0 > lo && x0 < hi) ? x0 : (lo + hi) / 2;
+  for (var it = 0; it < 400; it++) {
+    var Fx = F(x) - p;
+    if (Fx === 0) return x;
+    if (Fx < 0) lo = x; else hi = x;
+    var d = f(x), xn = x - Fx / d;
+    if (!(xn > lo && xn < hi) || !isFinite(xn)) xn = lo + (hi - lo) / 2;
+    if (Math.abs(xn - x) <= 2e-16 * Math.abs(x) || hi - lo <= 2e-16 * Math.abs(x)) return xn;
+    x = xn;
+  }
+  return x;
+}
+function rQt(p, n) {
+  if (p === 0) return -Infinity; if (p === 1) return Infinity;
+  if (p === 0.5) return 0;
+  return invertCdf(function (x) { return rPt(x, n); }, function (x) { return rDt(x, n); }, p, rQnorm(p, 0, 1), -Infinity, Infinity);
+}
+function rQgamma(p, shape, rate) {
+  if (p === 0) return 0; if (p === 1) return Infinity;
+  var scale = 1 / rate;
+  var x0 = Math.max(shape + Math.sqrt(shape) * rQnorm(p, 0, 1), shape * 1e-3);
+  var q = invertCdf(function (y) { return pgammaStd(y, shape); }, function (y) { return rDgamma(y, shape, 1); }, p, x0, 0, Infinity);
+  return q * scale;
+}
+function rQbeta(p, a, b) {
+  if (p === 0) return 0; if (p === 1) return 1;
+  return invertCdf(function (x) { return rPbeta(x, a, b); }, function (x) { return rDbeta(x, a, b); }, p, a / (a + b), 0, 1);
+}
+function rQlnorm(p, ml, sl) { return Math.exp(rQnorm(p, ml, sl)); }
+
+// --- R optim(method = "Nelder-Mead") = nmmin(), default control ---
+function nelderMead(fn, start) {
+  var n = start.length, Bvec = start.slice(), big = 1.0e+35;
+  var abstol = -Infinity, intol = 1.4901161193847656e-08, alpha = 1, bet = 0.5, gamm = 2, maxit = 500;
+  var P = []; for (var r = 0; r <= n; r++) P.push(new Array(n + 2).fill(0));
+  var f = fn(Bvec);
+  if (!isFinite(f)) throw new Error('function cannot be evaluated at initial parameters');
+  var funcount = 1, convtol = intol * (Math.abs(f) + intol), n1 = n + 1, C = n + 2, i, j, L, H, VH, VL, VR, temp, size, oldsize, step, trystep, calcvert, fail = 0;
+  P[n1 - 1][0] = f;
+  for (i = 0; i < n; i++) P[i][0] = Bvec[i];
+  L = 1; size = 0.0; step = 0.0;
+  for (i = 0; i < n; i++) if (0.1 * Math.abs(Bvec[i]) > step) step = 0.1 * Math.abs(Bvec[i]);
+  if (step === 0.0) step = 0.1;
+  for (j = 2; j <= n1; j++) {
+    for (i = 0; i < n; i++) P[i][j - 1] = Bvec[i];
+    trystep = step;
+    while (P[j - 2][j - 1] === Bvec[j - 2]) { P[j - 2][j - 1] = Bvec[j - 2] + trystep; trystep *= 10; }
+    size += trystep;
+  }
+  oldsize = size; calcvert = true;
+  do {
+    if (calcvert) {
+      for (j = 0; j < n1; j++) if (j + 1 !== L) {
+        for (i = 0; i < n; i++) Bvec[i] = P[i][j];
+        f = fn(Bvec); if (!isFinite(f)) f = big; funcount++; P[n1 - 1][j] = f;
+      }
+      calcvert = false;
+    }
+    VL = P[n1 - 1][L - 1]; VH = VL; H = L;
+    for (j = 1; j <= n1; j++) if (j !== L) {
+      f = P[n1 - 1][j - 1];
+      if (f < VL) { L = j; VL = f; }
+      if (f > VH) { H = j; VH = f; }
+    }
+    if (VH <= VL + convtol || VL <= abstol) break;
+    for (i = 0; i < n; i++) {
+      temp = -P[i][H - 1];
+      for (j = 0; j < n1; j++) temp += P[i][j];
+      P[i][C - 1] = temp / n;
+    }
+    for (i = 0; i < n; i++) Bvec[i] = (1.0 + alpha) * P[i][C - 1] - alpha * P[i][H - 1];
+    f = fn(Bvec); if (!isFinite(f)) f = big; funcount++;
+    VR = f;
+    if (VR < VL) {
+      P[n1 - 1][C - 1] = f;
+      for (i = 0; i < n; i++) { f = gamm * Bvec[i] + (1 - gamm) * P[i][C - 1]; P[i][C - 1] = Bvec[i]; Bvec[i] = f; }
+      f = fn(Bvec); if (!isFinite(f)) f = big; funcount++;
+      if (f < VR) { for (i = 0; i < n; i++) P[i][H - 1] = Bvec[i]; P[n1 - 1][H - 1] = f; }
+      else { for (i = 0; i < n; i++) P[i][H - 1] = P[i][C - 1]; P[n1 - 1][H - 1] = VR; }
+    } else {
+      if (VR < VH) { for (i = 0; i < n; i++) P[i][H - 1] = Bvec[i]; P[n1 - 1][H - 1] = VR; }
+      for (i = 0; i < n; i++) Bvec[i] = (1 - bet) * P[i][H - 1] + bet * P[i][C - 1];
+      f = fn(Bvec); if (!isFinite(f)) f = big; funcount++;
+      if (f < P[n1 - 1][H - 1]) { for (i = 0; i < n; i++) P[i][H - 1] = Bvec[i]; P[n1 - 1][H - 1] = f; }
+      else if (VR >= VH) {
+        calcvert = true; size = 0.0;
+        for (j = 0; j < n1; j++) if (j + 1 !== L) {
+          for (i = 0; i < n; i++) { P[i][j] = bet * (P[i][j] - P[i][L - 1]) + P[i][L - 1]; size += Math.abs(P[i][j] - P[i][L - 1]); }
+        }
+        if (size < oldsize) oldsize = size; else { fail = 10; break; }
+      }
+    }
+  } while (funcount <= maxit);
+  var par = []; for (i = 0; i < n; i++) par.push(P[i][L - 1]);
+  if (funcount > maxit) fail = 1;
+  return { par: par, value: P[n1 - 1][L - 1], fail: fail, counts: funcount };
+}
+
+// --- R approx(x, y, xout, ties) with rule = 1 (NA outside), x already non-decreasing ---
+function rApprox(x, y, xout, ties) {
+  var ux = [], uy = [], i = 0;
+  while (i < x.length) {
+    var j = i, grp = [];
+    while (j < x.length && x[j] === x[i]) { grp.push(y[j]); j++; }
+    ux.push(x[i]);
+    if (grp.length === 1) uy.push(grp[0]);
+    else if (ties === 'min') uy.push(Math.min.apply(null, grp));
+    else uy.push(rSum(grp) / grp.length);
+    i = j;
+  }
+  return xout.map(function (v) {
+    var lo = 0, hi = ux.length - 1;
+    if (isNaN(v) || v < ux[lo] || v > ux[hi]) return NaN;
+    while (lo < hi - 1) { var mid = Math.floor((lo + hi) / 2); if (v < ux[mid]) hi = mid; else lo = mid; }
+    if (v === ux[hi]) return uy[hi];
+    if (v === ux[lo]) return uy[lo];
+    return uy[lo] + (uy[hi] - uy[lo]) * ((v - ux[lo]) / (ux[hi] - ux[lo]));
+  });
+}
+// R seq(from, to, length.out = n)
+function rSeq(from, to, n) {
+  if (n === 1) return [from];
+  if (n === 2) return [from, to];
+  if (from === to) return new Array(n).fill(from);
+  var out = [from], n1 = n - 1, by = (to - from) / n1;
+  for (var k = 1; k <= n - 2; k++) out.push(from + k * by);
+  out.push(to);
+  return out;
+}
+
+// --- SHELF fitdist() for one expert ---
+function shelfCheckInputs(vals, probs, lower, upper, tdf) {
+  if (!vals || !probs || vals.length !== probs.length) return 'Each elicited value needs a probability.';
+  if (probs.length < 1) return 'need at least one elicited probability';
+  for (var i = 0; i < vals.length; i++) {
+    if (typeof vals[i] !== 'number' || !isFinite(vals[i])) return 'Elicited values must be finite numbers.';
+    if (typeof probs[i] !== 'number' || !isFinite(probs[i])) return 'Elicited probabilities must be finite numbers.';
+  }
+  if (isNaN(lower) || isNaN(upper) || lower === Infinity || upper === -Infinity) return 'Limits must be numbers (leave blank for no limit).';
+  if (!(typeof tdf === 'number' && isFinite(tdf))) return 'Student-t degrees of freedom must be a number.';
+  if (Math.min.apply(null, probs) < 0 || Math.max.apply(null, probs) > 1) return 'probabilities must be between 0 and 1';
+  if (Math.min.apply(null, vals) < lower) return 'elicited parameter values cannot be smaller than lower parameter limit';
+  if (Math.max.apply(null, vals) > upper) return 'elicited parameter values cannot be greater than upper parameter limit';
+  if (tdf <= 0) return 'Student-t degrees of freedom must be greater than 0';
+  var inc = probs.map(function (p) { return p > 0 && p < 1; });
+  if (!inc.some(Boolean)) return 'need at least one probability between 0 and 1';
+  var pi = probs.filter(function (p, k) { return inc[k]; });
+  if (!(Math.min.apply(null, pi) < 0.4 && Math.max.apply(null, pi) > 0.6)) {
+    return 'At least one elicited probability must be below 0.4 and one above 0.6 (SHELF then fits only an exponential distribution, which this app does not offer).';
+  }
+  for (i = 1; i < probs.length; i++) if (probs[i] - probs[i - 1] < 0) return 'probabilities must be specified in ascending order';
+  for (i = 1; i < vals.length; i++) if (vals[i] - vals[i - 1] <= 0) return 'parameter values must be specified in ascending order';
+  return null;
+}
+function shelfFitdist(vals, probs, lower, upper, tdf) {
+  if (lower === undefined || lower === null) lower = -Infinity;
+  if (upper === undefined || upper === null) upper = Infinity;
+  if (tdf === undefined || tdf === null) tdf = 3;
+  var err = shelfCheckInputs(vals, probs, lower, upper, tdf);
+  var res = { ok: false, error: err, vals: vals, probs: probs, lower: lower, upper: upper, tdf: tdf, families: {}, best: null };
+  if (err) return res;
+  try {
+    var v = [], p = [], w = [];
+    for (var i = 0; i < probs.length; i++) if (probs[i] > 0 && probs[i] < 1) { v.push(vals[i]); p.push(probs[i]); w.push(1); }
+    var minprob = Math.min.apply(null, p), maxprob = Math.max.apply(null, p);
+    var minvals = Math.min.apply(null, v), maxvals = Math.max.apply(null, v);
+    var qfit = rApprox(p, v, [0.4, 0.5, 0.6], 'mean');
+    var l = qfit[0], u = qfit[2];
+    var minq = rQnorm(minprob, 0, 1), maxq = rQnorm(maxprob, 0, 1);
+    var m = (minvals * maxq - maxvals * minq) / (maxq - minq);
+    var vv = Math.pow((maxvals - minvals) / (maxq - minq), 2);
+    var mlog = (Math.log(minvals - lower) * maxq - Math.log(maxvals - lower) * minq) / (maxq - minq);
+    var mlogMirror = (Math.log(upper - maxvals) * (1 - minq) - Math.log(upper - minvals) * (1 - maxq)) / (maxq - minq);
+    var ssqOf = function (cdf, vals2, probs2) {
+      return function (par) {
+        var t = new Array(vals2.length);
+        for (var k = 0; k < vals2.length; k++) { var d = cdf(vals2[k], par) - probs2[k]; t[k] = w[k] * (d * d); }
+        return rSum(t);
+      };
+    };
+    var put = function (fam, fit, params) { res.families[fam] = { fitted: true, params: params, ssq: fit.value, fail: fit.fail }; };
+    var fNormal = ssqOf(function (x, par) { return rPnorm(x, par[0], Math.exp(par[1])); }, v, p);
+    var fit = nelderMead(fNormal, [m, 0.5 * Math.log(vv)]);
+    put('normal', fit, [fit.par[0], Math.exp(fit.par[1])]);
+    fit = nelderMead(ssqOf(function (x, par) { return rPt((x - par[0]) / Math.exp(par[1]), tdf); }, v, p), [m, 0.5 * Math.log(vv)]);
+    put('t', fit, [fit.par[0], Math.exp(fit.par[1])]);
+    if (lower > -Infinity) {
+      var vs1 = v.map(function (x) { return x - lower; }), ms1 = m - lower;
+      fit = nelderMead(ssqOf(function (x, par) { return rPgamma(x, Math.exp(par[0]), Math.exp(par[1])); }, vs1, p),
+        [Math.log(ms1 * ms1 / vv), Math.log(ms1 / vv)]);
+      put('gamma', fit, [Math.exp(fit.par[0]), Math.exp(fit.par[1])]);
+      var std = ((Math.log(u - lower) - Math.log(l - lower)) / 1.35);
+      fit = nelderMead(ssqOf(function (x, par) { return rPlnorm(x, par[0], Math.exp(par[1])); }, vs1, p), [mlog, Math.log(std)]);
+      put('lognormal', fit, [fit.par[0], Math.exp(fit.par[1])]);
+      fit = nelderMead(ssqOf(function (x, par) { return rPt((Math.log(x) - par[0]) / Math.exp(par[1]), tdf); }, vs1, p), [Math.log(ms1), Math.log(std)]);
+      put('logt', fit, [fit.par[0], Math.exp(fit.par[1])]);
+    }
+    if (lower > -Infinity && upper < Infinity) {
+      var rng = upper - lower;
+      var vs2 = v.map(function (x) { return (x - lower) / rng; });
+      var ms2 = (m - lower) / rng, v2 = vv / Math.pow(rng, 2);
+      var alp = Math.abs(Math.pow(ms2, 3) / v2 * (1 / ms2 - 1) - ms2), bt = Math.abs(alp / ms2 - alp);
+      if (p.every(function (pp, k) { return pp === vs2[k]; })) { alp = 1; bt = 1; }
+      fit = nelderMead(ssqOf(function (x, par) { return rPbeta(x, Math.exp(par[0]), Math.exp(par[1])); }, vs2, p), [Math.log(alp), Math.log(bt)]);
+      put('beta', fit, [Math.exp(fit.par[0]), Math.exp(fit.par[1])]);
+    }
+    if (upper < Infinity) {
+      var vm_ = v.map(function (x) { return upper - x; }), pm_ = p.map(function (x) { return 1 - x; }), mM = upper - m;
+      fit = nelderMead(ssqOf(function (x, par) { return rPgamma(x, Math.exp(par[0]), Math.exp(par[1])); }, vm_, pm_), [Math.log(mM * mM / vv), Math.log(mM / vv)]);
+      put('mirrorgamma', fit, [Math.exp(fit.par[0]), Math.exp(fit.par[1])]);
+      var stdM = ((Math.log(upper - l) - Math.log(upper - u)) / 1.35);
+      fit = nelderMead(ssqOf(function (x, par) { return rPlnorm(x, par[0], Math.exp(par[1])); }, vm_, pm_), [mlogMirror, Math.log(stdM)]);
+      put('mirrorlognormal', fit, [fit.par[0], Math.exp(fit.par[1])]);
+      fit = nelderMead(ssqOf(function (x, par) { return rPt((Math.log(x) - par[0]) / Math.exp(par[1]), tdf); }, vm_, pm_), [Math.log(mM), Math.log(stdM)]);
+      put('mirrorlogt', fit, [fit.par[0], Math.exp(fit.par[1])]);
+    }
+  } catch (e) {
+    return { ok: false, error: 'SHELF would stop here: ' + e.message, vals: vals, probs: probs, lower: lower, upper: upper, tdf: tdf, families: {}, best: null };
+  }
+  var best = null, bestSsq = Infinity;
+  SHELF_FAMILIES.forEach(function (f) {
+    if (!res.families[f]) res.families[f] = { fitted: false };
+    else if (res.families[f].ssq < bestSsq) { bestSsq = res.families[f].ssq; best = f; }
+  });
+  res.ok = true; res.best = best;
+  return res;
+}
+
+// --- one expert's chosen distribution (SHELF expertquantiles/expertprobs/expertdensity semantics) ---
+function shelfExpert(fit, family) {
+  var fam = family === 'best' || !family ? fit.best : family;
+  if (!fit.families[fam] || !fit.families[fam].fitted) return null;
+  return { family: fam, params: fit.families[fam].params.slice(), lower: fit.lower, upper: fit.upper, tdf: fit.tdf };
+}
+function shelfQ(e, q) {
+  var a = e.params[0], b = e.params[1], df = e.tdf;
+  var xl = e.lower === -Infinity ? 0 : e.lower, xu = e.upper;
+  switch (e.family) {
+    case 'normal': return rQnorm(q, a, b);
+    case 't': return a + b * rQt(q, df);
+    case 'gamma': return xl + rQgamma(q, a, b);
+    case 'lognormal': return xl + rQlnorm(q, a, b);
+    case 'logt': return xl + Math.exp(a + b * rQt(q, df));
+    case 'beta': xu = e.upper === Infinity ? 1 : e.upper; return xl + (xu - xl) * rQbeta(q, a, b);
+    case 'mirrorgamma': return xu - rQgamma(1 - q, a, b);
+    case 'mirrorlognormal': return xu - rQlnorm(1 - q, a, b);
+    case 'mirrorlogt': return xu - Math.exp(a + b * rQt(1 - q, df));
+  }
+  return NaN;
+}
+function shelfP(e, x) {
+  var a = e.params[0], b = e.params[1], df = e.tdf;
+  var xl = e.lower === -Infinity ? 0 : e.lower, xu = e.upper;
+  switch (e.family) {
+    case 'normal': return rPnorm(x, a, b);
+    case 't': return rPt((x - a) / b, df);
+    case 'gamma': return rPgamma(x - xl, a, b);
+    case 'lognormal': return rPlnorm(x - xl, a, b);
+    case 'logt': return x <= xl ? 0 : rPt((Math.log(Math.abs(x - xl)) - a) / b, df);
+    case 'beta': xu = e.upper === Infinity ? 1 : e.upper; return rPbeta((x - xl) / (xu - xl), a, b);
+    case 'mirrorgamma': return 1 - rPgamma(xu - x, a, b);
+    case 'mirrorlognormal': return 1 - rPlnorm(xu - x, a, b);
+    case 'mirrorlogt': return x >= xu ? 1 : 1 - rPt((Math.log(Math.abs(xu - x)) - a) / b, df);
+  }
+  return NaN;
+}
+function shelfD(e, x) {
+  var a = e.params[0], b = e.params[1], df = e.tdf;
+  var xl = e.lower === -Infinity ? 0 : e.lower, xu = e.upper;
+  switch (e.family) {
+    case 'normal': return rDnorm(x, a, b);
+    case 't': return rDt((x - a) / b, df) / b;
+    case 'gamma': return rDgamma(x - xl, a, b);
+    case 'lognormal': return rDlnorm(x - xl, a, b);
+    case 'logt': return x <= xl ? 0 : rDt((Math.log(Math.abs(x - xl)) - a) / b, df) / ((x - xl) * b);
+    case 'beta': xu = e.upper === Infinity ? 1 : e.upper; return 1 / (xu - xl) * rDbeta((x - xl) / (xu - xl), a, b);
+    case 'mirrorgamma': return rDgamma(xu - x, a, b);
+    case 'mirrorlognormal': return rDlnorm(xu - x, a, b);
+    case 'mirrorlogt': return x >= xu ? 0 : rDt((Math.log(Math.abs(xu - x)) - a) / b, df) / ((xu - x) * b);
+  }
+  return NaN;
+}
+
+// --- linear pool (SHELF plinearpool / qlinearpool) ---
+function shelfCheckWeights(w) {
+  if (!w.every(function (x) { return typeof x === 'number' && isFinite(x); })) return 'Expert weights must be numbers.';
+  if (Math.min.apply(null, w) < 0 || Math.max.apply(null, w) <= 0) return 'expert weights must be non-negative, and at least one weight must be greater than 0.';
+  return null;
+}
+function shelfPlinearpool(experts, x, w) {
+  var err = shelfCheckWeights(w); if (err) throw new Error(err);
+  var sw = rSum(w), wn = w.map(function (z) { return z / sw; });
+  return x.map(function (xx) { return rSum(experts.map(function (e, i) { return shelfP(e, xx) * wn[i]; })); });
+}
+function shelfQlinearpool(experts, q, w) {
+  return q.map(function (qq) {
+    var qi = experts.map(function (e) { return shelfQ(e, qq); });
+    var mn = Math.min.apply(null, qi), mx = Math.max.apply(null, qi);
+    var x = rSeq(mn - Math.abs(0.001 * mn), mx + Math.abs(0.001 * mx), 10000);
+    var px = shelfPlinearpool(experts, x, w);
+    return rApprox(px, x, [qq], 'min')[0];
+  });
+}
+function shelfDlinearpool(experts, x, w) {
+  var err = shelfCheckWeights(w); if (err) throw new Error(err);
+  var sw = rSum(w), wn = w.map(function (z) { return z / sw; });
+  return x.map(function (xx) { return rSum(experts.map(function (e, i) { return wn[i] * shelfD(e, xx); })); });
+}
+
+// --- SHELF elicit() roulette: chips -> (values, probabilities) ---
+function shelfRoulette(chips, lower, upper) {
+  var nb = chips.length, bw = (upper - lower) / nb;
+  var right = rSeq(lower + bw, upper, nb), total = 0, cum = 0, vals = [], probs = [];
+  chips.forEach(function (c) { total += c; });
+  if (!(total > 0)) return null;
+  for (var i = 0; i < nb; i++) {
+    cum += chips[i];
+    var pr = cum / total;
+    if (pr > 0 && pr < 1) { vals.push(right[i]); probs.push(pr); }
+  }
+  return { vals: vals, probs: probs, lower: lower, upper: upper };
+}
+
+// --- R code for a fitted distribution (full precision; evaluates the density at x) ---
+function rNum(x) { return x === Infinity ? 'Inf' : x === -Infinity ? '-Inf' : String(x); }
+function shelfRCode(e, name, fit) {
+  var a = String(e.params[0]), b = String(e.params[1]), df = String(e.tdf);
+  var L = String(e.lower === -Infinity ? 0 : e.lower), U = String(e.upper === Infinity ? 1 : e.upper), body;
+  switch (e.family) {
+    case 'normal': body = 'dnorm(x, mean = ' + a + ', sd = ' + b + ')'; break;
+    case 't': body = 'dt((x - ' + a + ') / ' + b + ', df = ' + df + ') / ' + b; break;
+    case 'gamma': body = 'dgamma(x - ' + L + ', shape = ' + a + ', rate = ' + b + ')'; break;
+    case 'lognormal': body = 'dlnorm(x - ' + L + ', meanlog = ' + a + ', sdlog = ' + b + ')'; break;
+    case 'logt': body = 'ifelse(x > ' + L + ', dt((log(abs(x - ' + L + ')) - ' + a + ') / ' + b + ', df = ' + df + ') / ((x - ' + L + ') * ' + b + '), 0)'; break;
+    case 'beta': body = '1 / (' + U + ' - ' + L + ') * dbeta((x - ' + L + ') / (' + U + ' - ' + L + '), shape1 = ' + a + ', shape2 = ' + b + ')'; break;
+    case 'mirrorgamma': body = 'dgamma(' + U + ' - x, shape = ' + a + ', rate = ' + b + ')'; break;
+    case 'mirrorlognormal': body = 'dlnorm(' + U + ' - x, meanlog = ' + a + ', sdlog = ' + b + ')'; break;
+    case 'mirrorlogt': body = 'ifelse(x < ' + U + ', dt((log(abs(' + U + ' - x)) - ' + a + ') / ' + b + ', df = ' + df + ') / ((' + U + ' - x) * ' + b + '), 0)'; break;
+  }
+  return '# Prior for ' + (name || 'theta') + ': ' + SHELF_LABELS[e.family] + ' fitted by least squares (SHELF fitdist method)\n' +
+    'prior_density <- function(x) ' + body + '\n' +
+    (fit ? '# Refit in R: fit <- SHELF::fitdist(vals = c(' + fit.vals.map(rNum).join(', ') + '), probs = c(' +
+      fit.probs.map(rNum).join(', ') + '), lower = ' + rNum(fit.lower) + ', upper = ' + rNum(fit.upper) + ', tdf = ' + rNum(fit.tdf) + ')\n' : '');
+}
+
+// ===== Page inputs -> SHELF fit =====
+// Strict number parsing: the whole field must be a number (no trailing text).
+function strictNumber(s) {
+  s = String(s === undefined || s === null ? '' : s).trim();
+  if (!/^[+-]?(\d+\.?\d*|\.\d+)([eE][+-]?\d+)?$/.test(s)) return NaN;
+  return Number(s);
+}
+function parseLimit(s, def) {
+  s = String(s === undefined || s === null ? '' : s).trim();
+  if (s === '') return def;
+  if (/^[+-]?inf(inity)?$/i.test(s)) return s.charAt(0) === '-' ? -Infinity : Infinity;
+  return strictNumber(s);
+}
+function parseNumberList(s) {
+  s = String(s || '').trim();
+  if (s === '') return [];
+  return s.split(/[,;\s]+/).filter(function (t) { return t !== ''; }).map(strictNumber);
+}
+var Q_ROWS = [['pLower', 'qLower'], ['pQ1', 'qQ1'], ['pMedian', 'qMedian'], ['pQ3', 'qQ3'], ['pUpper', 'qUpper']];
+
+// Returns { vals, probs, lower, upper, tdf } (+ summaries used by the Advanced tab), or null if nothing was entered.
+function getQuantiles() {
+  var method = document.getElementById('elicitMethod').value;
+  var tdf = strictNumber(document.getElementById('tDf').value);
+  var q;
+  if (method === 'roulette') {
+    q = rouletteToQuantiles();
+    if (!q) return null;
+    q.tdf = tdf;
+  } else {
+    var vals = [], probs = [];
+    Q_ROWS.forEach(function (r) {
+      var ps = document.getElementById(r[0]).value, vs = document.getElementById(r[1]).value;
+      if (String(ps).trim() === '' && String(vs).trim() === '') return;
+      probs.push(strictNumber(ps)); vals.push(strictNumber(vs));
+    });
+    if (!vals.length) return null;
+    q = { vals: vals, probs: probs,
+          lower: parseLimit(document.getElementById('limLower').value, -Infinity),
+          upper: parseLimit(document.getElementById('limUpper').value, Infinity), tdf: tdf };
+  }
+  addQuantileSummaries(q);
+  return q;
+}
+function addQuantileSummaries(q) {
+  var ok = q.vals.every(isFinite) && q.probs.every(isFinite);
+  var s = ok && q.vals.length > 1 ? rApprox(q.probs, q.vals, [0.25, 0.5, 0.75], 'mean') : [NaN, NaN, NaN];
+  q.q1 = s[0]; q.median = s[1]; q.q3 = s[2];
+  return q;
+}
+function validateQuantiles(q) {
+  if (!q) return 'Enter at least one probability and value.';
+  return shelfCheckInputs(q.vals, q.probs, q.lower, q.upper, q.tdf);
+}
+function fmtNum(x, d) { return isFinite(x) ? String(+x.toPrecision(d || 4)) : String(x); }
+function namedParams(e) {
+  var o = {}, names = SHELF_PARAM_NAMES[e.family];
+  o[names[0]] = e.params[0]; o[names[1]] = e.params[1];
+  if (e.family === 't' || e.family === 'logt' || e.family === 'mirrorlogt') o.df = e.tdf;
+  if (e.family === 'normal') { o.mu = e.params[0]; o.sigma = e.params[1]; }   // used by the Advanced tab
+  return o;
+}
+function paramString(e) {
+  var names = SHELF_PARAM_NAMES[e.family];
+  var s = names[0] + '=' + fmtNum(e.params[0]) + ', ' + names[1] + '=' + fmtNum(e.params[1]);
+  if (e.family === 't' || e.family === 'logt' || e.family === 'mirrorlogt') s += ', df=' + fmtNum(e.tdf);
+  return s;
+}
+// Plot range for one or more fitted distributions: 0.1% to 99.9% quantiles, within finite limits.
+function densityGrid(experts, n) {
+  var lo = Infinity, hi = -Infinity;
+  experts.forEach(function (e) {
+    var a = shelfQ(e, 0.001), b = shelfQ(e, 0.999);
+    if (isFinite(e.lower)) a = Math.max(a, e.lower);
+    if (isFinite(e.upper)) b = Math.min(b, e.upper);
+    if (a < lo) lo = a; if (b > hi) hi = b;
+  });
+  return linspace(lo, hi, n || 200);
+}
+function makeFitRow(fit, fam, grid) {
+  var e = shelfExpert(fit, fam);
+  var g = grid || densityGrid([e], 200);
+  return { key: fam, family: SHELF_LABELS[fam], expert: e, params: namedParams(e), paramStr: paramString(e),
+           ssq: fit.families[fam].ssq, grid: g, pdf: g.map(function (x) { return shelfD(e, x); }), fit: fit };
+}
+// All fitted families (sorted by sum of squares); empty list if SHELF would not fit.
+function fitAllDistributions(q) {
+  var fit = shelfFitdist(q.vals, q.probs, q.lower, q.upper, q.tdf);
+  if (!fit.ok) return [];
+  var rows = SHELF_FAMILIES.filter(function (f) { return fit.families[f].fitted; }).map(function (f) { return makeFitRow(fit, f); });
+  rows.sort(function (a, b) { return a.ssq - b.ssq; });
+  rows.fit = fit;
+  return rows;
+}
+function selectBestFit(fits) {
+  if (!fits || !fits.length) return null;
+  for (var i = 0; i < fits.length; i++) if (fits[i].key === fits.fit.best) return fits[i];
+  return fits[0];
+}
+
+// ===== Roulette =====
+
+function rebuildRoulette() {
+  var min = parseFloat(document.getElementById('rouletteMin').value);
+  var max = parseFloat(document.getElementById('rouletteMax').value);
+  var nBins = parseInt(document.getElementById('rouletteBins').value);
+  if (isNaN(min) || isNaN(max) || isNaN(nBins) || min >= max || nBins < 3) return;
+
+  var edges = [];
+  var step = (max - min) / nBins;
+  for (var i = 0; i <= nBins; i++) edges.push(min + i * step);
+
+  appState.rouletteBinEdges = edges;
+  appState.rouletteChips = new Array(nBins).fill(0);
+  renderRoulette();
+}
+
+function renderRoulette() {
+  var grid = document.getElementById('rouletteGrid');
+  grid.innerHTML = '';
+  var nBins = appState.rouletteChips.length;
+  grid.style.gridTemplateColumns = 'repeat(' + nBins + ', 1fr)';
+
+  for (var i = 0; i < nBins; i++) {
+    var bin = document.createElement('div');
+    bin.className = 'roulette-bin';
+    bin.setAttribute('role', 'button');
+    bin.setAttribute('tabindex', '0');
+    bin.setAttribute('aria-label', 'Bin ' + (i + 1) + ': ' + appState.rouletteBinEdges[i].toFixed(2) + ' to ' + appState.rouletteBinEdges[i + 1].toFixed(2) + ', chips: ' + appState.rouletteChips[i]);
+    bin.dataset.idx = i;
+
+    var label = document.createElement('div');
+    label.className = 'bin-label';
+    label.textContent = appState.rouletteBinEdges[i].toFixed(2) + ' - ' + appState.rouletteBinEdges[i + 1].toFixed(2);
+    bin.appendChild(label);
+
+    var count = document.createElement('div');
+    count.className = 'chip-count';
+    count.textContent = appState.rouletteChips[i];
+    bin.appendChild(count);
+
+    var dots = document.createElement('div');
+    dots.className = 'chip-dots';
+    for (var j = 0; j < Math.min(appState.rouletteChips[i], 10); j++) {
+      var dot = document.createElement('div');
+      dot.className = 'chip-dot';
+      dots.appendChild(dot);
+    }
+    bin.appendChild(dots);
+
+    bin.addEventListener('click', onBinClick);
+    bin.addEventListener('contextmenu', onBinRightClick);
+    bin.addEventListener('keydown', onBinKeydown);
+    grid.appendChild(bin);
+  }
+  updateRouletteInfo();
+}
+
+function onBinClick(e) {
+  var idx = parseInt(e.currentTarget.dataset.idx);
+  if (e.shiftKey) {
+    appState.rouletteChips[idx] = Math.max(0, appState.rouletteChips[idx] - 1);
+  } else {
+    appState.rouletteChips[idx]++;
+  }
+  renderRoulette();
+  onQuantileChange();
+}
+
+function onBinRightClick(e) {
+  e.preventDefault();
+  var idx = parseInt(e.currentTarget.dataset.idx);
+  appState.rouletteChips[idx] = Math.max(0, appState.rouletteChips[idx] - 1);
+  renderRoulette();
+  onQuantileChange();
+}
+
+function onBinKeydown(e) {
+  if (e.key === 'Enter' || e.key === ' ') {
+    e.preventDefault();
+    var idx = parseInt(e.currentTarget.dataset.idx);
+    appState.rouletteChips[idx]++;
+    renderRoulette();
+    onQuantileChange();
+  }
+}
+
+function clearRoulette() {
+  appState.rouletteChips = appState.rouletteChips.map(function() { return 0; });
+  renderRoulette();
+  onQuantileChange();
+}
+
+function updateRouletteInfo() {
+  var total = appState.rouletteChips.reduce(function(a, b) { return a + b; }, 0);
+  document.getElementById('rouletteChipInfo').textContent = 'Chips placed: ' + total;
+  document.getElementById('rouletteTotalChips').value = total;
+}
+
+// SHELF elicit() convention: P(X <= right edge of bin i) = chips in bins 1..i / total chips; the range gives the limits.
+function rouletteToQuantiles() {
+  var min = strictNumber(document.getElementById('rouletteMin').value);
+  var max = strictNumber(document.getElementById('rouletteMax').value);
+  if (!(min < max) || !appState.rouletteChips.length) return null;
+  return shelfRoulette(appState.rouletteChips, min, max);
+}
+
+// ===== Aggregation =====
+
+function linearPool(pdfs, grid, weights) {
+  var n = pdfs.length;
+  if (!weights) {
+    weights = new Array(n);
+    for (var w = 0; w < n; w++) weights[w] = 1.0 / n;
+  }
+  var result = new Array(grid.length).fill(0);
+  for (var i = 0; i < n; i++) {
+    for (var j = 0; j < grid.length; j++) {
+      result[j] += weights[i] * pdfs[i][j];
+    }
+  }
+  return result;
+}
+
+function logPool(pdfs, grid, weights) {
+  var n = pdfs.length;
+  if (!weights) {
+    weights = new Array(n);
+    for (var w = 0; w < n; w++) weights[w] = 1.0 / n;
+  }
+  var logResult = new Array(grid.length).fill(0);
+  for (var i = 0; i < n; i++) {
+    for (var j = 0; j < grid.length; j++) {
+      logResult[j] += weights[i] * Math.log(Math.max(pdfs[i][j], 1e-300));
+    }
+  }
+  var result = logResult.map(function(v) { return Math.exp(v); });
+  var integral = trapezoid(result, grid);
+  if (integral > 0) {
+    result = result.map(function(v) { return v / integral; });
+  }
+  return result;
+}
+
+// ===== Prior-Posterior =====
+
+function conjugateNormalUpdate(muPrior, sigmaPrior, thetaData, seData) {
+  var precPrior = 1.0 / (sigmaPrior * sigmaPrior);
+  var precData = 1.0 / (seData * seData);
+  var precPost = precPrior + precData;
+  var sigmaPost = 1.0 / Math.sqrt(precPost);
+  var muPost = (precPrior * muPrior + precData * thetaData) / precPost;
+  var shrinkage = 1.0 - (precPrior / precPost);
+  return {
+    mu_post: muPost,
+    sigma_post: sigmaPost,
+    shrinkage: shrinkage,
+    ci_lo: muPost - 1.96 * sigmaPost,
+    ci_hi: muPost + 1.96 * sigmaPost
+  };
+}
+
+function gridPosterior(grid, priorPDF, thetaData, seData) {
+  var likelihood = grid.map(function(x) { return normalPDF(x, thetaData, seData); });
+  var unnorm = [];
+  for (var i = 0; i < grid.length; i++) {
+    unnorm.push(priorPDF[i] * likelihood[i]);
+  }
+  var integral = trapezoid(unnorm, grid);
+  if (integral > 0) {
+    return unnorm.map(function(v) { return v / integral; });
+  }
+  return unnorm;
+}
+
+// ===== Export Generation =====
+
+function generateRCode(exportObj) {
+  return shelfRCode(exportObj.expert, exportObj.parameter || 'theta', exportObj.fit);
+}
+
+function generatePythonCode(exportObj) {
+  var e = exportObj.expert, name = exportObj.parameter || 'theta';
+  var a = String(e.params[0]), b = String(e.params[1]), df = String(e.tdf);
+  var L = String(e.lower === -Infinity ? 0 : e.lower), U = String(e.upper);
+  var head = '# Prior for ' + name + ': ' + SHELF_LABELS[e.family] + ' (SHELF fitdist least squares)\n';
+  switch (e.family) {
+    case 'normal': return head + 'from scipy.stats import norm\nprior = norm(loc=' + a + ', scale=' + b + ')';
+    case 't': return head + 'from scipy.stats import t\nprior = t(df=' + df + ', loc=' + a + ', scale=' + b + ')';
+    case 'gamma': return head + 'from scipy.stats import gamma\nprior = gamma(a=' + a + ', loc=' + L + ', scale=1/' + b + ')';
+    case 'lognormal': return head + 'from scipy.stats import lognorm\nimport numpy as np\nprior = lognorm(s=' + b + ', loc=' + L + ', scale=np.exp(' + a + '))';
+    case 'beta': return head + 'from scipy.stats import beta\nprior = beta(a=' + a + ', b=' + b + ', loc=' + L + ', scale=' + U + ' - ' + L + ')';
+    case 'logt': return head + '# X = ' + L + ' + exp(Y), Y ~ Student-t(df=' + df + ', loc=' + a + ', scale=' + b + ')\nfrom scipy.stats import t\nY = t(df=' + df + ', loc=' + a + ', scale=' + b + ')';
+    case 'mirrorgamma': return head + '# X = ' + U + ' - Y\nfrom scipy.stats import gamma\nY = gamma(a=' + a + ', scale=1/' + b + ')';
+    case 'mirrorlognormal': return head + '# X = ' + U + ' - Y\nfrom scipy.stats import lognorm\nimport numpy as np\nY = lognorm(s=' + b + ', scale=np.exp(' + a + '))';
+    case 'mirrorlogt': return head + '# X = ' + U + ' - exp(Y)\nfrom scipy.stats import t\nY = t(df=' + df + ', loc=' + a + ', scale=' + b + ')';
+  }
+  return head;
+}
+
+// ===== SHA-256 (FIPS 180-4) =====
+function sha256Hex(str) {
+  var K = [0x428a2f98, 0x71374491, 0xb5c0fbcf, 0xe9b5dba5, 0x3956c25b, 0x59f111f1, 0x923f82a4, 0xab1c5ed5, 0xd807aa98, 0x12835b01,
+    0x243185be, 0x550c7dc3, 0x72be5d74, 0x80deb1fe, 0x9bdc06a7, 0xc19bf174, 0xe49b69c1, 0xefbe4786, 0x0fc19dc6, 0x240ca1cc, 0x2de92c6f,
+    0x4a7484aa, 0x5cb0a9dc, 0x76f988da, 0x983e5152, 0xa831c66d, 0xb00327c8, 0xbf597fc7, 0xc6e00bf3, 0xd5a79147, 0x06ca6351, 0x14292967,
+    0x27b70a85, 0x2e1b2138, 0x4d2c6dfc, 0x53380d13, 0x650a7354, 0x766a0abb, 0x81c2c92e, 0x92722c85, 0xa2bfe8a1, 0xa81a664b, 0xc24b8b70,
+    0xc76c51a3, 0xd192e819, 0xd6990624, 0xf40e3585, 0x106aa070, 0x19a4c116, 0x1e376c08, 0x2748774c, 0x34b0bcb5, 0x391c0cb3, 0x4ed8aa4a,
+    0x5b9cca4f, 0x682e6ff3, 0x748f82ee, 0x78a5636f, 0x84c87814, 0x8cc70208, 0x90befffa, 0xa4506ceb, 0xbef9a3f7, 0xc67178f2];
+  var H = [0x6a09e667, 0xbb67ae85, 0x3c6ef372, 0xa54ff53a, 0x510e527f, 0x9b05688c, 0x1f83d9ab, 0x5be0cd19];
+  var bytes = [], i, j;
+  var s = unescape(encodeURIComponent(str));                        // UTF-8
+  for (i = 0; i < s.length; i++) bytes.push(s.charCodeAt(i));
+  var bitLen = bytes.length * 8;
+  bytes.push(0x80);
+  while (bytes.length % 64 !== 56) bytes.push(0);
+  var hi = Math.floor(bitLen / 0x100000000), lo = bitLen >>> 0;
+  bytes.push((hi >>> 24) & 255, (hi >>> 16) & 255, (hi >>> 8) & 255, hi & 255, (lo >>> 24) & 255, (lo >>> 16) & 255, (lo >>> 8) & 255, lo & 255);
+  var rotr = function (x, n) { return (x >>> n) | (x << (32 - n)); };
+  for (i = 0; i < bytes.length; i += 64) {
+    var w = new Array(64);
+    for (j = 0; j < 16; j++) w[j] = (bytes[i + 4 * j] << 24) | (bytes[i + 4 * j + 1] << 16) | (bytes[i + 4 * j + 2] << 8) | bytes[i + 4 * j + 3];
+    for (j = 16; j < 64; j++) {
+      var s0 = rotr(w[j - 15], 7) ^ rotr(w[j - 15], 18) ^ (w[j - 15] >>> 3);
+      var s1 = rotr(w[j - 2], 17) ^ rotr(w[j - 2], 19) ^ (w[j - 2] >>> 10);
+      w[j] = (w[j - 16] + s0 + w[j - 7] + s1) | 0;
+    }
+    var a = H[0], b = H[1], c = H[2], d = H[3], e = H[4], f = H[5], g = H[6], h = H[7];
+    for (j = 0; j < 64; j++) {
+      var S1 = rotr(e, 6) ^ rotr(e, 11) ^ rotr(e, 25), ch = (e & f) ^ (~e & g);
+      var t1 = (h + S1 + ch + K[j] + w[j]) | 0;
+      var S0 = rotr(a, 2) ^ rotr(a, 13) ^ rotr(a, 22), maj = (a & b) ^ (a & c) ^ (b & c);
+      var t2 = (S0 + maj) | 0;
+      h = g; g = f; f = e; e = (d + t1) | 0; d = c; c = b; b = a; a = (t1 + t2) | 0;
+    }
+    H[0] = (H[0] + a) | 0; H[1] = (H[1] + b) | 0; H[2] = (H[2] + c) | 0; H[3] = (H[3] + d) | 0;
+    H[4] = (H[4] + e) | 0; H[5] = (H[5] + f) | 0; H[6] = (H[6] + g) | 0; H[7] = (H[7] + h) | 0;
+  }
+  return H.map(function (x) { return ('00000000' + (x >>> 0).toString(16)).slice(-8); }).join('');
+}
+
+// ===== UI Event Handlers =====
+
+function switchTab(tabId) {
+  var tabs = document.querySelectorAll('.tab-content');
+  var btns = document.querySelectorAll('.tab-btn');
+  for (var i = 0; i < tabs.length; i++) {
+    tabs[i].classList.remove('active');
+    btns[i].classList.remove('active');
+    btns[i].setAttribute('aria-selected', 'false');
+  }
+  document.getElementById('tab-' + tabId).classList.add('active');
+  document.getElementById('tabBtn-' + tabId).classList.add('active');
+  document.getElementById('tabBtn-' + tabId).setAttribute('aria-selected', 'true');
+
+  if (tabId === 'fit' && appState.fittedDistributions.length === 0) {
+    runFitting();
+  }
+  if (tabId === 'preview') {
+    updatePosteriorPreview();
+  }
+  if (tabId === 'export') {
+    updateExport();
+  }
+  if (tabId === 'advanced') {
+    if (appState.experts.length >= 2) {
+      runAdvancedDivergence();
+      runAdvancedSensitivity();
+      runAdvancedScoring();
+      runAdvancedGeometry();
+    }
+  }
+}
+
+function toggleElicitMethod() {
+  var method = document.getElementById('elicitMethod').value;
+  document.getElementById('quantileSection').style.display = method === 'quantile' ? 'block' : 'none';
+  document.getElementById('rouletteSection').style.display = method === 'roulette' ? 'block' : 'none';
+  if (method === 'roulette' && appState.rouletteChips.length === 0) {
+    rebuildRoulette();
+  }
+  onQuantileChange();
+}
+
+function toggleDarkMode() {
+  appState.darkMode = !appState.darkMode;
+  document.body.classList.toggle('dark-mode', appState.darkMode);
+  document.getElementById('darkModeBtn').textContent = appState.darkMode ? 'Light Mode' : 'Dark Mode';
+  updateElicitChart();
+  if (appState.fittedDistributions.length > 0) plotFitChart();
+}
+
+function onParamChange() {
+  appState.quantiles = getQuantiles();
+}
+
+function escapeHtml(s) {
+  return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+function onQuantileChange() {
+  var q = getQuantiles();
+  var validation = document.getElementById('quantileValidation');
+  if (validation) {
+    var err = validateQuantiles(q);
+    if (err) {
+      validation.innerHTML = '<span style="color:var(--danger)">' + escapeHtml(err) + '</span>';
+    } else {
+      validation.innerHTML = '<span style="color:var(--success)">Valid judgements (' + q.vals.length + ' probabilities).</span>';
+    }
+  }
+  appState.quantiles = q;
+  appState.fittedDistributions = [];
+  appState.bestFit = null;
+  updateElicitChart();
+}
+
+function updateElicitChart() {
+  var q = appState.quantiles;
+  if (!q || validateQuantiles(q)) {
+    Plotly.newPlot('elicitChart', [], getPlotLayout('Density Preview'), { responsive: true });
+    return;
+  }
+  var fits = fitAllDistributions(q);
+  var best = selectBestFit(fits);
+  if (!best) {
+    Plotly.newPlot('elicitChart', [], getPlotLayout('Density Preview'), { responsive: true });
+    return;
+  }
+  var traces = [{
+    x: best.grid, y: best.pdf, type: 'scatter', mode: 'lines',
+    name: best.family + ' (best fit)', line: { color: '#0f766e', width: 2 }
+  }];
+  traces.push({
+    x: q.vals, y: q.vals.map(function (x) { return shelfD(best.expert, x); }), type: 'scatter', mode: 'markers',
+    name: 'Elicited values', marker: { color: '#ef4444', size: 10, symbol: 'diamond' }
+  });
+  Plotly.newPlot('elicitChart', traces, getPlotLayout('Density Preview'), { responsive: true });
+}
+
+function getPlotLayout(title) {
+  var bg = appState.darkMode ? '#1e293b' : '#ffffff';
+  var fg = appState.darkMode ? '#f1f5f9' : '#1e293b';
+  var gridC = appState.darkMode ? '#334155' : '#e2e8f0';
+  return {
+    title: { text: title, font: { color: fg, size: 14 } },
+    paper_bgcolor: bg, plot_bgcolor: bg,
+    xaxis: { title: 'Value', color: fg, gridcolor: gridC },
+    yaxis: { title: 'Density', color: fg, gridcolor: gridC },
+    font: { family: 'Segoe UI, system-ui, sans-serif', color: fg },
+    margin: { t: 40, r: 20, b: 50, l: 60 },
+    legend: { font: { color: fg } },
+    showlegend: true
+  };
+}
+
+function runFitting() {
+  var q = getQuantiles();
+  var err = validateQuantiles(q);
+  if (err) {
+    alert(err);
+    return;
+  }
+  var fits = fitAllDistributions(q);
+  if (!fits.length) {
+    var f = shelfFitdist(q.vals, q.probs, q.lower, q.upper, q.tdf);
+    alert(f.error || 'No distribution could be fitted.');
+    return;
+  }
+  appState.fittedDistributions = fits;
+  appState.bestFit = selectBestFit(fits);
+  renderFitTable(fits);
+  plotFitChart();
+  renderFeedback();
+}
+
+function renderFitTable(fits) {
+  var tbody = document.getElementById('fitTableBody');
+  tbody.innerHTML = '';
+  for (var i = 0; i < fits.length; i++) {
+    var f = fits[i];
+    var tr = document.createElement('tr');
+    if (f === appState.bestFit) tr.className = 'best-fit';
+    tr.innerHTML = '<td>' + f.family + '</td><td>' + f.paramStr + '</td><td>' + f.ssq.toExponential(3) + '</td><td>' + (f === appState.bestFit ? 'Best' : '') + '</td>';
+    tbody.appendChild(tr);
+  }
+}
+
+// SHELF feedback(): fitted quantiles and fitted probabilities for every fitted family (3 significant digits, as SHELF prints).
+function feedbackTable(fits, levels, values) {
+  return {
+    levels: levels, values: values,
+    quantiles: fits.map(function (f) { return { key: f.key, family: f.family, q: levels.map(function (p) { return shelfQ(f.expert, p); }) }; }),
+    probabilities: fits.map(function (f) { return { key: f.key, family: f.family, p: values.map(function (x) { return shelfP(f.expert, x); }) }; })
+  };
+}
+function renderFeedback() {
+  var box = document.getElementById('feedbackTables');
+  var fits = appState.fittedDistributions;
+  if (!box) return;
+  if (!fits || !fits.length) { box.innerHTML = ''; return; }
+  var levels = parseNumberList(document.getElementById('fbQuantiles').value);
+  var values = parseNumberList(document.getElementById('fbValues').value);
+  if (!values.length) values = fits.fit.vals.slice();
+  if (levels.some(function (p) { return !(p >= 0 && p <= 1); }) || values.some(function (x) { return !isFinite(x); })) {
+    box.innerHTML = '<span style="color:var(--danger)">Probabilities must be numbers between 0 and 1, and values must be numbers.</span>';
+    return;
+  }
+  var fb = feedbackTable(fits, levels, values);
+  appState.feedback = fb;
+  var head = '<tr><th>Family</th>';
+  var h1 = head + levels.map(function (p) { return '<th>q(' + p + ')</th>'; }).join('') + '</tr>';
+  var h2 = head + values.map(function (x) { return '<th>P(X &le; ' + x + ')</th>'; }).join('') + '</tr>';
+  var r1 = fb.quantiles.map(function (r) { return '<tr><td>' + r.family + '</td>' + r.q.map(function (v) { return '<td>' + fmtNum(v, 3) + '</td>'; }).join('') + '</tr>'; }).join('');
+  var r2 = fb.probabilities.map(function (r) { return '<tr><td>' + r.family + '</td>' + r.p.map(function (v) { return '<td>' + fmtNum(v, 3) + '</td>'; }).join('') + '</tr>'; }).join('');
+  box.innerHTML = '<p class="mt-1"><strong>Fitted quantiles</strong></p><table class="fit-table">' + h1 + r1 + '</table>' +
+    '<p class="mt-1"><strong>Fitted probabilities</strong></p><table class="fit-table">' + h2 + r2 + '</table>';
+}
+
+function plotFitChart() {
+  var fits = appState.fittedDistributions;
+  var colors = ['#0f766e', '#ef4444', '#3b82f6', '#f59e0b', '#8b5cf6', '#ec4899', '#06b6d4', '#84cc16', '#64748b'];
+  var grid = densityGrid(fits.map(function (f) { return f.expert; }), 300);
+  var traces = [];
+  for (var i = 0; i < fits.length; i++) {
+    var e = fits[i].expert;
+    traces.push({
+      x: grid, y: grid.map(function (x) { return shelfD(e, x); }), type: 'scatter', mode: 'lines',
+      name: fits[i].family + (fits[i] === appState.bestFit ? ' (Best)' : ''),
+      line: { color: colors[i % colors.length], width: fits[i] === appState.bestFit ? 3 : 1.5,
+              dash: fits[i] === appState.bestFit ? 'solid' : 'dot' }
+    });
+  }
+  var q = fits.fit;
+  traces.push({
+    x: q.vals, y: new Array(q.vals.length).fill(0),
+    type: 'scatter', mode: 'markers+text', name: 'Elicited values',
+    marker: { color: '#1e293b', size: 8, symbol: 'triangle-up' },
+    text: q.probs.map(function (p) { return 'P' + +(p * 100).toPrecision(3); }),
+    textposition: 'top center', textfont: { size: 10 }
+  });
+  Plotly.newPlot('fitChart', traces, getPlotLayout('Distribution Comparison'), { responsive: true });
+}
+
+function updatePosteriorPreview() {
+  var q = getQuantiles();
+  if (!q || validateQuantiles(q)) return;
+
+  if (appState.fittedDistributions.length === 0) {
+    var fits = fitAllDistributions(q);
+    if (!fits.length) return;
+    appState.fittedDistributions = fits;
+    appState.bestFit = selectBestFit(fits);
+  }
+
+  var best = appState.bestFit;
+  if (!best || best.grid.length === 0) return;
+
+  var thetaData = strictNumber(document.getElementById('dataTheta').value);
+  var seData = strictNumber(document.getElementById('dataSE').value);
+  if (!isFinite(thetaData) || !isFinite(seData) || seData <= 0) return;
+
+  var grid = best.grid;
+  var priorPDF = best.pdf;
+  var postPDF = gridPosterior(grid, priorPDF, thetaData, seData);
+  var likPDF = grid.map(function (x) { return normalPDF(x, thetaData, seData); });
+
+  var conjResult = null;
+  if (best.key === 'normal') {
+    conjResult = conjugateNormalUpdate(best.params.mean, best.params.sd, thetaData, seData);
+  }
+
+  var traces = [
+    { x: grid, y: priorPDF, type: 'scatter', mode: 'lines', name: 'Prior', line: { color: '#3b82f6', width: 2 } },
+    { x: grid, y: likPDF, type: 'scatter', mode: 'lines', name: 'Likelihood', line: { color: '#f59e0b', width: 2, dash: 'dash' } },
+    { x: grid, y: postPDF, type: 'scatter', mode: 'lines', name: 'Posterior', line: { color: '#ef4444', width: 3 } }
+  ];
+  Plotly.newPlot('posteriorChart', traces, getPlotLayout('Prior-Posterior Overlay'), { responsive: true });
+
+  var summary = document.getElementById('posteriorSummary');
+  if (conjResult) {
+    summary.innerHTML = '<strong>Conjugate Normal Update:</strong> Posterior mean = ' + conjResult.mu_post.toFixed(4) +
+      ', Posterior SD = ' + conjResult.sigma_post.toFixed(4) +
+      ', 95% CI: [' + conjResult.ci_lo.toFixed(4) + ', ' + conjResult.ci_hi.toFixed(4) + ']' +
+      ', Shrinkage = ' + (conjResult.shrinkage * 100).toFixed(1) + '% toward data';
+  } else {
+    summary.innerHTML = '<strong>Grid posterior</strong> computed numerically over the plotted range of the prior (' + best.family + ').';
+  }
+}
+
+// ===== Multi-Expert =====
+
+function makeExpert(id, label, q) {
+  var fit = shelfFitdist(q.vals, q.probs, q.lower, q.upper, q.tdf);
+  if (!fit.ok) return { error: fit.error };
+  var fits = SHELF_FAMILIES.filter(function (f) { return fit.families[f].fitted; }).map(function (f) { return makeFitRow(fit, f); });
+  fits.fit = fit;
+  var qc = addQuantileSummaries({ vals: q.vals.slice(), probs: q.probs.slice(), lower: q.lower, upper: q.upper, tdf: q.tdf });
+  return { id: id, label: label, quantiles: qc, fit: fit, bestFit: selectBestFit(fits), allFits: fits, weight: 1.0 };
+}
+
+function addExpert() {
+  var q = getQuantiles();
+  var err = validateQuantiles(q);
+  if (err) {
+    alert(err);
+    return;
+  }
+  var name = document.getElementById('newExpertName').value.trim() || ('Expert ' + (appState.experts.length + 1));
+  var ex = makeExpert('E' + (appState.experts.length + 1), name, q);
+  if (ex.error) { alert(ex.error); return; }
+  appState.experts.push(ex);
+  document.getElementById('newExpertName').value = '';
+  renderExperts();
+}
+
+function removeExpert(idx) {
+  appState.experts.splice(idx, 1);
+  renderExperts();
+}
+
+function renderExperts() {
+  var container = document.getElementById('expertList');
+  container.innerHTML = '';
+  for (var i = 0; i < appState.experts.length; i++) {
+    var e = appState.experts[i];
+    var card = document.createElement('div');
+    card.className = 'expert-card';
+    card.innerHTML = '<div class="expert-header"><span class="expert-name">' + escapeHtml(e.label) + ' (' + e.id + ')</span>' +
+      '<button class="btn btn-danger btn-sm" onclick="removeExpert(' + i + ')">Remove</button></div>' +
+      '<div class="text-sm text-muted">Best fit: ' + e.bestFit.family + ' (' + e.bestFit.paramStr + '), sum of squares=' + e.bestFit.ssq.toExponential(3) + '</div>' +
+      '<div class="text-sm mt-1"><label>Weight: <input type="range" class="weight-slider" min="0" max="2" step="0.1" value="' + e.weight + '" oninput="updateExpertWeight(' + i + ', this.value)"> <span id="weightVal' + i + '">' + e.weight.toFixed(1) + '</span></label></div>';
+    container.appendChild(card);
+  }
+
+  var showAgg = appState.experts.length >= 2;
+  document.getElementById('aggregationCard').style.display = showAgg ? 'block' : 'none';
+  document.getElementById('expertComparisonCard').style.display = appState.experts.length > 0 ? 'block' : 'none';
+  appState.aggregated = null;
+  if (showAgg) updateAggregation();
+  else if (appState.experts.length > 0) { setCommonGrid(appState.experts.map(function (e) { return e.bestFit.expert; })); plotExpertComparison(); }
+}
+
+function updateExpertWeight(idx, val) {
+  appState.experts[idx].weight = parseFloat(val);
+  document.getElementById('weightVal' + idx).textContent = parseFloat(val).toFixed(1);
+  if (appState.experts.length >= 2) updateAggregation();
+}
+
+// Every expert's density is evaluated on one common grid (pooled and compared pointwise).
+function setCommonGrid(dists) {
+  var grid = densityGrid(dists, 400);
+  appState.experts.forEach(function (e) {
+    e.bestFit.grid = grid;
+    e.bestFit.pdf = grid.map(function (x) { return shelfD(e.bestFit.expert, x); });
+  });
+  return grid;
+}
+
+function updateAggregation() {
+  if (appState.experts.length < 2) return;
+  var method = document.getElementById('aggMethod').value;
+  var dist = document.getElementById('aggDist').value || 'best';
+  var summary = document.getElementById('aggSummary');
+  var weights = appState.experts.map(function (e) { return e.weight; });
+  var werr = shelfCheckWeights(weights);
+  var dists = appState.experts.map(function (e) { return shelfExpert(e.fit, dist); });
+  var missing = appState.experts.filter(function (e, i) { return !dists[i]; }).map(function (e) { return e.label; });
+  if (werr || missing.length) {
+    appState.aggregated = null;
+    if (summary) summary.innerHTML = '<span style="color:var(--danger)">' + escapeHtml(werr || ('The ' + SHELF_LABELS[dist] + ' distribution was not fitted for: ' + missing.join(', ') + ' (check the limits).')) + '</span>';
+    plotExpertComparison();
+    return;
+  }
+  var grid = setCommonGrid(dists);
+  var pdfs = dists.map(function (d) { return grid.map(function (x) { return shelfD(d, x); }); });
+  var aggPDF, pooledQ = null, levels = parseNumberList(document.getElementById('poolQuantiles').value);
+  if (method === 'log') {
+    var sw = rSum(weights);
+    aggPDF = logPool(pdfs, grid, weights.map(function (w) { return w / sw; }));
+  } else {
+    aggPDF = shelfDlinearpool(dists, grid, weights);
+    if (levels.length && levels.every(function (p) { return p > 0 && p < 1; })) pooledQ = shelfQlinearpool(dists, levels, weights);
+  }
+  appState.aggregated = { method: method, dist: dist, weights: weights, experts: dists, grid: grid, pdf: aggPDF, levels: levels, quantiles: pooledQ };
+  if (summary) {
+    summary.innerHTML = method === 'log' ? 'Logarithmic pool (normalised numerically on the plotted range; not part of SHELF).' :
+      '<strong>Linear pool</strong> (weights ' + weights.map(function (w) { return fmtNum(w / rSum(weights), 3); }).join(', ') + '): ' +
+      (pooledQ ? levels.map(function (p, i) { return 'q(' + p + ') = ' + fmtNum(pooledQ[i], 4); }).join(', ') : 'enter probabilities strictly between 0 and 1 for pooled quantiles');
+  }
+  plotExpertComparison();
+}
+
+function plotExpertComparison() {
+  var colors = ['#3b82f6', '#ef4444', '#f59e0b', '#8b5cf6', '#ec4899', '#06b6d4'];
+  var traces = [];
+  var dist = (document.getElementById('aggDist') || {}).value || 'best';
+  for (var i = 0; i < appState.experts.length; i++) {
+    var e = appState.experts[i];
+    var d = appState.aggregated ? appState.aggregated.experts[i] : e.bestFit.expert;
+    var grid = appState.aggregated ? appState.aggregated.grid : e.bestFit.grid;
+    traces.push({
+      x: grid, y: grid.map(function (x) { return shelfD(d, x); }), type: 'scatter', mode: 'lines',
+      name: e.label + ' (' + SHELF_LABELS[d.family] + ')', line: { color: colors[i % colors.length], width: 1.5, dash: 'dash' }
+    });
+  }
+  if (appState.aggregated) {
+    traces.push({
+      x: appState.aggregated.grid, y: appState.aggregated.pdf,
+      type: 'scatter', mode: 'lines',
+      name: 'Aggregated (' + (appState.aggregated.method === 'log' ? 'Log' : 'Linear') + ')',
+      line: { color: '#0f766e', width: 3 }
+    });
+  }
+  Plotly.newPlot('expertChart', traces, getPlotLayout('Expert Comparison'), { responsive: true });
+}
+
+// ===== Export =====
+
+function infJSON(k, v) { return v === Infinity ? 'Inf' : v === -Infinity ? '-Inf' : v; }
+
+function updateExport() {
+  if (appState.fittedDistributions.length === 0) {
+    var q = getQuantiles();
+    if (q && !validateQuantiles(q)) runFitting();
+  }
+
+  var best = appState.bestFit;
+  if (!best) return;
+
+  var paramName = document.getElementById('paramName').value || 'theta';
+  var paramDesc = document.getElementById('paramDesc').value || '';
+  var fit = best.fit, e = best.expert;
+  var params = {}, names = SHELF_PARAM_NAMES[e.family];
+  params[names[0]] = e.params[0]; params[names[1]] = e.params[1];
+  if (e.family === 't' || e.family === 'logt' || e.family === 'mirrorlogt') params.df = e.tdf;
+
+  var exportObj = {
+    parameter: paramName,
+    description: paramDesc,
+    family: e.family,
+    family_label: best.family,
+    params: params,
+    limits: { lower: fit.lower, upper: fit.upper },
+    sum_of_squares: best.ssq,
+    elicited: { values: fit.vals, probabilities: fit.probs },
+    method: 'Least-squares fit to elicited probabilities (port of SHELF 1.13.0 fitdist)',
+    n_experts: appState.experts.length || 1,
+    aggregation: appState.aggregated ? (appState.aggregated.method === 'log' ? 'log_pool' : 'linear_pool') : 'single_expert',
+    provenance: { tool: 'PriorLab (Browser)', sha256: sha256Hex(JSON.stringify({ fit: fit.vals, p: fit.probs, l: fit.lower, u: fit.upper, params: e.params }, infJSON) + paramName) }
+  };
+
+  var cert = best.ssq <= 0.01 ? 'PASS' : 'WARN';
+  var certBadge = document.getElementById('certBadge');
+  certBadge.innerHTML = '<span class="badge badge-' + cert.toLowerCase() + '" title="Sum of squared probability differences ' + (cert === 'PASS' ? '&le;' : '&gt;') + ' 0.01">' + cert + '</span>';
+
+  document.getElementById('exportSummary').innerHTML =
+    '<strong>' + best.family + '</strong> | ' + best.paramStr + ' | sum of squares=' + best.ssq.toExponential(3);
+
+  var setBlock = function (id, text) {
+    var block = document.getElementById(id);
+    block.textContent = text;
+    var btn = document.createElement('button');
+    btn.className = 'copy-btn';
+    btn.textContent = 'Copy';
+    btn.onclick = function () { copyToClipboard(id); };
+    block.appendChild(btn);
+  };
+  setBlock('jsonExport', JSON.stringify(exportObj, infJSON, 2));
+  setBlock('rExport', generateRCode({ expert: e, fit: fit, parameter: paramName }));
+  setBlock('pythonExport', generatePythonCode({ expert: e, parameter: paramName }));
+
+  var truthcert = {
+    schema: 'TruthCert/1.0',
+    tool: 'PriorLab (Browser)',
+    timestamp: new Date().toISOString(),
+    parameter: paramName,
+    description: paramDesc,
+    certification: cert,
+    input_sha256: exportObj.provenance.sha256,
+    prior: { family: e.family, params: params, limits: exportObj.limits, sum_of_squares: best.ssq },
+    n_experts: exportObj.n_experts,
+    aggregation: exportObj.aggregation,
+    elicited: exportObj.elicited
+  };
+  setBlock('truthcertExport', JSON.stringify(truthcert, infJSON, 2));
+  appState.lastExport = { json: exportObj, r: generateRCode({ expert: e, fit: fit, parameter: paramName }) };
+}
+
+function copyToClipboard(elementId) {
+  var el = document.getElementById(elementId);
+  var text = el.textContent;
+  if (text.endsWith('Copy')) text = text.slice(0, -4).trim();
+  navigator.clipboard.writeText(text).then(function() {
+    var btn = el.querySelector('.copy-btn');
+    if (btn) { btn.textContent = 'Copied!'; setTimeout(function() { btn.textContent = 'Copy'; }, 1500); }
+  });
+}
+
+function downloadJSON() {
+  var el = document.getElementById('jsonExport');
+  var text = el.textContent;
+  if (text.endsWith('Copy')) text = text.slice(0, -4).trim();
+  var blob = new Blob([text], { type: 'application/json' });
+  var url = URL.createObjectURL(blob);
+  var a = document.createElement('a');
+  a.href = url;
+  a.download = 'priorlab_export.json';
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+}
+
+function downloadTruthCert() {
+  var el = document.getElementById('truthcertExport');
+  var text = el.textContent;
+  if (text.endsWith('Copy')) text = text.slice(0, -4).trim();
+  var blob = new Blob([text], { type: 'application/json' });
+  var url = URL.createObjectURL(blob);
+  var a = document.createElement('a');
+  a.href = url;
+  a.download = 'priorlab_truthcert.json';
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+}
+
+// ===== Example Loading =====
+
+function loadExample(key) {
+  if (!key || !EXAMPLES[key]) return;
+  var ex = EXAMPLES[key];
+
+  document.getElementById('paramName').value = ex.parameter;
+  document.getElementById('paramDesc').value = ex.description;
+  document.getElementById('limLower').value = ex.lower === undefined ? '' : String(ex.lower);
+  document.getElementById('limUpper').value = ex.upper === undefined ? '' : String(ex.upper);
+
+  var q = ex.experts[0].quantiles;
+  var probs = [0.05, 0.25, 0.5, 0.75, 0.95], keys = ['lower', 'q1', 'median', 'q3', 'upper'];
+  Q_ROWS.forEach(function (r, i) {
+    document.getElementById(r[0]).value = String(probs[i]);
+    document.getElementById(r[1]).value = String(q[keys[i]]);
+  });
+
+  document.getElementById('elicitMethod').value = 'quantile';
+  toggleElicitMethod();
+
+  appState.experts = [];
+  for (var i = 0; i < ex.experts.length; i++) {
+    var e = ex.experts[i];
+    var eq = { vals: keys.map(function (k) { return e.quantiles[k]; }), probs: probs.slice(),
+               lower: ex.lower === undefined ? -Infinity : ex.lower, upper: ex.upper === undefined ? Infinity : ex.upper,
+               tdf: strictNumber(document.getElementById('tDf').value) };
+    var made = makeExpert(e.id, e.label, eq);
+    if (!made.error) appState.experts.push(made);
+  }
+
+  onQuantileChange();
+  renderExperts();
+
+  appState.fittedDistributions = [];
+  appState.bestFit = null;
+
+  document.getElementById('exampleSelect').value = '';
+}
+
+// ===== Advanced Bayesian Methods =====
+
+// --- Hellinger distance (JS port from divergence.py) ---
+function hellingerDistance(pdf1, pdf2, grid) {
+  // H(p,q) = sqrt(1 - BC), BC = integral sqrt(p*q) dx
+  var bc = 0;
+  for (var i = 1; i < grid.length; i++) {
+    var dx = grid[i] - grid[i - 1];
+    var v0 = Math.sqrt(Math.max(pdf1[i - 1], 0) * Math.max(pdf2[i - 1], 0));
+    var v1 = Math.sqrt(Math.max(pdf1[i], 0) * Math.max(pdf2[i], 0));
+    bc += 0.5 * (v0 + v1) * dx;
+  }
+  bc = Math.min(Math.max(bc, 0), 1);
+  return Math.sqrt(1 - bc);
+}
+
+function runAdvancedDivergence() {
+  if (appState.experts.length < 2) {
+    alert('Add at least 2 experts in the Multi-Expert tab first.');
+    return;
+  }
+  var n = appState.experts.length;
+  var grid = appState.experts[0].bestFit.grid;
+  var labels = appState.experts.map(function(e) { return e.label; });
+
+  // Build pairwise Hellinger matrix
+  var hellMat = [];
+  for (var i = 0; i < n; i++) {
+    hellMat.push([]);
+    for (var j = 0; j < n; j++) {
+      if (i === j) {
+        hellMat[i].push(0);
+      } else {
+        hellMat[i].push(+hellingerDistance(
+          appState.experts[i].bestFit.pdf,
+          appState.experts[j].bestFit.pdf,
+          grid
+        ).toFixed(4));
+      }
+    }
+  }
+
+  // Format cell text
+  var textMat = hellMat.map(function(row) {
+    return row.map(function(v) { return v.toFixed(3); });
+  });
+
+  var bg = appState.darkMode ? '#1e293b' : '#ffffff';
+  var fg = appState.darkMode ? '#f1f5f9' : '#1e293b';
+
+  var trace = {
+    z: hellMat,
+    x: labels,
+    y: labels,
+    type: 'heatmap',
+    colorscale: 'YlOrRd',
+    text: textMat,
+    texttemplate: '%{text}',
+    hovertemplate: '%{y} vs %{x}: H = %{z:.4f}<extra></extra>',
+    showscale: true,
+    colorbar: { title: 'Hellinger', titlefont: { color: fg }, tickfont: { color: fg } }
+  };
+
+  var layout = {
+    title: { text: 'Pairwise Hellinger Distance', font: { color: fg, size: 14 } },
+    paper_bgcolor: bg,
+    plot_bgcolor: bg,
+    xaxis: { color: fg, tickfont: { color: fg } },
+    yaxis: { color: fg, tickfont: { color: fg }, autorange: 'reversed' },
+    font: { family: 'Segoe UI, system-ui, sans-serif', color: fg },
+    margin: { t: 50, r: 20, b: 80, l: 100 }
+  };
+
+  Plotly.newPlot('advDivergenceChart', [trace], layout, { responsive: true });
+}
+
+// --- Global sensitivity (JS port from sensitivity.py) ---
+function runAdvancedSensitivity() {
+  // Normal-Normal sweep: uses the fitted Normal distribution (always fitted, as in SHELF), of the current
+  // elicitation if fitted, otherwise of the first expert.
+  var pickNormal = function (fits) { return (fits || []).filter(function (f) { return f.key === 'normal'; })[0]; };
+  var best = pickNormal(appState.fittedDistributions) || (appState.experts.length ? pickNormal(appState.experts[0].allFits) : null);
+  if (!best) {
+    alert('Sensitivity analysis needs a fitted Normal distribution. Run fitting first or load an example.');
+    return;
+  }
+
+  var mu0 = best.params.mu;
+  var sigma0 = best.params.sigma;
+  var thetaData = parseFloat(document.getElementById('dataTheta').value) || 0.5;
+  var seData = parseFloat(document.getElementById('dataSE').value) || 0.2;
+  if (seData <= 0) seData = 0.2;
+
+  var nSteps = 30;
+  var muLo = mu0 - 2 * sigma0;
+  var muHi = mu0 + 2 * sigma0;
+  var muVals = linspace(muLo, muHi, nSteps);
+
+  var postMeans = [];
+  var ciLo = [];
+  var ciHi = [];
+
+  for (var i = 0; i < nSteps; i++) {
+    var precPrior = 1.0 / (sigma0 * sigma0);
+    var precData = 1.0 / (seData * seData);
+    var precPost = precPrior + precData;
+    var muPost = (precPrior * muVals[i] + precData * thetaData) / precPost;
+    var sigPost = 1.0 / Math.sqrt(precPost);
+    postMeans.push(muPost);
+    ciLo.push(muPost - 1.96 * sigPost);
+    ciHi.push(muPost + 1.96 * sigPost);
+  }
+
+  // Robustness ratio
+  var absVals = postMeans.map(Math.abs);
+  var minAbs = Math.min.apply(null, absVals.filter(function(v) { return v > 1e-12; }));
+  var maxAbs = Math.max.apply(null, absVals);
+  var robustness = minAbs > 1e-12 ? (maxAbs / minAbs).toFixed(2) : 'Inf';
+
+  var bg = appState.darkMode ? '#1e293b' : '#ffffff';
+  var fg = appState.darkMode ? '#f1f5f9' : '#1e293b';
+  var gridC = appState.darkMode ? '#334155' : '#e2e8f0';
+
+  var traces = [
+    {
+      x: muVals, y: ciHi, type: 'scatter', mode: 'lines',
+      line: { color: 'rgba(15,118,110,0)' }, showlegend: false, hoverinfo: 'skip'
+    },
+    {
+      x: muVals, y: ciLo, type: 'scatter', mode: 'lines',
+      fill: 'tonexty', fillcolor: 'rgba(15,118,110,0.15)',
+      line: { color: 'rgba(15,118,110,0)' }, name: '95% CI band', hoverinfo: 'skip'
+    },
+    {
+      x: muVals, y: postMeans, type: 'scatter', mode: 'lines',
+      name: 'Posterior mean', line: { color: '#0f766e', width: 3 }
+    },
+    {
+      x: [mu0], y: [postMeans[Math.floor(nSteps / 2)]],
+      type: 'scatter', mode: 'markers',
+      name: 'Current prior', marker: { color: '#ef4444', size: 12, symbol: 'star' }
+    }
+  ];
+
+  var layout = {
+    title: { text: 'Global Sensitivity: Posterior vs Prior Mean', font: { color: fg, size: 14 } },
+    paper_bgcolor: bg, plot_bgcolor: bg,
+    xaxis: { title: 'Prior mu', color: fg, gridcolor: gridC },
+    yaxis: { title: 'Posterior mean', color: fg, gridcolor: gridC },
+    font: { family: 'Segoe UI, system-ui, sans-serif', color: fg },
+    margin: { t: 50, r: 20, b: 50, l: 60 },
+    showlegend: true, legend: { font: { color: fg } }
+  };
+
+  Plotly.newPlot('advSensitivityChart', traces, layout, { responsive: true });
+
+  document.getElementById('advSensitivitySummary').innerHTML =
+    '<strong>Robustness ratio:</strong> ' + robustness +
+    ' | <strong>Shrinkage at current prior:</strong> ' +
+    (1 - (1 / (sigma0 * sigma0)) / (1 / (sigma0 * sigma0) + 1 / (seData * seData))).toFixed(3).replace(/^0\./, '.') +
+    ' | <strong>Data:</strong> theta=' + thetaData + ', SE=' + seData;
+}
+
+// --- Scoring rules (JS port from scoring_rules.py) ---
+function computeCRPS(pdf, grid, xObs) {
+  // CRPS = integral |F(y) - 1(y >= x)| dy
+  // Build CDF from PDF
+  var cdf = [0];
+  for (var i = 1; i < grid.length; i++) {
+    var dx = grid[i] - grid[i - 1];
+    cdf.push(cdf[i - 1] + 0.5 * (pdf[i] + pdf[i - 1]) * dx);
+  }
+  // Normalize CDF
+  var totalArea = cdf[cdf.length - 1];
+  if (totalArea > 0) {
+    for (var j = 0; j < cdf.length; j++) cdf[j] /= totalArea;
+  }
+  // Integrate |F(y) - H(y - xObs)|^2 dy
+  var crps = 0;
+  for (var k = 1; k < grid.length; k++) {
+    var dx2 = grid[k] - grid[k - 1];
+    var h0 = grid[k - 1] >= xObs ? 1 : 0;
+    var h1 = grid[k] >= xObs ? 1 : 0;
+    var d0 = (cdf[k - 1] - h0);
+    var d1 = (cdf[k] - h1);
+    crps += 0.5 * (d0 * d0 + d1 * d1) * dx2;
+  }
+  return crps;
+}
+
+function computeLogScore(pdf, grid, xObs) {
+  // Log score = log(f(xObs)), interpolated
+  var bestIdx = 0;
+  var bestDist = Infinity;
+  for (var i = 0; i < grid.length; i++) {
+    var d = Math.abs(grid[i] - xObs);
+    if (d < bestDist) { bestDist = d; bestIdx = i; }
+  }
+  var fVal = Math.max(pdf[bestIdx], 1e-300);
+  return Math.log(fVal);
+}
+
+function runAdvancedScoring() {
+  if (appState.experts.length < 1) {
+    alert('Add at least 1 expert in the Multi-Expert tab first.');
+    return;
+  }
+
+  var thetaData = parseFloat(document.getElementById('dataTheta').value) || 0.5;
+  var labels = [];
+  var crpsVals = [];
+  var logVals = [];
+  var skillVals = [];
+
+  for (var i = 0; i < appState.experts.length; i++) {
+    var e = appState.experts[i];
+    var grid = e.bestFit.grid;
+    var pdf = e.bestFit.pdf;
+
+    var crps = computeCRPS(pdf, grid, thetaData);
+    var logS = computeLogScore(pdf, grid, thetaData);
+
+    // Uniform reference CRPS for skill score
+    var span = grid[grid.length - 1] - grid[0];
+    var unifPdf = grid.map(function() { return 1.0 / span; });
+    var crpsUnif = computeCRPS(unifPdf, grid, thetaData);
+
+    var skill = crpsUnif > 1e-12 ? 1 - crps / crpsUnif : 0;
+
+    labels.push(e.label);
+    crpsVals.push(+crps.toFixed(4));
+    logVals.push(+logS.toFixed(4));
+    skillVals.push(+Math.max(skill, 0).toFixed(4));
+  }
+
+  var bg = appState.darkMode ? '#1e293b' : '#ffffff';
+  var fg = appState.darkMode ? '#f1f5f9' : '#1e293b';
+  var gridC = appState.darkMode ? '#334155' : '#e2e8f0';
+
+  var traces = [
+    {
+      x: labels, y: crpsVals, type: 'bar', name: 'CRPS',
+      marker: { color: '#3b82f6' }
+    },
+    {
+      x: labels, y: logVals.map(function(v) { return -v; }), type: 'bar', name: '-Log Score',
+      marker: { color: '#f59e0b' }
+    },
+    {
+      x: labels, y: skillVals, type: 'bar', name: 'Skill Score',
+      marker: { color: '#22c55e' }
+    }
+  ];
+
+  var layout = {
+    title: { text: 'Expert Scoring (obs. theta=' + thetaData + ')', font: { color: fg, size: 14 } },
+    barmode: 'group',
+    paper_bgcolor: bg, plot_bgcolor: bg,
+    xaxis: { title: 'Expert', color: fg, gridcolor: gridC },
+    yaxis: { title: 'Score', color: fg, gridcolor: gridC },
+    font: { family: 'Segoe UI, system-ui, sans-serif', color: fg },
+    margin: { t: 50, r: 20, b: 60, l: 60 },
+    showlegend: true, legend: { font: { color: fg } }
+  };
+
+  Plotly.newPlot('advScoringChart', traces, layout, { responsive: true });
+}
+
+// --- Information geometry (JS port from information_geometry.py) ---
+function fisherRaoDistance(mu1, s1, mu2, s2) {
+  var dmu = mu1 - mu2;
+  var ds = s1 - s2;
+  var arg = 1.0 + (dmu * dmu + 2.0 * ds * ds) / (2.0 * s1 * s2);
+  arg = Math.max(arg, 1.0);
+  return Math.sqrt(2) * Math.acosh(arg);
+}
+
+function geodesicPath(muA, sigA, muB, sigB, nSteps) {
+  nSteps = nSteps || 30;
+  // Natural parameters: eta1 = mu/sigma^2, eta2 = -1/(2*sigma^2)
+  var eta1A = muA / (sigA * sigA);
+  var eta2A = -1.0 / (2.0 * sigA * sigA);
+  var eta1B = muB / (sigB * sigB);
+  var eta2B = -1.0 / (2.0 * sigB * sigB);
+
+  var path = [];
+  for (var i = 0; i <= nSteps; i++) {
+    var t = i / nSteps;
+    var e1 = (1 - t) * eta1A + t * eta1B;
+    var e2 = (1 - t) * eta2A + t * eta2B;
+    // Back to (mu, sigma): sigma^2 = -1/(2*eta2), mu = eta1*sigma^2
+    var s2 = -1.0 / (2.0 * e2);
+    if (s2 <= 0) s2 = 1e-6;
+    var sig = Math.sqrt(s2);
+    var mu = e1 * s2;
+    path.push({ t: t, mu: mu, sigma: sig });
+  }
+  return path;
+}
+
+function runAdvancedGeometry() {
+  if (appState.experts.length < 2) {
+    alert('Add at least 2 experts in the Multi-Expert tab first.');
+    return;
+  }
+
+  var e1 = appState.experts[0];
+  var e2 = appState.experts[1];
+
+  // Get mu, sigma from best fits (Normal)
+  var mu1 = e1.bestFit.params.mu !== undefined ? e1.bestFit.params.mu : e1.quantiles.median;
+  var sig1 = e1.bestFit.params.sigma !== undefined ? e1.bestFit.params.sigma : (e1.quantiles.q3 - e1.quantiles.q1) / (2 * 0.6745);
+  var mu2 = e2.bestFit.params.mu !== undefined ? e2.bestFit.params.mu : e2.quantiles.median;
+  var sig2 = e2.bestFit.params.sigma !== undefined ? e2.bestFit.params.sigma : (e2.quantiles.q3 - e2.quantiles.q1) / (2 * 0.6745);
+
+  sig1 = Math.max(sig1, 0.01);
+  sig2 = Math.max(sig2, 0.01);
+
+  var frDist = fisherRaoDistance(mu1, sig1, mu2, sig2);
+  var path = geodesicPath(mu1, sig1, mu2, sig2, 40);
+
+  var pathMu = path.map(function(p) { return p.mu; });
+  var pathSig = path.map(function(p) { return p.sigma; });
+
+  var bg = appState.darkMode ? '#1e293b' : '#ffffff';
+  var fg = appState.darkMode ? '#f1f5f9' : '#1e293b';
+  var gridC = appState.darkMode ? '#334155' : '#e2e8f0';
+
+  var traces = [
+    {
+      x: pathMu, y: pathSig, type: 'scatter', mode: 'lines',
+      name: 'Geodesic path', line: { color: '#0f766e', width: 2.5 }
+    },
+    {
+      x: [mu1], y: [sig1], type: 'scatter', mode: 'markers+text',
+      name: e1.label, marker: { color: '#3b82f6', size: 14, symbol: 'circle' },
+      text: [e1.label], textposition: 'top right', textfont: { size: 11, color: fg }
+    },
+    {
+      x: [mu2], y: [sig2], type: 'scatter', mode: 'markers+text',
+      name: e2.label, marker: { color: '#ef4444', size: 14, symbol: 'circle' },
+      text: [e2.label], textposition: 'top right', textfont: { size: 11, color: fg }
+    }
+  ];
+
+  // Add remaining experts as dots
+  for (var i = 2; i < appState.experts.length; i++) {
+    var ei = appState.experts[i];
+    var mi = ei.bestFit.params.mu !== undefined ? ei.bestFit.params.mu : ei.quantiles.median;
+    var si = ei.bestFit.params.sigma !== undefined ? ei.bestFit.params.sigma : (ei.quantiles.q3 - ei.quantiles.q1) / (2 * 0.6745);
+    si = Math.max(si, 0.01);
+    traces.push({
+      x: [mi], y: [si], type: 'scatter', mode: 'markers+text',
+      name: ei.label, marker: { color: '#8b5cf6', size: 10, symbol: 'diamond' },
+      text: [ei.label], textposition: 'top right', textfont: { size: 10, color: fg }
+    });
+  }
+
+  var layout = {
+    title: { text: 'Fisher-Rao Geodesic Path', font: { color: fg, size: 14 } },
+    paper_bgcolor: bg, plot_bgcolor: bg,
+    xaxis: { title: 'mu', color: fg, gridcolor: gridC },
+    yaxis: { title: 'sigma', color: fg, gridcolor: gridC },
+    font: { family: 'Segoe UI, system-ui, sans-serif', color: fg },
+    margin: { t: 50, r: 20, b: 50, l: 60 },
+    showlegend: true, legend: { font: { color: fg } }
+  };
+
+  Plotly.newPlot('advGeometryChart', traces, layout, { responsive: true });
+
+  document.getElementById('advGeometrySummary').innerHTML =
+    '<strong>Fisher-Rao distance:</strong> ' + frDist.toFixed(4) +
+    ' | <strong>From:</strong> ' + e1.label + ' N(' + mu1.toFixed(3) + ', ' + sig1.toFixed(3) + ')' +
+    ' | <strong>To:</strong> ' + e2.label + ' N(' + mu2.toFixed(3) + ', ' + sig2.toFixed(3) + ')';
+}
+
+// ===== Initialization =====
+function initApp() {
+  onQuantileChange();
+  rebuildRoulette();
+}
+
+setTimeout(initApp, 100);
+</script>
+</body>
+</html>

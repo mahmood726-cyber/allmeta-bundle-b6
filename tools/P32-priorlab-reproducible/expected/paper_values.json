@@ -1,0 +1,195 @@
+{
+  "original": {
+    "label": "Original page",
+    "commit": "priorlab master 845b010",
+    "checks": 353550,
+    "passed": 126272,
+    "by_quantity": {
+      "Refusal of infeasible input": {
+        "checks": 199,
+        "passed": 55
+      },
+      "Roulette values": {
+        "checks": 51,
+        "passed": 0
+      },
+      "Roulette probabilities": {
+        "checks": 51,
+        "passed": 0
+      },
+      "Families fitted": {
+        "checks": 1647,
+        "passed": 581
+      },
+      "Best-fitting family": {
+        "checks": 183,
+        "passed": 24
+      },
+      "Fitted parameters": {
+        "checks": 2428,
+        "passed": 6
+      },
+      "Sum of squares": {
+        "checks": 1214,
+        "passed": 0
+      },
+      "Fitted quantiles (SHELF parameters)": {
+        "checks": 10926,
+        "passed": 17
+      },
+      "Fitted probabilities (SHELF parameters)": {
+        "checks": 7437,
+        "passed": 238
+      },
+      "Densities (SHELF parameters)": {
+        "checks": 7437,
+        "passed": 1397
+      },
+      "feedback() table, 3 significant digits": {
+        "checks": 18352,
+        "passed": 337
+      },
+      "Fitted quantiles (app's own fit)": {
+        "checks": 10926,
+        "passed": 4
+      },
+      "Fitted probabilities (app's own fit)": {
+        "checks": 7437,
+        "passed": 41
+      },
+      "Densities (app's own fit)": {
+        "checks": 7437,
+        "passed": 45
+      },
+      "Exported R code (density)": {
+        "checks": 1647,
+        "passed": 486
+      },
+      "Pool: family used per expert": {
+        "checks": 650,
+        "passed": 14
+      },
+      "Pooled CDF (SHELF fits)": {
+        "checks": 4526,
+        "passed": 0
+      },
+      "Pooled quantiles (SHELF fits)": {
+        "checks": 3238,
+        "passed": 0
+      },
+      "Pooled density (SHELF fits)": {
+        "checks": 130000,
+        "passed": 120568
+      },
+      "Pooled CDF (app's own fits)": {
+        "checks": 4526,
+        "passed": 0
+      },
+      "Pooled quantiles (app's own fits)": {
+        "checks": 3238,
+        "passed": 0
+      },
+      "Pooled density (app's own fits)": {
+        "checks": 130000,
+        "passed": 2459
+      }
+    }
+  },
+  "fixed": {
+    "label": "Fixed page",
+    "commit": "priorlab branch f1000/p32-priorlab",
+    "checks": 353550,
+    "passed": 352108,
+    "by_quantity": {
+      "Refusal of infeasible input": {
+        "checks": 199,
+        "passed": 199
+      },
+      "Roulette values": {
+        "checks": 51,
+        "passed": 51
+      },
+      "Roulette probabilities": {
+        "checks": 51,
+        "passed": 51
+      },
+      "Families fitted": {
+        "checks": 1647,
+        "passed": 1647
+      },
+      "Best-fitting family": {
+        "checks": 183,
+        "passed": 183
+      },
+      "Fitted parameters": {
+        "checks": 2428,
+        "passed": 2424
+      },
+      "Sum of squares": {
+        "checks": 1214,
+        "passed": 1214
+      },
+      "Fitted quantiles (SHELF parameters)": {
+        "checks": 10926,
+        "passed": 10926
+      },
+      "Fitted probabilities (SHELF parameters)": {
+        "checks": 7437,
+        "passed": 7437
+      },
+      "Densities (SHELF parameters)": {
+        "checks": 7437,
+        "passed": 7437
+      },
+      "feedback() table, 3 significant digits": {
+        "checks": 18352,
+        "passed": 18352
+      },
+      "Fitted quantiles (app's own fit)": {
+        "checks": 10926,
+        "passed": 10903
+      },
+      "Fitted probabilities (app's own fit)": {
+        "checks": 7437,
+        "passed": 7424
+      },
+      "Densities (app's own fit)": {
+        "checks": 7437,
+        "passed": 7421
+      },
+      "Exported R code (density)": {
+        "checks": 1647,
+        "passed": 1647
+      },
+      "Pool: family used per expert": {
+        "checks": 650,
+        "passed": 650
+      },
+      "Pooled CDF (SHELF fits)": {
+        "checks": 4526,
+        "passed": 4526
+      },
+      "Pooled quantiles (SHELF fits)": {
+        "checks": 3238,
+        "passed": 3238
+      },
+      "Pooled density (SHELF fits)": {
+        "checks": 130000,
+        "passed": 130000
+      },
+      "Pooled CDF (app's own fits)": {
+        "checks": 4526,
+        "passed": 4497
+      },
+      "Pooled quantiles (app's own fits)": {
+        "checks": 3238,
+        "passed": 3218
+      },
+      "Pooled density (app's own fits)": {
+        "checks": 130000,
+        "passed": 128663
+      }
+    },
+    "failing_configurations": ["B_S2_L1_exact_B0808", "B_S2_L1_round2_B0808", "B_S2_L2_exact_t3", "C_S2_L1_exact_B25+B3070+B0808_eq_best", "C_S2_L1_exact_B25+B3070+B0808_w2_best", "C_S2_L1_exact_B3070+B0808_eq_best", "C_S2_L1_exact_B3070+B0808_w2_best", "C_S2_L1_round2_B25+B3070+B0808_eq_best", "C_S2_L1_round2_B25+B3070+B0808_w2_best", "C_S2_L1_round2_B3070+B0808_eq_best", "C_S2_L1_round2_B3070+B0808_w2_best"]
+  }
+}

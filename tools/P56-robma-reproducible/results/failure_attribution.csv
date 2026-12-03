@@ -1,0 +1,26 @@
+"capture","cause","item","failing"
+"original","F1 no result within 120 s (runaway refinement: absolute tolerance on a large likelihood)","E09_k100",32
+"original","F1 no result within 120 s (runaway refinement: absolute tolerance on a large likelihood)","S12_mu0.3_selection_k30",32
+"original","F2 quadrature error on a small or narrow likelihood (absolute tolerance; tau peak not sampled)","E03_precise_k30",18
+"original","F2 quadrature error on a small or narrow likelihood (absolute tolerance; tau peak not sampled)","E04_strong",4
+"original","F2 quadrature error on a small or narrow likelihood (absolute tolerance; tau peak not sampled)","E05_vague",9
+"original","F2 quadrature error on a small or narrow likelihood (absolute tolerance; tau peak not sampled)","E06_negative",13
+"original","F2 quadrature error on a small or narrow likelihood (absolute tolerance; tau peak not sampled)","E10_large_tau",19
+"original","F2 quadrature error on a small or narrow likelihood (absolute tolerance; tau peak not sampled)","S09_mu0.3_none_k30",4
+"original","F2 quadrature error on a small or narrow likelihood (absolute tolerance; tau peak not sampled)","S11_mu0.3_selection_k10",13
+"original","F2b natural-scale H0FE likelihood underflows to 0","E04_strong",2
+"original","F2b natural-scale H0FE likelihood underflows to 0","E08_one_precise",2
+"original","F3 quadrature helper misses an off-centre narrow peak (initial 5-point rule)","D3",1
+"original_prereg-harness","F1 no result within 120 s (runaway refinement: absolute tolerance on a large likelihood)","E04_strong",32
+"original_prereg-harness","F1 no result within 120 s (runaway refinement: absolute tolerance on a large likelihood)","E09_k100",32
+"original_prereg-harness","F1 no result within 120 s (runaway refinement: absolute tolerance on a large likelihood)","S03_mu0_none_k30",32
+"original_prereg-harness","F1 no result within 120 s (runaway refinement: absolute tolerance on a large likelihood)","S06_mu0_selection_k30",32
+"original_prereg-harness","F1 no result within 120 s (runaway refinement: absolute tolerance on a large likelihood)","S09_mu0.3_none_k30",32
+"original_prereg-harness","F1 no result within 120 s (runaway refinement: absolute tolerance on a large likelihood)","S12_mu0.3_selection_k30",32
+"original_prereg-harness","F2 quadrature error on a small or narrow likelihood (absolute tolerance; tau peak not sampled)","E03_precise_k30",16
+"original_prereg-harness","F2 quadrature error on a small or narrow likelihood (absolute tolerance; tau peak not sampled)","E05_vague",9
+"original_prereg-harness","F2 quadrature error on a small or narrow likelihood (absolute tolerance; tau peak not sampled)","E06_negative",12
+"original_prereg-harness","F2 quadrature error on a small or narrow likelihood (absolute tolerance; tau peak not sampled)","E10_large_tau",17
+"original_prereg-harness","F2 quadrature error on a small or narrow likelihood (absolute tolerance; tau peak not sampled)","S11_mu0.3_selection_k10",12
+"original_prereg-harness","F2b natural-scale H0FE likelihood underflows to 0","E08_one_precise",1
+"original_prereg-harness","F3 quadrature helper misses an off-centre narrow peak (initial 5-point rule)","D3",1

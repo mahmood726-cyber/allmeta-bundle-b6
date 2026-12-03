@@ -1,0 +1,28 @@
+{
+  "figure1": {
+    "mode": "RGB",
+    "compression": "tiff_lzw",
+    "dpi": [
+      300,
+      300
+    ],
+    "size": [
+      3000,
+      2131
+    ],
+    "ok": true
+  },
+  "figure2": {
+    "mode": "RGB",
+    "compression": "tiff_lzw",
+    "dpi": [
+      300,
+      300
+    ],
+    "size": [
+      3000,
+      3705
+    ],
+    "ok": true
+  }
+}
