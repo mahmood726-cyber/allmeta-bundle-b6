@@ -15,4 +15,4 @@ FAIL T14 B2 MAP mixture = RBesT 1.12-0 automixfit (default 4000 draws, AIC k = 6
 FAIL T15 B2 normal MAP mixture = RBesT automixfit (EM_msmm start, EM_mnmm), R parity on cont_k10_m0_s0.2: -8319.96849909235 != -8311.96849909235 (tol 1e-12)
 FAIL T16 B2 automixfit start uses RBesT draw indices x[ind + k - 1], k = 1..Nc (normal parity cont_k1_m5_s0.2): Morita 16.874572762788013 vs R 14.554
 FAIL T17 B2 normal parity cont_k10_m5_s0.2 (R automixfit Morita 71.8077405764314): Morita 98.65082410010763 vs R 71.81
-13/17 PASS; page=C:\Users\User\lanes\p36-mapriors\mapriors-reproducible\app\fixed_20261031\index.html
+13/17 PASS; page=<LOCAL>\lanes\p36-mapriors\mapriors-reproducible\app\fixed_20261031\index.html

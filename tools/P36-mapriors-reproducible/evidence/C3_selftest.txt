@@ -1,5 +1,5 @@
 COMMAND: node --max-old-space-size=128 validation/gate/selftest.js
-CWD: C:\Users\User\lanes\p36-mapriors
+CWD: <LOCAL>\lanes\p36-mapriors
 EXIT: 0
 PASS identical 3-config pair passes
 PASS PREREG max(1,abs(R)): 2e-9 relative change at 1e-9 PASSES

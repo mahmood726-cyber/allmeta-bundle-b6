@@ -10,7 +10,7 @@ ARCHIVE PASS: 436 hashes; patch byte identity d57e8ad039137b1ab05655c26dde4523c4
 This is RBesT version 1.12.0 (released 2026-09-18, git-sha )
 Warning message:
 package 'RBesT' was built under R version 4.6.1 
-Output directory: C:\Users\User\p36-validate-2be263b\.validate-work/reference 
+Output directory: <LOCAL>\p36-validate-2be263b\.validate-work/reference 
 AS OK 39.110s
 colitis OK 23.300s
 transplant OK 33.330s

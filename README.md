@@ -2,9 +2,9 @@
 
 Bundle B6 of the allmeta paper series (restructure plan of 2 Dec 2026). It collects the per-paper validation archives for the Bayesian meta-analysis tools: each archive checks a browser page against an R reference (ReplicationSuccess, SHELF, RBesT, bayesmeta, an R model-averaging reference) under a pre-registered protocol and holds the inputs, reference values, results and its own verifier.
 
-This repository holds, unchanged, the validation archive of each paper in the bundle. Each folder under `tools/` is
+This repository holds the validation archive of each paper in the bundle. Each folder under `tools/` is
 the exact file tree of that paper's own archive at the pinned commit (exported with `git archive`, so every file has
-the committed bytes). Nothing inside `tools/` was added or edited. Where each archive came from, its commit, git tree
+the committed bytes). There is one later edit. On 28 December 2026 personal folder paths were removed from some of these files, and the hash lists were updated. No input, reference value, result or count changed. The field `edited_after_import` in `SOURCES.json` lists the files. Where each archive came from, its commit, git tree
 and file count, its own verifier command and the result of running it are in `SOURCES.json`. Papers listed for the
 bundle but not included are in `EXCLUDED.md`, with the reason.
 
@@ -25,7 +25,7 @@ bundle but not included are in `EXCLUDED.md`, with the reason.
    It prints `BUNDLE PASS` and exits 0, or lists each problem and exits 1.
 2. Each tool's own checks: run the command recorded under `verifier` in `SOURCES.json` from inside that tool's
    folder (some need R, Node.js or Python packages; see the tool's own README).
-3. To compare with the source repository: the file tree of `tools/<folder>/` equals `git archive <commit>` of the
+3. To compare with the source repository (for folders without `edited_after_import`): the file tree of `tools/<folder>/` equals `git archive <commit>` of the
    recorded commit, and its git tree hash is recorded in `SOURCES.json`.
 
 ## Licence

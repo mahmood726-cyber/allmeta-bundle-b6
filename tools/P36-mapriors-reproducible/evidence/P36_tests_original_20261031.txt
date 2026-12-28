@@ -9,4 +9,4 @@ FAIL T8 k=1 and zero/all-event binomial symmetry: MAPEngine missing
 FAIL T9 fitted mixture moments, AIC and live UI path: MAPEngine missing
 FAIL T10 D4 Morita ESS = RBesT 1.12-0 finite-sample definition (s = 100 baseline, predictive expected information): MAPEngine missing
 FAIL T11 D4 ELIR on the response scale (independent scipy quad, epsrel 1e-13): MAPEngine missing
-0/11 PASS; page=C:\Users\User\lanes\p36-mapriors\MAPriors\map-priors.html
+0/11 PASS; page=<LOCAL>\lanes\p36-mapriors\MAPriors\map-priors.html

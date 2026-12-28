@@ -3,7 +3,7 @@
   "configuration_sha256": "6292e5b3d891a3bf73d06491245fa643d7b4e864422a9d8ac6ccebdf1d28e974",
   "status": "OK",
   "page": {
-    "page": "C:\\Users\\User\\lanes\\p36-mapriors\\MAPriors\\map-priors.html",
+    "page": "<LOCAL>\\lanes\\p36-mapriors\\MAPriors\\map-priors.html",
     "inlineCount": 1,
     "suppressed": [
       "renderHeader();",

@@ -61,14 +61,20 @@
         "command": "python analysis/verify_archive.py",
         "result": "rc=0, 1s, run 3 Dec 2026 on the extracted folder (temp copy): ARCHIVE PASS: 472 hashes; patch byte identity d7a5c398f5d4a5e323af5333822f41c5eea8ea76ece91f477079a2f9c64dee72; pending=[]"
       },
-      "status": "public archive, not released; allmeta release placeholders unfilled"
+      "status": "public archive, not released; allmeta release placeholders unfilled",
+      "edited_after_import": {
+        "date": "2026-12-28",
+        "what": "Removed or replaced by <LOCAL>: folder paths in the stored page outputs, evidence logs, session records and four scripts. No input, reference value, result or count changed. The commit, tree, DOI and verifier result in this entry describe the files before this edit.",
+        "left_unchanged": "Work-folder paths remain in PREREG.md (its hash is recorded in PREREG.sha256).",
+        "files": "290 files; the hash lists before and after are SOURCE_SHA256.json in the first commit and in this one"
+      }
     },
     {
       "paper": "P47",
       "title": "Bayesian random-effects meta-analysis for few studies in three web pages, checked against bayesmeta (proposed)",
       "archive": "bayes-ma-reproducible",
       "folder": "tools/P47-bayes-ma-reproducible",
-      "source": "baseimage (lane machine) C:\\Users\\User\\lanes\\p47-bayesma\\bayes-ma-reproducible (local git repository, not on GitHub); copied by git bundle 27 Nov 2026, HEAD unchanged on 3 Dec",
+      "source": "bayes-ma-reproducible (local git repository, not on GitHub); copied by git bundle 27 Nov 2026, HEAD unchanged on 3 Dec",
       "pinned_ref": "HEAD (P47 fact sheet: archive 9daff81)",
       "commit": "9daff814438d4c630e648538463ec20da959f75c",
       "tree": "ad94564e9f4f20d36a3fb02cce3e1580b79433a0",
@@ -88,7 +94,7 @@
       "title": "A four-model Bayesian model-averaged meta-analysis web page checked against R on a simulated corpus (proposed)",
       "archive": "robma-reproducible",
       "folder": "tools/P56-robma-reproducible",
-      "source": "baseimage (lane machine) C:\\Users\\User\\lanes\\p56-robma\\robma-reproducible (local git repository, not on GitHub); copied by git bundle 27 Nov 2026, HEAD unchanged on 3 Dec",
+      "source": "robma-reproducible (local git repository, not on GitHub); copied by git bundle 27 Nov 2026, HEAD unchanged on 3 Dec",
       "pinned_ref": "HEAD (P56 fact sheet: HEAD fc17145)",
       "commit": "fc171457cd8dd2617ca88c40998d1dbb4d84125a",
       "tree": "f28ebd87e6aaaa638bc6dbaff0cc9925e4040a68",

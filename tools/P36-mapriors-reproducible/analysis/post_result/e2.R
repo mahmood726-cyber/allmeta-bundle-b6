@@ -1,6 +1,6 @@
 # INSTRUMENT (post-hoc, A4 analysis): RBesT automixfit applied to pseudo-draws from the PAGE's exact quadrature predictive.
 # Rscript e2.R <tables_dir> <archive_root> <out_dir> <seeds csv> [ids...]
-.libPaths(c("C:/Users/User/lanes/p36-mapriors/Rlib", .libPaths()))
+.libPaths(c("<LOCAL>/lanes/p36-mapriors/Rlib", .libPaths()))
 suppressMessages({library(RBesT); library(jsonlite)})
 a <- commandArgs(TRUE); tdir <- a[1]; root <- a[2]; odir <- a[3]; seeds <- as.integer(strsplit(a[4], ",")[[1]]); ids <- a[-(1:4)]
 dir.create(odir, showWarnings = FALSE)

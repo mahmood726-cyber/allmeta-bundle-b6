@@ -1303,7 +1303,7 @@
     "tauMedian": "integrated Legendre expansion of marginal density"
   },
   "page": {
-    "page": "C:\\Users\\User\\lanes\\p36-mapriors\\mapriors-reproducible\\app\\fixed\\index.html",
+    "page": "<LOCAL>\\lanes\\p36-mapriors\\mapriors-reproducible\\app\\fixed\\index.html",
     "inlineCount": 1,
     "suppressed": [
       "renderHeader();",

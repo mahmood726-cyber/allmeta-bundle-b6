@@ -8163,7 +8163,7 @@
     },
     "fresh_copy_validate_2be263b": {
       "command": "Rscript --no-environ validate.R --rerun-app",
-      "copy": "C:/Users/User/p36-validate-2be263b (git archive 2be263b)",
+      "copy": "<LOCAL>/p36-validate-2be263b (git archive 2be263b)",
       "exit": 0,
       "fresh_reference": "85/85 exact (82 OK, 3 ORACLE_FAILURE)",
       "original": "1770/28874",
@@ -8206,7 +8206,7 @@
     },
     "fresh_copy_validate_b7819f0": {
       "command": "Rscript --no-environ validate.R --rerun-app",
-      "copy": "C:/Users/User/p36-validate-b7819f0 (git archive b7819f0)",
+      "copy": "<LOCAL>/p36-validate-b7819f0 (git archive b7819f0)",
       "exit": 0,
       "fresh_reference": "85/85 exact (82 OK, 3 ORACLE_FAILURE)",
       "original": "1770/28874",

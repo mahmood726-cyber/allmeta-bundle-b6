@@ -11,4 +11,4 @@ PASS T10 D4 Morita ESS = RBesT 1.12-0 finite-sample definition (s = 100 baseline
 PASS T11 D4 ELIR on the response scale (independent scipy quad, epsrel 1e-13)
 FAIL T12 D4 ELIR keeps the near-boundary tail (component a = 1 + eps; mpmath whole-line quadrature, dps 30): 108.70930064158685 != 108.7291596590999 (tol 1e-9)
 PASS T13 D4 ELIR resolves narrow components next to wide ones (corpus mixtures; mpmath 40-digit quadrature)
-12/13 PASS; page=C:\Users\User\lanes\p36-mapriors\allmeta\mapriors\index.html
+12/13 PASS; page=<LOCAL>\lanes\p36-mapriors\allmeta\mapriors\index.html

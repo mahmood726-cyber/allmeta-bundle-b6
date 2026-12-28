@@ -676,7 +676,7 @@ $status
 [1] "OK"
 
 $output_directory
-[1] "C:\\Users\\User\\AppData\\Local\\Temp\\RtmpsnFNJD\\mapriors-AS-smoke-498c481f1101"
+[1] "<LOCAL>\\RtmpsnFNJD\\mapriors-AS-smoke-498c481f1101"
 
 $result
 $result$id
@@ -2025,7 +2025,7 @@ $version
 [1] "1.12-0"
 
 $path
-[1] "C:/Users/User/lanes/p36-mapriors/Rlib/RBesT"
+[1] "<LOCAL>/lanes/p36-mapriors/Rlib/RBesT"
 
 
 === version rstan ===
@@ -2033,7 +2033,7 @@ $version
 [1] "2.32.7"
 
 $path
-[1] "C:/Users/User/lanes/p36-mapriors/Rlib/rstan"
+[1] "<LOCAL>/lanes/p36-mapriors/Rlib/rstan"
 
 
 === version StanHeaders ===
@@ -2041,7 +2041,7 @@ $version
 [1] "2.39.1"
 
 $path
-[1] "C:/Users/User/lanes/p36-mapriors/Rlib/StanHeaders"
+[1] "<LOCAL>/lanes/p36-mapriors/Rlib/StanHeaders"
 
 
 === version posterior ===
@@ -2049,7 +2049,7 @@ $version
 [1] "1.7.0"
 
 $path
-[1] "C:/Users/User/lanes/p36-mapriors/Rlib/posterior"
+[1] "<LOCAL>/lanes/p36-mapriors/Rlib/posterior"
 
 
 === version rstantools ===
@@ -2057,7 +2057,7 @@ $version
 [1] "2.7.1"
 
 $path
-[1] "C:/Users/User/lanes/p36-mapriors/Rlib/rstantools"
+[1] "<LOCAL>/lanes/p36-mapriors/Rlib/rstantools"
 
 
 === version RcppParallel ===
@@ -2065,7 +2065,7 @@ $version
 [1] "6.2.1"
 
 $path
-[1] "C:/Users/User/lanes/p36-mapriors/Rlib/RcppParallel"
+[1] "<LOCAL>/lanes/p36-mapriors/Rlib/RcppParallel"
 
 
 === version BH ===
@@ -2073,7 +2073,7 @@ $version
 [1] "1.90.0-1"
 
 $path
-[1] "C:/Users/User/lanes/p36-mapriors/Rlib/BH"
+[1] "<LOCAL>/lanes/p36-mapriors/Rlib/BH"
 
 
 === version jsonlite ===
@@ -2129,7 +2129,7 @@ $sessionInfo
 [30] "[57] distributional_0.9.0"                                                                                                                              
 
 $libPaths
-[1] "C:/Users/User/lanes/p36-mapriors/Rlib" "C:/Program Files/R/R-4.6.0/library"   
+[1] "<LOCAL>/lanes/p36-mapriors/Rlib" "C:/Program Files/R/R-4.6.0/library"   
 
 $packages
 $packages$RBesT
@@ -2137,7 +2137,7 @@ $packages$RBesT$version
 [1] "1.12-0"
 
 $packages$RBesT$path
-[1] "C:/Users/User/lanes/p36-mapriors/Rlib/RBesT"
+[1] "<LOCAL>/lanes/p36-mapriors/Rlib/RBesT"
 
 
 $packages$rstan
@@ -2145,7 +2145,7 @@ $packages$rstan$version
 [1] "2.32.7"
 
 $packages$rstan$path
-[1] "C:/Users/User/lanes/p36-mapriors/Rlib/rstan"
+[1] "<LOCAL>/lanes/p36-mapriors/Rlib/rstan"
 
 
 $packages$StanHeaders
@@ -2153,7 +2153,7 @@ $packages$StanHeaders$version
 [1] "2.39.1"
 
 $packages$StanHeaders$path
-[1] "C:/Users/User/lanes/p36-mapriors/Rlib/StanHeaders"
+[1] "<LOCAL>/lanes/p36-mapriors/Rlib/StanHeaders"
 
 
 $packages$posterior
@@ -2161,7 +2161,7 @@ $packages$posterior$version
 [1] "1.7.0"
 
 $packages$posterior$path
-[1] "C:/Users/User/lanes/p36-mapriors/Rlib/posterior"
+[1] "<LOCAL>/lanes/p36-mapriors/Rlib/posterior"
 
 
 $packages$rstantools
@@ -2169,7 +2169,7 @@ $packages$rstantools$version
 [1] "2.7.1"
 
 $packages$rstantools$path
-[1] "C:/Users/User/lanes/p36-mapriors/Rlib/rstantools"
+[1] "<LOCAL>/lanes/p36-mapriors/Rlib/rstantools"
 
 
 $packages$RcppParallel
@@ -2177,7 +2177,7 @@ $packages$RcppParallel$version
 [1] "6.2.1"
 
 $packages$RcppParallel$path
-[1] "C:/Users/User/lanes/p36-mapriors/Rlib/RcppParallel"
+[1] "<LOCAL>/lanes/p36-mapriors/Rlib/RcppParallel"
 
 
 $packages$BH
@@ -2185,7 +2185,7 @@ $packages$BH$version
 [1] "1.90.0-1"
 
 $packages$BH$path
-[1] "C:/Users/User/lanes/p36-mapriors/Rlib/BH"
+[1] "<LOCAL>/lanes/p36-mapriors/Rlib/BH"
 
 
 $packages$jsonlite

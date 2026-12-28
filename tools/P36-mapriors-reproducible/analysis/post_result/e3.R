@@ -3,7 +3,7 @@
 # Replicate j = 0 uses the preregistered seed (must reproduce reference/<id>.json exactly; a control on this script);
 # replicates j = 1..5 use seed + 1000 * j. Grid configurations only (data from corpus/manifest.json).
 # Rscript e3.R <archive_root> <out_dir> <ids...>
-.libPaths(c("C:/Users/User/lanes/p36-mapriors/Rlib", .libPaths()))
+.libPaths(c("<LOCAL>/lanes/p36-mapriors/Rlib", .libPaths()))
 suppressMessages({library(RBesT); library(jsonlite)})
 a <- commandArgs(TRUE); root <- a[1]; odir <- a[2]; ids <- a[-(1:2)]
 dir.create(odir, showWarnings = FALSE)

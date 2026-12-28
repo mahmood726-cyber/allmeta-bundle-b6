@@ -4,7 +4,7 @@
 # (double grid + MPFR Newton), own quadrature (Rmpfr::integrateR Romberg on panels; logit tails via e = +/-exp(v)).
 # The quantity DEFINITIONS are RBesT 1.12-0's (ess.betaMix / ess.normMix source, s = 100).
 # Rscript third.R <archive_root> <cases.json> <out.json>
-.libPaths(c("C:/Users/User/lanes/p36-mapriors/Rlib", .libPaths()))
+.libPaths(c("<LOCAL>/lanes/p36-mapriors/Rlib", .libPaths()))
 suppressMessages({library(Rmpfr); library(jsonlite)})
 a <- commandArgs(TRUE); root <- a[1]; cases <- fromJSON(a[2], simplifyVector = FALSE); outp <- a[3]
 P <- 128L
